@@ -8,7 +8,7 @@
 
 ## ภาพรวมคลังปัจจุบัน
 
-- ไฟล์ทั้งหมด 379 ไฟล์ (รวมไฟล์โปรแกรมและเอกสาร) ขนาดประมาณ 56 MB
+- ไฟล์ทั้งหมด 405 ไฟล์ใน workspace (รวมไฟล์โปรแกรมและเอกสาร; `CATALOG.csv` ไม่นับตัวเอง) ขนาดประมาณ 56 MB
 - นามสกุลหลัก: `.bin` 233 ไฟล์, `.xdf` 116 ไฟล์ และ `.log` 24 ไฟล์
 - มีข้อมูลซ้ำแบบไบต์ต่อไบต์อย่างน้อย 65 กลุ่ม (79 สำเนาเกิน) ตาม SHA-256 ณ วันที่สร้างแค็ตตาล็อก การซ้ำไม่ได้แปลว่าควรลบ—บางสำเนาอยู่คนละโฟลเดอร์/ใช้เป็นไฟล์อ้างอิง
 - ยังมีชื่อโฟลเดอร์และการตั้งชื่อที่ไม่สม่ำเสมอ เช่น `New folder`, `ไฟล์ โม`, `XDF THAI` และ `XDF ไทย` รวมถึงชื่อไฟล์ที่ระบุรุ่น/ความจุไม่ครบ
@@ -16,6 +16,16 @@
 ## ใช้แค็ตตาล็อก
 
 เปิด [`CATALOG.csv`](CATALOG.csv) เพื่อค้นหาตามโฟลเดอร์ นามสกุล ชนิดข้อมูลที่ตรวจจากเนื้อหา ขนาด และ SHA-256 โดยไม่ต้องไล่เปิดทีละไฟล์ ทั้งนี้การตรวจชนิดไฟล์เป็นเพียงการตรวจ signature เบื้องต้น ไม่ใช่การสแกนมัลแวร์หรือการยืนยันความถูกต้องของไฟล์
+
+เปิด [`ROM-ID-INDEX.md`](ROM-ID-INDEX.md) หรือ [`ROM-ID-INDEX.csv`](ROM-ID-INDEX.csv) เพื่อดูโพยแยกกลุ่ม `.bin` ตาม candidate ROM ID พร้อมพาธไฟล์เดิมและ SHA-256 สร้างใหม่ได้ด้วย `python3 scripts/build_rom_id_index.py` ดัชนีนี้ไม่ย้ายหรือทำสำเนาไฟล์; ID และตำแหน่งที่อ่านเป็น candidate จากการสแกน ยังไม่ยืนยันความเข้ากันได้กับ ECU/XDF
+
+เปิด [`PINOUT-INDEX.md`](PINOUT-INDEX.md) หรือ [`PINOUT-INDEX.csv`](PINOUT-INDEX.csv) เพื่อดูตาราง +12V/GND/K-Line ของ ECM Honda ที่ถอดจากภาพหน้าจอ AlexMapX ข้อมูลยังไม่ผ่านการยืนยันกับคู่มือผู้ผลิต และยังครอบคลุมเฉพาะการ์ด 33-pin ที่เห็นในภาพ
+
+PDF ที่ผู้ใช้อัปโหลดถูกเก็บไว้ใน [`references/user-supplied/`](references/user-supplied/) และถอดเป็น [`ECU-REFERENCE.csv`](ECU-REFERENCE.csv), [`ROM-CALIBRATION-EXACT-MATCH.csv`](ROM-CALIBRATION-EXACT-MATCH.csv) และ [`HONDA-DTC-REFERENCE.csv`](HONDA-DTC-REFERENCE.csv). ดู [`ECU-REFERENCE-NOTES.md`](ECU-REFERENCE-NOTES.md) สำหรับที่มาและข้อจำกัด. ข้อมูลเหล่านี้ยังไม่ยืนยันจาก OEM; การเทียบ Calibration ID เป็น exact text match กับ candidate ROM ID เท่านั้น ไม่ใช่ข้อสรุปความเข้ากันได้. คอลัมน์ `Pinout/Binfile` ใน PDF ฐานข้อมูลไม่ใช่ผังหมายเลขขั้วต่อจริง.
+
+ข้อความรายการ ALEXMAPX PRO MAX ที่ผู้ใช้ส่งมาถอดไว้ใน [`ALEXMAPX-PRO-MAX-PROFILE-INDEX.md`](ALEXMAPX-PRO-MAX-PROFILE-INDEX.md) และ [`ALEXMAPX-PRO-MAX-PROFILE-INDEX.csv`](ALEXMAPX-PRO-MAX-PROFILE-INDEX.csv). ดัชนีระบุแถวที่ข้อความถูกตัดและไม่เติมข้อมูลที่ขาด; รายการนี้ยังเป็นข้อมูลผู้ใช้ส่งมาและไม่ได้ยืนยันกับแพ็กเกจหรือกล่องจริง.
+
+โปรไฟล์แพลตฟอร์ม MotorBoy Studio ที่ตรวจจาก repository จริงอยู่ใน [`MOTORBOY-STUDIO-PLATFORM-PROFILE.md`](MOTORBOY-STUDIO-PLATFORM-PROFILE.md) พร้อมดัชนีโมดูล [`MOTORBOY-STUDIO-MODULE-PROFILE.csv`](MOTORBOY-STUDIO-MODULE-PROFILE.csv). ดัชนี ECU candidate ที่ทำจากคลังไฟล์นี้เป็นส่วนย่อยใน [`MOTORBOY-STUDIO-PROFILE-INDEX.md`](MOTORBOY-STUDIO-PROFILE-INDEX.md) และ `.csv`; เป็นข้อมูลอ้างอิง ไม่ใช่ native ECU compatibility profile และไม่มีการอนุมานความเข้ากันได้จาก ROM ID/ขนาดไฟล์/part code.
 
 **หมายเหตุไฟล์ใหม่:** `pdfcoffee.com_data-base-ecu-honda-pdf-free.pdf` มีนามสกุล `.pdf` แต่เนื้อหาจริงขึ้นต้นด้วย HTML และระบุแหล่ง PDFCoffee/ผู้เขียน Guest จึงไม่ใช่ PDF ต้นฉบับ และไม่ควรใช้เป็นแหล่งยืนยันข้อมูล ECU จนกว่าจะได้เอกสารจริงจากแหล่งที่ตรวจสอบได้ รายละเอียดอยู่ใน [`PROFILE.md`](PROFILE.md)
 
