@@ -1,0 +1,19 @@
+﻿code_mil_status_as_printed,cause_as_printed,symptom_as_printed,source_file,source_page,source_status
+Steady on,There is a jumper in the service connector; not faulty control unit (ECM); short circuit in the service connector,Engine is operating normally,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+No light,ECM power failure; Tilt sensor defective; Open in the tilt sensor circuit; Malfunctioning engine stop relay; Open in the engine stop relay circuit; Engine breaker not working properly; Open circuit in engine stop switch circuit; The ignition switch is not working; Not good ECM; Blown fuse PGM-FI (20A); Open in engine stop circuit; Starter / ignition fuse blown (10A),Engine fails to start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+No light,An open in the MIL circuit of the indicator,Not OK ECM; Engine running fine,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+1,MAP sensor contact is off or not; Open in MAP sensor circuit; Malfunctioning MAP sensor,Engine is operating normally,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+2,Vacuum hose MAP sensor is removed or disconnected; Malfunctioning MAP sensor,Engine is operating normally,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+7,Whether the contact of the FCT sensor moves away; Open or short in ECT sensor circuit; Faulty ECT sensor,Heavy engine start at low temperature,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+8,TP contact of the sensor moves away or not; Open or short in TP sensor circuit; Faulty TP sensor,Poor engine feedback on throttle opening,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+9,Whether the contact of the IAT sensor moves away or not; Open or short in IAT sensor circuit; c) AT sensor defective,Engine running normally,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+11,The contact of the speedometer sensor; An open or short in the speedometer sensor circuit; Speedometer sensor defective,Engine running normally,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+12,The contact of the injector No. 1 connector is removed or not; Open or short in injector No. 1 connector circuit; Injector No 1 defective,Engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+13,The contact of the injector No. 2 connector is removed or not; Open or short in injector No. 2 connector circuit; c) Injector No. 2 is not working,The engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+14,The contact of the injector No. 3 connector is removed or not; Open or short in injector No. 3 connector circuit; Injector No. 3 is not working,The engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+15,The contact of the injector No. 4 connector is removed or not; Open or short in the injector No. 4 connector circuit; Injector No. 4 is not working,The engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+18,Whether or not the contact of the pulse generator sensor connector moves away; Open or short in the pulse generator sensor connector circuit; Pulse generator sensor defective,Engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+19,Whether or not the contact of the pulse ignition sensor departs; Open or short in the pulse ignition sensor circuit; c) Pulse ignition sensor defective,Engine does not start,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+21,O2 sensor defective,Engine is operating normally; California only,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+23,Faulty O2 heating sensor,Engine is operating normally; California only,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
+33,Damaged E2-PROM in ECM,Engine running normally; Self-diagnosis not saved,honda-dlc-codes-2_compress.pdf,1,user_uploaded_unverified
