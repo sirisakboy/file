@@ -10,6 +10,7 @@ The Git tree reports 405 blobs, 98 directories and 37,219,357 bytes of uncompres
 - Python 3.10+ standard library is the only required runtime.
 - No third-party package is required for the baseline scan.
 - hashlib provides SHA-256; signatures are checked from bounded headers; zipfile checks ZIP member CRC without extracting files.
+- ZIP CRC validation is skipped when declared total uncompressed size exceeds 256 MiB.
 - Executables are identified by signature only and never launched.
 - Optional libmagic may be considered later as a file-type hint, but it cannot prove integrity.
 - No ECU map parser, calibration editor, flashing utility or hardware write SDK is included.
