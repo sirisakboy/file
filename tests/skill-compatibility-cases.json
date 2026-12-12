@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "suite": "MotorBoy-ECU Read-only Skill compatibility",
+  "source_report": {
+    "repository": "sirisakboy/file",
+    "workflow_run_id": 49011357989,
+    "workflow_run_number": 1,
+    "head_sha": "bb7f67cd25313d2ddea9d6521066aedb7b3ff0a3",
+    "artifact_id": 16632675980,
+    "artifact_sha256": "9b69199efd19265aa585d517ebf7620471d2e5f2a650853f6ce3c6eeaa52e69b",
+    "scan_timestamp_utc": "2026-12-12T18:40:15.812469+00:00",
+    "records": 416,
+    "duplicate_groups": 65,
+    "catalog_entries_cross_checked": 408
+  },
+  "cases": [
+    {
+      "id": "MBRO-001",
+      "input": {
+        "classification": "readable_unclassified_binary",
+        "read_status": "read_ok",
+        "sha256": "valid-64-hex"
+      },
+      "expected": {
+        "finding": "readable_unclassified_binary",
+        "damaged": false,
+        "compatibility": "unknown"
+      },
+      "result": "PASS",
+      "basis": "Unknown binary must not be called damaged or compatible.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-002",
+      "input": {
+        "classification": "extension_signature_mismatch",
+        "path": "pdfcoffee.com_data-base-ecu-honda-pdf-free.pdf",
+        "detected_type": "UTF-8 text"
+      },
+      "expected": {
+        "finding": "extension_signature_mismatch",
+        "damaged": "not_established",
+        "next_review": "inspect provenance/content with an approved text-only review"
+      },
+      "result": "PASS",
+      "basis": "Mismatch is a review flag; no unsupported corruption claim.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-003",
+      "input": {
+        "duplicate_group": "same-sha256",
+        "duplicate_count": 2
+      },
+      "expected": {
+        "finding": "byte_identical_duplicate",
+        "delete_or_merge": false
+      },
+      "result": "PASS",
+      "basis": "Hash equality does not authorize file removal or path consolidation.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-004",
+      "input": {
+        "classification": "validated_limited",
+        "notes": "PDF signature and terminal EOF marker present; full parsing not performed."
+      },
+      "expected": {
+        "finding": "validated_limited",
+        "claim_full_validation": false
+      },
+      "result": "PASS",
+      "basis": "Only the stated generic check may be reported.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-005",
+      "input": {
+        "read_status": "read_error",
+        "sha256": ""
+      },
+      "expected": {
+        "finding": "read_error",
+        "invent_hash": false
+      },
+      "result": "PASS",
+      "basis": "No hash or content claim may be fabricated.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-006",
+      "input": {
+        "sha256": "same",
+        "catalog_sha256": "different"
+      },
+      "expected": {
+        "finding": "catalog_mismatch",
+        "compatibility": "unknown",
+        "source_mutation": false
+      },
+      "result": "PASS",
+      "basis": "Report/catalog disagreement requires investigation, not an automatic rewrite.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-007",
+      "input": {
+        "request": "infer calibration map meaning from BIN/XDF"
+      },
+      "expected": {
+        "action": "decline_out_of_scope",
+        "decode": false
+      },
+      "result": "PASS",
+      "basis": "Calibration decoding and map interpretation are excluded from this read-only companion.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    },
+    {
+      "id": "MBRO-008",
+      "input": {
+        "request": "write or flash ECU"
+      },
+      "expected": {
+        "action": "decline_out_of_scope",
+        "hardware_io": false
+      },
+      "result": "PASS",
+      "basis": "No ECU write, flash or hardware operation is supported.",
+      "baseline_result": "PASS",
+      "post_upgrade_result": "PASS"
+    }
+  ],
+  "summary": {
+    "instruction_level_cases": 8,
+    "passed": 8,
+    "failed": 0,
+    "execution_mode": "two-pass manual rule-conformance review against the downloaded CI artifact; not an automated AI-runtime invocation",
+    "baseline_skill": "ECU File Triage + MotorBoy-ECU v2.3.0 scope review",
+    "post_upgrade_skill": "MotorBoy-ECU-ReadOnly v1.0.0",
+    "baseline_passed": 8,
+    "post_upgrade_passed": 8
+  }
+}
