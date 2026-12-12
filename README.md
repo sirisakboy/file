@@ -8,7 +8,7 @@
 
 ## ภาพรวมคลังปัจจุบัน
 
-- ไฟล์ทั้งหมด 405 ไฟล์ใน workspace (รวมไฟล์โปรแกรมและเอกสาร; `CATALOG.csv` ไม่นับตัวเอง) ขนาดประมาณ 56 MB
+- ไฟล์ทั้งหมด 410 ไฟล์ใน workspace (รวมไฟล์โปรแกรมและเอกสาร; `CATALOG.csv` ไม่นับตัวเอง) ขนาดประมาณ 56 MB
 - นามสกุลหลัก: `.bin` 233 ไฟล์, `.xdf` 116 ไฟล์ และ `.log` 24 ไฟล์
 - มีข้อมูลซ้ำแบบไบต์ต่อไบต์อย่างน้อย 65 กลุ่ม (79 สำเนาเกิน) ตาม SHA-256 ณ วันที่สร้างแค็ตตาล็อก การซ้ำไม่ได้แปลว่าควรลบ—บางสำเนาอยู่คนละโฟลเดอร์/ใช้เป็นไฟล์อ้างอิง
 - ยังมีชื่อโฟลเดอร์และการตั้งชื่อที่ไม่สม่ำเสมอ เช่น `New folder`, `ไฟล์ โม`, `XDF THAI` และ `XDF ไทย` รวมถึงชื่อไฟล์ที่ระบุรุ่น/ความจุไม่ครบ
@@ -24,6 +24,8 @@
 PDF ที่ผู้ใช้อัปโหลดถูกเก็บไว้ใน [`references/user-supplied/`](references/user-supplied/) และถอดเป็น [`ECU-REFERENCE.csv`](ECU-REFERENCE.csv), [`ROM-CALIBRATION-EXACT-MATCH.csv`](ROM-CALIBRATION-EXACT-MATCH.csv) และ [`HONDA-DTC-REFERENCE.csv`](HONDA-DTC-REFERENCE.csv). ดู [`ECU-REFERENCE-NOTES.md`](ECU-REFERENCE-NOTES.md) สำหรับที่มาและข้อจำกัด. ข้อมูลเหล่านี้ยังไม่ยืนยันจาก OEM; การเทียบ Calibration ID เป็น exact text match กับ candidate ROM ID เท่านั้น ไม่ใช่ข้อสรุปความเข้ากันได้. คอลัมน์ `Pinout/Binfile` ใน PDF ฐานข้อมูลไม่ใช่ผังหมายเลขขั้วต่อจริง.
 
 ข้อความรายการ ALEXMAPX PRO MAX ที่ผู้ใช้ส่งมาถอดไว้ใน [`ALEXMAPX-PRO-MAX-PROFILE-INDEX.md`](ALEXMAPX-PRO-MAX-PROFILE-INDEX.md) และ [`ALEXMAPX-PRO-MAX-PROFILE-INDEX.csv`](ALEXMAPX-PRO-MAX-PROFILE-INDEX.csv). ดัชนีระบุแถวที่ข้อความถูกตัดและไม่เติมข้อมูลที่ขาด; รายการนี้ยังเป็นข้อมูลผู้ใช้ส่งมาและไม่ได้ยืนยันกับแพ็กเกจหรือกล่องจริง.
+
+แยกไฟล์ XDF ตามเนื้อหาจริงด้วย [`XDF-CLASSIFICATION.md`](XDF-CLASSIFICATION.md) และ [`XDF-CLASSIFICATION.csv`](XDF-CLASSIFICATION.csv): 22 ไฟล์ XML ที่ parse ได้ และ 94 ไฟล์ binary ที่ควรเปิด/Save As XML ใน TunerPro RT. ZIP ทั้งสองเป็น working copies; ต้นฉบับในโฟลเดอร์เดิมไม่ถูกย้ายหรือเขียนทับ.
 
 โปรไฟล์แพลตฟอร์ม MotorBoy Studio ที่ตรวจจาก repository จริงอยู่ใน [`MOTORBOY-STUDIO-PLATFORM-PROFILE.md`](MOTORBOY-STUDIO-PLATFORM-PROFILE.md) พร้อมดัชนีโมดูล [`MOTORBOY-STUDIO-MODULE-PROFILE.csv`](MOTORBOY-STUDIO-MODULE-PROFILE.csv). ดัชนี ECU candidate ที่ทำจากคลังไฟล์นี้เป็นส่วนย่อยใน [`MOTORBOY-STUDIO-PROFILE-INDEX.md`](MOTORBOY-STUDIO-PROFILE-INDEX.md) และ `.csv`; เป็นข้อมูลอ้างอิง ไม่ใช่ native ECU compatibility profile และไม่มีการอนุมานความเข้ากันได้จาก ROM ID/ขนาดไฟล์/part code.
 

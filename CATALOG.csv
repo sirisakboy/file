@@ -40,7 +40,7 @@ root,pdfcoffee.com_data-base-ecu-honda-pdf-free.pdf,.pdf,HTML,55981,e94f72eb823a
 root,PINOUT-INDEX.csv,.csv,UTF-8 text,5289,b7f54e38dc4525f5e822ca629cd1d1fab9baa06341c13fa79f7f0fd9b57d1a02
 root,PINOUT-INDEX.md,.md,UTF-8 text,5076,cc4c78eb1be402dda9487e0f0b2936699a184a046e1250679650cc8be3d5ce85
 root,PROFILE.md,.md,binary/unknown,8177,205a68339099bafb3d02339ed7dcf40bd1225350fb5f21880e05c1f23bb69292
-root,README.md,.md,binary/unknown,14255,0145bac99aea24fd070c39671c29273560bbf1171947ae6a106063593b2b695e
+root,README.md,.md,binary/unknown,14775,c1ae8553f6092034fbc9e9928a54aa5c1ccca8fbcad980193653a79a3eb8ac0d
 references,references/user-supplied/data-base-ecu-honda_compress.pdf,.pdf,binary/unknown,57914,7a001c63045ef6bd407b715d4bee9dff5f3cd140fd6b877c2127ee83c27db7c4
 references,references/user-supplied/data-sepeda-honda_compress.pdf,.pdf,binary/unknown,47896,1fe53f0f22808a690e71abf7df446429877045892fc15184c7746b24d476c7cf
 references,references/user-supplied/honda-dlc-codes-2_compress.pdf,.pdf,binary/unknown,260194,42013a84998373cf2210fcb641971d537235bddcd2f8f4caff4e8f752094a57d
@@ -51,6 +51,7 @@ scripts,scripts/build_alexmapx_profile_index.py,.py,UTF-8 text,11707,0918022f027
 scripts,scripts/build_motorboy_studio_profiles.py,.py,UTF-8 text,11222,c20d6e86d66e48c586f9553c5b776ad316d510082cf00db97b989cac65006b21
 scripts,scripts/build_rom_id_index.py,.py,UTF-8 text,5302,3b619792e65c5437f1cafcc5a43e9a94dc0358fdf84a2bc89e91f1822be41997
 scripts,scripts/build_uploaded_pdf_indexes.py,.py,UTF-8 text,9969,4517abbb8f5a26fa9ed5d2690231c8af690b250262d3ad5c27f81e1e7028ec98
+scripts,scripts/build_xdf_working_sets.py,.py,UTF-8 text,6033,fd27bf01113906ef89111664d77ad7241eca748e82e8e88cd0745ff623884717
 TunePro RT,TunePro RT/1.SetupTunerProRT_v500_9209.exe,.exe,Windows executable,18232196,e7d433ddacbbc9859f84cbf1bda3fbd5c8f5a89e7c355ca879e0a2e747f1bbb8
 TunePro RT,TunePro RT/2.tuneproRegister.tpk,.tpk,binary/unknown,200,ef4ffcd619477395bd7c4afd28b5603297b19bd82d38cd3e2225570622484238
 TunePro RT,TunePro RT/วิธีติดตั้ง.txt,.txt,binary/unknown,42,fb409ea6828bd3c550bf3a0eb806c043637359df03b5bf9b53c3565fd2ef3500
@@ -153,6 +154,10 @@ XDF ไทย,XDF ไทย/96kb/38770-K0F-A01 MONKEY125 - RFi.xdf,.xdf,binary/u
 XDF ไทย,XDF ไทย/96kb/38770-K26-C01.xdf,.xdf,binary/unknown,18962,377bf1afe8fe68c6b46ad41180a8e54e17d5d41cb4170052fca534fdb60a91bb
 XDF ไทย,XDF ไทย/96kb/38770-K94-T02 CB150R - RFi.xdf,.xdf,binary/unknown,34383,8f38c12621da2bf3bd97a4500cb6c003a65208999997d864ebc706add6815f7d
 XDF ไทย,XDF ไทย/96kb/38770-KZZ-J01 - RFi.xdf,.xdf,binary/unknown,33649,be8b01f4a8d688acfa7d6ad1c185e963dfdc7bbb3b34d2761f78720fa1a3becc
+root,XDF-BINARY-TO-CONVERT-WORKING-COPY.zip,.zip,ZIP,2732687,1b384495f15c1397432eb9ca983fd720e6010e90a73f3fe42feb17306181295b
+root,XDF-CLASSIFICATION.csv,.csv,UTF-8 text,36672,9918d1208cc6f4ab92885c5de1137e6e791ebfc892efbf3c7036d9adc171fc95
+root,XDF-CLASSIFICATION.md,.md,binary/unknown,2299,b02dd4addbaf591a5b8b6314002f4c647d4d0ee06c1f27524993392b967b16e8
+root,XDF-XML-READY-WORKING-COPY.zip,.zip,ZIP,39625,860211aa61b02452f7cbd68ec9d81f7b870bf638740d8598a9dd3e57a22642ca
 ไฟล์ โม,ไฟล์ โม/110i 16000RPM.bin,.bin,binary/unknown,65536,cc524a57dca63b98ddb7fa54bc27ab3f03d281baa4fb396470179ddd5c674f05
 ไฟล์ โม,ไฟล์ โม/11500-38770-K58-T81.bin,.bin,binary/unknown,65536,f2bcebc8ae6c3faa8268e0ce7c93e36498060f3ae9fe6a22f61d5a1a70772b78
 ไฟล์ โม,ไฟล์ โม/125i 16000RPM.bin,.bin,binary/unknown,65536,7c61cad589581c54fecf60c392e85230c38ff66a752610fd722b71a04441c043
