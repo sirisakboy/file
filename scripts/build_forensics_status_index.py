@@ -20,11 +20,22 @@ FIELDS = (
 
 
 def read_catalog(path: Path) -> dict[str, str]:
+    """Read the repository's category,path catalog schema (and legacy path,category)."""
     with path.open("r", encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
-        if not {"path", "category"}.issubset(reader.fieldnames or []):
+        columns = set(reader.fieldnames or ())
+        if not {"path", "category"}.issubset(columns):
             raise ValueError("CATALOG.csv must contain path and category columns")
-        return {row["path"]: row["category"] for row in reader if row.get("path")}
+        catalog: dict[str, str] = {}
+        for row in reader:
+            item_path = (row.get("path") or "").strip()
+            category = (row.get("category") or "").strip()
+            if not item_path:
+                continue
+            if item_path in catalog and catalog[item_path] != category:
+                raise ValueError(f"Conflicting catalog categories for path: {item_path}")
+            catalog[item_path] = category
+        return catalog
 
 
 def main() -> int:
@@ -37,11 +48,14 @@ def main() -> int:
 
     report = json.loads(args.forensics_json.read_text(encoding="utf-8"))
     records = report.get("records")
-    if not isinstance(records, list):
-        raise ValueError("Forensics JSON must contain a records array")
+    if not isinstance(records, list) or not all(isinstance(row, dict) for row in records):
+        raise ValueError("Forensics JSON must contain an array of record objects")
 
     categories = read_catalog(args.catalog)
+    report_paths = {item.get("path", "") for item in records if item.get("path")}
+    catalog_only = sorted(set(categories) - report_paths)
     args.csv_out.parent.mkdir(parents=True, exist_ok=True)
+    args.summary_out.parent.mkdir(parents=True, exist_ok=True)
     counts: Counter[str] = Counter()
     missing = 0
 
@@ -72,7 +86,8 @@ def main() -> int:
         "",
         f"- Scan timestamp (UTC): {report.get('scan_timestamp_utc', 'unknown')}",
         f"- Files in report: {len(records)}",
-        f"- Paths absent from catalog: {missing}",
+        f"- Forensics paths absent from catalog: {missing}",
+        f"- Catalog paths absent from forensics report: {len(catalog_only)}",
         f"- Exact SHA-256 duplicate groups: {len(duplicate_groups)}",
         "",
         "## Classification counts",
@@ -91,6 +106,12 @@ def main() -> int:
     else:
         lines.append("- No mismatch recorded.")
 
+    lines.extend(["", "## Catalog-only paths", ""])
+    if catalog_only:
+        lines.extend(f"- {path}" for path in catalog_only)
+    else:
+        lines.append("- None.")
+
     lines.extend([
         "",
         "## Interpretation limits",
@@ -105,7 +126,8 @@ def main() -> int:
     args.summary_out.write_text("\n".join(lines), encoding="utf-8")
     print(
         f"Indexed {len(records)} records; {len(duplicate_groups)} duplicate groups; "
-        f"{missing} paths absent from catalog."
+        f"{missing} forensics paths absent from catalog; "
+        f"{len(catalog_only)} catalog paths absent from report."
     )
     return 0
 
