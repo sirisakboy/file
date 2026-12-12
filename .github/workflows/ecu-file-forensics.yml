@@ -1,0 +1,52 @@
+name: Read-only ECU file forensics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ecu-file-forensics
+  cancel-in-progress: true
+
+jobs:
+  inventory:
+    name: Inventory and verify repository files
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run synthetic unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Scan repository read-only
+        run: |
+          python scripts/ecu_file_forensics.py \
+            --root . \
+            --output "$RUNNER_TEMP/ecu-forensics"
+
+      - name: Cross-check report against CSV and source catalog
+        run: |
+          python scripts/verify_forensics_report.py \
+            --report-dir "$RUNNER_TEMP/ecu-forensics" \
+            --catalog CATALOG.csv
+
+      - name: Upload forensic reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ecu-file-forensics
+          path: |
+            ${{ runner.temp }}/ecu-forensics/
+          if-no-files-found: warn
+          retention-days: 14
