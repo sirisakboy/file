@@ -4,7 +4,7 @@
 Build an evidence-based inventory before any directory redesign. The scanner records file metadata, SHA-256, generic signatures and a small set of container checks. It does not decode calibration content, infer compatibility, or provide write/flash operations.
 
 ## Repository baseline
-The Git tree reports 405 blobs, 98 directories and 37,219,357 bytes of uncompressed blob content. GitHub repository metadata reports 24,097 KB; that field is a repository-size metric, not the sum of working-tree file sizes. The tree byte total agrees with the current CATALOG.csv inventory baseline.
+The Git tree reports 405 blobs, 98 directories and 37,219,357 bytes of uncompressed blob content. The current CATALOG.csv rows total 37,145,272 bytes; adding CATALOG.csv itself (70,799 bytes) and the excluded catalog builder (3,286 bytes) reconciles exactly to the Git tree total. GitHub repository metadata reports 24,097 KB; that field is a repository-size metric, not the sum of working-tree file sizes.
 
 ## Tooling decision
 - Python 3.10+ standard library is the only required runtime.
