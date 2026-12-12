@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 CHUNK_SIZE = 1024 * 1024
+MAX_ZIP_UNCOMPRESSED_BYTES = 256 * 1024 * 1024
 SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules", ".pytest_cache"}
 MAGIC = (
     (b"%PDF-", "PDF"), (b"PK\x03\x04", "ZIP"), (b"\x89PNG\r\n\x1a\n", "PNG"),
@@ -21,12 +22,9 @@ FIELDS = ("path","extension","size_bytes","sha256","detected_type","extension_ma
 
 def detect_type(header: bytes) -> str:
     for signature, label in MAGIC:
-        if header.startswith(signature):
-            return label
-    try:
-        header.decode("utf-8")
-    except UnicodeDecodeError:
-        return "binary/unknown"
+        if header.startswith(signature): return label
+    try: header.decode("utf-8")
+    except UnicodeDecodeError: return "binary/unknown"
     return "UTF-8 text"
 
 def expected_type(extension: str) -> set[str]:
@@ -43,21 +41,27 @@ def validate_known_container(path: Path, kind: str, size: int, header: bytes, ta
     if kind == "ZIP":
         try:
             with zipfile.ZipFile(path) as archive:
-                bad_member = archive.testzip()
-            if bad_member:
-                return "invalid",f"ZIP CRC check failed for member: {bad_member}"
-            return "validated_limited","ZIP directory and member CRC checks passed; no extraction performed."
+                members=archive.infolist()
+                total_uncompressed=sum(item.file_size for item in members)
+                if total_uncompressed > MAX_ZIP_UNCOMPRESSED_BYTES:
+                    return "not_validated","ZIP CRC scan skipped: declared uncompressed size exceeds 256 MiB safety limit."
+                bad_member=archive.testzip()
+            if bad_member: return "invalid",f"ZIP CRC check failed for member: {bad_member}"
+            return "validated_limited","ZIP directory and member CRC checks passed within the 256 MiB limit; no extraction performed."
         except (OSError,zipfile.BadZipFile,RuntimeError) as exc:
             return "invalid",f"ZIP validation failed: {type(exc).__name__}: {exc}"
     if kind == "Windows executable (PE candidate)":
-        if len(header) < 64:
-            return "truncated_suspected","MZ header is too short for a DOS header."
-        pe_offset = int.from_bytes(header[60:64],"little")
-        if pe_offset > size - 4:
-            return "truncated_suspected","PE header offset points beyond file bounds."
-        return "validated_limited","MZ signature and plausible header length only; executable not parsed or run."
+        if len(header)<64: return "truncated_suspected","MZ header is too short for a DOS header."
+        pe_offset=int.from_bytes(header[60:64],"little")
+        if pe_offset > size-4: return "truncated_suspected","PE header offset points beyond file bounds."
+        with path.open("rb") as stream:
+            stream.seek(pe_offset)
+            pe_signature=stream.read(4)
+        if pe_signature != b"PE\x00\x00":
+            return "signature_only","MZ signature present, but PE signature was not confirmed; executable was not run."
+        return "validated_limited","MZ and PE signatures confirmed; executable was not parsed or run."
     if kind == "ELF executable/object":
-        return "validated_limited","ELF magic present; executable/object was not parsed or run."
+        return "signature_only","ELF magic present; executable/object was not parsed or run."
     if kind in {"PNG","JPEG","SQLite database","GZIP","RIFF container"}:
         return "signature_only","Recognized leading signature only; full validation is not implemented."
     if path.suffix.lower() in {".bin",".xdf",".fsd",".rom",".hex"}:
@@ -65,18 +69,17 @@ def validate_known_container(path: Path, kind: str, size: int, header: bytes, ta
     return "not_validated","No format-specific structural validator is available."
 
 def inspect_file(path: Path, root: Path) -> dict[str,Any]:
-    row = {"path":path.relative_to(root).as_posix(),"extension":path.suffix.lower() or "[none]",
-           "size_bytes":None,"sha256":"","detected_type":"unknown","extension_match":"not_applicable",
-           "read_status":"not_read","structure_status":"not_checked","classification":"unknown_format",
-           "duplicate_group":"","duplicate_count":1,"mtime_ns_before":None,"mtime_ns_after":None,
-           "size_before":None,"size_after":None,"notes":""}
+    row={"path":path.relative_to(root).as_posix(),"extension":path.suffix.lower() or "[none]",
+         "size_bytes":None,"sha256":"","detected_type":"unknown","extension_match":"not_applicable",
+         "read_status":"not_read","structure_status":"not_checked","classification":"unknown_format",
+         "duplicate_group":"","duplicate_count":1,"mtime_ns_before":None,"mtime_ns_after":None,
+         "size_before":None,"size_after":None,"notes":""}
     try:
-        before = path.stat(follow_symlinks=False)
+        before=path.stat(follow_symlinks=False)
         if not stat.S_ISREG(before.st_mode):
-            row.update(read_status="skipped_non_regular_file",classification="skipped")
-            return row
-        row["mtime_ns_before"],row["size_before"] = before.st_mtime_ns,before.st_size
-        digest,size,header,tail = hashlib.sha256(),0,b"",b""
+            row.update(read_status="skipped_non_regular_file",classification="skipped"); return row
+        row["mtime_ns_before"],row["size_before"]=before.st_mtime_ns,before.st_size
+        digest,size,header,tail=hashlib.sha256(),0,b"",b""
         with path.open("rb") as stream:
             while True:
                 chunk=stream.read(CHUNK_SIZE)
@@ -89,8 +92,7 @@ def inspect_file(path: Path, root: Path) -> dict[str,Any]:
                    sha256=digest.hexdigest(),detected_type=detect_type(header),read_status="read_ok")
         if before.st_size!=size or after.st_size!=size or before.st_mtime_ns!=after.st_mtime_ns:
             row.update(read_status="changed_during_scan",classification="changed_during_scan",
-                       notes="File metadata changed during scan.")
-            return row
+                       notes="File metadata changed during scan."); return row
         expected=expected_type(row["extension"])
         if expected: row["extension_match"]="match" if row["detected_type"] in expected else "mismatch"
         structure,notes=validate_known_container(path,row["detected_type"],size,header,tail)
@@ -103,8 +105,7 @@ def inspect_file(path: Path, root: Path) -> dict[str,Any]:
         else: classification="readable_unvalidated"
         row["classification"]=classification
     except OSError as exc:
-        row.update(read_status="read_error",classification="read_error",
-                   notes=f"{type(exc).__name__}: {exc}")
+        row.update(read_status="read_error",classification="read_error",notes=f"{type(exc).__name__}: {exc}")
     return row
 
 def iter_source_files(root: Path, output: Path):
