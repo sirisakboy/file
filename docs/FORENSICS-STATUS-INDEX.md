@@ -21,13 +21,13 @@ This page records the metadata-only index generated from the one-time GitHub Act
 
 One file was flagged for an extension/signature mismatch:
 
-- `pdfcoffee.com_data-base-ecu-honda-pdf-free.pdf` — scanner detected HTML rather than PDF.
+- `pdfcoffee.com_data-base-ecu-honda-pdf-free.pdf` — scanner detected `UTF-8 text`, not a PDF signature.
 
-This is a metadata-level flag only. Preserve the original and verify provenance separately; do not rename or replace it based on this result alone.
+This is a metadata-level flag only. It does not establish that the content is HTML, corrupt, or safe to rename. Preserve the original and verify provenance separately.
 
 ## Rebuild the detailed index
 
-The companion script `scripts/build_forensics_status_index.py` reads scanner JSON and `CATALOG.csv`, then creates a per-file CSV and summary Markdown report.
+The companion script `scripts/build_forensics_status_index.py` reads scanner JSON and `CATALOG.csv`, then creates a per-file CSV and summary Markdown report. The current catalog header is `category,path,extension,detected_format,size_bytes,sha256`; the script joins by exact `path` and also reports catalog-only paths.
 
 ```bash
 python scripts/build_forensics_status_index.py \
