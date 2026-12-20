@@ -1,0 +1,392 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="Some parameters may not be supported by your ECU model. They will always be zero." />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Hava" />
+    <Group English="Consumption"
+           Translate="Tüketim" />
+    <Group English="Cylinder 1"
+           Translate="Silindir 1" />
+    <Group English="Cylinder 2"
+           Translate="Silindir 2" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="EVAP"
+           Translate="EVAP" />
+    <Group English="Fuel"
+           Translate="Yakıt" />
+    <Group English="Main"
+           Translate="Menü" />
+    <Group English="Spark"
+           Translate="Kıvılcım" />
+    <Group English="Throttle"
+           Translate="TPS" />
+    <Group English="Unknown"
+           Translate="Bilinmeyen" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="0x1098" Display="Denge Sensörü Arızası" />
+    <Enum Value="0x1105" Display="Rölanti Hız Aktüatörü TEV voltajı çok yüksek" />
+    <Enum Value="0x1116" Display="Motor sıcaklığı sınırı aşıyor" />
+    <Enum Value="0x1117" Display="Rölanti Hız Aktüatörü TEV voltajı çok düşük" />
+    <Enum Value="0x1118" Display="Rölanti Hız Aktüatörü TEV açık devre" />
+    <Enum Value="0x1136" Display="K-Line bağlantı kesme hatası" />
+    <Enum Value="0x2177" Display="Hava/Yakıt oranı kapalı döngü kendi kendine öğrenme değeri üst sınırı aşıyor" />
+    <Enum Value="0x2178" Display="Hava/Yakıt oranı kapalı döngü kendi kendine öğrenme değeri alt sınırı aşıyor" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="ACC_ENRICH"
+           DispName="Hızlan. Zenginleştirme"
+           Description="Gaz kelebeği hızla yükseltildiğinde, ECU hava/yakıt karışımını zenginleştirmek için daha fazla yakıt ister." />
+    <Param UID="ACCELERATION"
+           DispName="Araç Hızlandırma"
+           Description="Aracın ivmesi (araç hızının matematiksel farkı).
+                        Araç hızı düştüğünde bu parametre negatiftir.
+                        Bu parametrenin formülü ve birimi bilinmiyor." />
+    <Param UID="ALT_CORR"
+           DispName="Rakım Düzeltme"
+           Description="Yükseklik düzeltme faktörü" />
+    <Param UID="ALTITUDE"
+           DispName="Rakım"
+           Description="Deniz seviyesinden yükseklik, Atmosfer Basıncı ve Emilen Hava Sıcaklığından hesaplanır." />
+    <Param UID="BARO_PRESS"
+           DispName="Barometrik basınç"
+           Description="Ortam atmosferik basıncı" />
+    <Param UID="BAT_VOLT"
+           DispName="Akü Voltajı"
+           Description="Akü voltajı motor kapalıyken 11,7 V'un üzerinde ve motor çalışırken 14V ile 16V arasında olmalıdır" />
+    <Param UID="CLOSED_LOOP"
+           DispName="Kapalı Döngü Etkin"
+           Description="O2 sensörleri, mükemmel hava/yakıt karışımını hesaplamak için kullanılan egzozdaki oksijeni ölçer." />
+    <Param UID="DECEL_CUTOFF"
+           DispName="Yavaşlama Yakıt Kesme"
+           Description="Motor yükü çok düşük olduğunda (gaz kelebeği hızla bırakılır), yakıt enjeksiyonu kısa bir süre için durdurulur." />
+    <Param UID="DECEL_CUTOFF2"
+           DispName="Yavaşl.Yakıt Kesintisi 2"
+           Description="Bu parametre 'Yavaşlama Yakıt Kesme' ile aynıdır." />
+    <Param UID="DTC_COUNT"
+           DispName="DTC Sayısı"
+           Description="ECU tarafından bildirilen hata kodlarının (DTC'ler) sayısı
+                        Bu parametrenin panoda görüntülenmesi gerekli değildir.
+                        'All Fault Codes' parametresi, birden fazla DTC varsa DTC sayısını gösterir" />
+    <Param UID="ECONOMY_CTRL"
+           DispName="Eko.Yakıt Kontrolü"
+           Description="Yakıt kontrol işlemi etkinleştirildi (ekonomik yakıt tüketimi)" />
+    <Param UID="ECT_TEMP"
+           DispName="Soğutucu Sıcaklığı"
+           Description="Su soğutmalı motorlar 95 santigrat derecenin üzerine çıkmamalıdır." />
+    <Param UID="ECT_VOLT"
+           DispName="ECT Sensör Voltajı"
+           Description="Motor Soğutucu Sıcaklık (ECT) sensörünün veya Motor Silindir Kafası Sıcaklık (EHT) sensörünün voltajı." />
+    <Param UID="ENG_LOAD"
+           DispName="Motor yükü"
+           Description="Hesaplanan motor yükü.
+                        Motor kapalıysa, ECU aptalca bir motor yükünün %100 olduğunu bildirir" />
+    <Param UID="ENG_OFF"
+           DispName="Motor kapalı"
+           Description="Motor çalışmıyor" />
+    <Param UID="ENG_ON_TIME"
+           DispName="Motor Çalışma Süresi"
+           Description="Motorun çalışma süresi.
+                        Kesinlik 22 saniyedir." />
+    <Param UID="ENG_RUNNING"
+           DispName="Çalışan motor"
+           Description="Motor çalışıyor" />
+    <Param UID="ENG_SPEED"
+           DispName="Motor Hızı"
+           Description="Motorun dönüş hızı(Devri)" />
+    <Param UID="ENG_STABLE"
+           DispName="Motor Stabil"
+           Description="Kranklama bittikten sonra motor stabil çalışıyor
+                        Bu parametre yalnızca BOSCH MSE 6.0 'yeni' için mevcuttur" />
+    <Param UID="ENG_STABLE2"
+           DispName="Motor Dengesi 2"
+           Description="Bu parametre 'Motor Stabil' ile aynıdır, ancak yalnızca yeni MSE 6.0'da mevcuttur." />
+    <Param UID="EVAP_ACTIVE"
+           DispName="Tahliye Vanası Aktif"
+           Description="Evaporatif Emisyon Kontrol Sistemi (EVAP), benzin buharlarının yakıt deposundan çevreye kaçmasını önlemek için kullanılır.
+                        EVAP Sistemi boşaltma valfini kontrol eder" />
+    <Param UID="EVAP_DUTY"
+           DispName="Karbon Kanister Valfi"
+           Description="Evaporatif bidon boşaltma valfi solenoidinin açılması (görev döngüsü)" />
+    <Param UID="EVAP_INJECT"
+           DispName="EVAP Bağl.Yakıt enj."
+           Description="İlgili EVAP bidonu yakıt enjeksiyonu" />
+    <Param UID="EVAP_LOAD"
+           DispName="EVAP Yük Oranı"
+           Description="EVAP bidonu yük oranı" />
+    <Param UID="EVAP_REFINARY"
+           DispName="EVAP Rafineri Oranı"
+           Description="Yakıtın EVAP bidonu rafineri oranı" />
+    <Param UID="FAN_RELAY"
+           DispName="Fan Rölesi"
+           Description="ECU Pim D4, motor ısındığında soğutma fanını çalıştıran fan rölesini açar." />
+    <Param UID="FAULT_CODE1"
+           DispName="Hata Kodu 1"
+           Description="İlk hata kodu
+                        Bu parametrenin panoda görüntülenmesi gerekli değildir.
+                        'Tüm Hata Kodları' parametresi bu DTC'yi içerir." />
+    <Param UID="FAULT_CODE2"
+           DispName="Hata Kodu 2"
+           Description="İkinci hata kodu
+                        Bu parametrenin panoda görüntülenmesi gerekli değildir.
+                        'Tüm Hata Kodları' parametresi bu DTC'yi içerir." />
+    <Param UID="FAULT_STATUS1"
+           DispName="Hata Durumu 1"
+           Description="İlk hata kodunun DTC durum işaretleri (onaltılık).
+                        Bu parametrenin panoda görüntülenmesi gerekli değildir.
+                        'Tüm Hata Kodları' parametresi bu DTC'yi içerir." />
+    <Param UID="FAULT_STATUS2"
+           DispName="Hata Durumu 2"
+           Description="İkinci hata kodunun DTC durum işaretleri (onaltılık).
+                        Bu parametrenin panoda görüntülenmesi gerekli değildir.
+                        'Tüm Hata Kodları' parametresi bu DTC'yi içerir." />
+    <Param UID="FLAG_UNKNOWN_1"
+           DispName="Bilinmeyen  1"
+           Description="Anlamı Bilinmiyor" />
+    <Param UID="FLAG_UNKNOWN_2"
+           DispName="Bilinmeyen  2"
+           Description="Anlamı Bilinmiyor" />
+    <Param UID="FLAG_UNKNOWN_3"
+           DispName="Bilinmeyen 3"
+           Description="Anlamı Bilinmiyor" />
+    <Param UID="FUEL_CONSUM"
+           DispName="Yakıt tüketimi"
+           Description="Yakıt Akışı ve Araç Hızından hesaplanan 100 km'de litre cinsinden yakıt tüketimi.
+                        'Yavaşlama Yakıt Kesme' parametresi aktif olduğunda yakıt tüketimi sıfırdır.
+                        DİKKAT: Motor çalışıyor ancak motosiklet hareket etmiyorsa (Araç Hızı) = 0) yakıt tüketimi maksimum değer olacaktır (256 Litre / 100 km)
+                        ÖNEMLİ: Motosiklette araç hız sensörü yoksa ECU bu parametreyi hesaplayamaz." />
+    <Param UID="FUEL_ECONOMY"
+           DispName="Yakıt ekonomisi"
+           Description="Litre başına km cinsinden yakıt ekonomisi" />
+    <Param UID="FUEL_FLOW"
+           DispName="Yakıt Akışı"
+           Description="Saatte litre cinsinden yakıt akış hızı
+                        Bu, yakıt enjektörlerinin açık olduğu ve yakıtın silindirlere girdiği süre olan Enjektör Darbe Genişliğinden hesaplanır." />
+    <Param UID="FUEL_LEARNING"
+           DispName="Yakıt Kendi Kendine Öğr."
+           Description="Kendi kendine öğrenme modunda ECU, mükemmel hava/yakıt oranını elde etmek için
+                        mevcut hıza ve yüke göre ne kadar yakıt enjekte edilmesi gerektiğini öğrenir.
+                        Kendi kendine öğrenme verileri, flash bellekteki BLM tablosunda depolanır." />
+    <Param UID="HARDW_VER"
+           DispName="Donanım Sürüm"
+           Description="Donanım sürümü (ECU etiketinde yazılıdır)" />
+    <Param UID="IACV_OPEN"
+           DispName="IACV Açılışı"
+           Description="Bu parametrenin anlamı bilinmiyor." />
+    <Param UID="IACV_POS"
+           DispName="IACV Kademeli Konumu"
+           Description="0'dan 255'e kadar olan adımlarla IACV kademeli motor konumu.
+                        Rölanti Havası Kontrol Valfi, rölanti devrinde motora giren hava miktarını düzenler" />
+    <Param UID="IAT_TEMP"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Motora giren havanın sıcaklığı." />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensör Voltajı"
+           Description="Emme Havası Sıcaklığı (IAT) sensörünün voltajı.
+                        Sensör çoğunlukla MAP sensörüne yerleştirilmiştir." />
+    <Param UID="IDLE_EXCEED"
+           DispName="Rolanti Aşıldı"
+           Description="Motor rölantiden daha hızlı çalışıyor (&gt; 2000 rpm)." />
+    <Param UID="IGN_ANGLE1"
+           DispName="Silindir1 AteşlemeAçısı"
+           Description="Silindir 1 için kıvılcım oluşturulduğunda krank milinin konumu (derece olarak)" />
+    <Param UID="IGN_CHARGE"
+           DispName="Ateşleme Bob.Şarj Sür."
+           Description="Ateşleme bobini şarj süresi. (daha uzun aralık = daha güçlü kıvılcım)" />
+    <Param UID="INJ_PULSE1"
+           DispName="Enjektör1 DarbeGenişliği"
+           Description="Silindir 1 enjektör darbe genişliği. (daha uzun darbe = daha fazla yakıt)" />
+    <Param UID="INJ_PULSE2"
+           DispName="Enjektör2 DarbeGenişliği"
+           Description="Silindir 2 enjektör darbe genişliği. (daha uzun darbe = daha fazla yakıt)" />
+    <Param UID="INJECT_PHASE"
+           DispName="Enjektör Aşaması"
+           Description="Enjektör Aşaması.
+                        Bu parametrenin anlamı bilinmiyor." />
+    <Param UID="KEY_ON_TIME"
+           DispName="Kontak-Açıkken GeçenSüre"
+           Description="Kontak anahtarının açılmasından bu yana geçen süre.
+                        Kesinlik 60 saniyedir." />
+    <Param UID="LTFT"
+           DispName="Uzun Süreli Yakıt Ayarı"
+           Description="Uzun Süreli Yakıt Ayarı (kendi kendine öğrenerek öğrenilir)" />
+    <Param UID="MAF_RATE"
+           DispName="Kütle hava akışı"
+           Description="Saatte kg cinsinden motora giren kütle hava akışı" />
+    <Param UID="MAIN_RELAY"
+           DispName="Ana röle"
+           Description="Pim 5'teki (E1) ana röle açıktır ve motosiklete akü gücü verir." />
+    <Param UID="MANU_DATE"
+           DispName="Üretim tarihi"
+           Description="Üretim tarihi." />
+    <Param UID="MAP_PRESS"
+           DispName="Manifold Hava Basıncı"
+           Description="Kilo Pascal cinsinden giriş havası manifoldundaki mutlak basınç" />
+    <Param UID="MAP_VOLT"
+           DispName="MAP Sensör Voltajı"
+           Description="MAP sensörünün voltajı" />
+    <Param UID="MIL_STATUS"
+           DispName="MIL Status"
+           Description="The Malfunction Indicator Light ('MIL') shows that a fault is present when it is on or flashing." />
+    <Param UID="O2_HEATER1"
+           DispName="O2 Sensörü 1 Isıtıcı"
+           Description="Oksijen sensörü ısıtıcısı, sensörü yaklaşık 1 dakika süren çalışma sıcaklığına getirir." />
+    <Param UID="O2_HEATER2"
+           DispName="O2 Sensörü 2 Isıtıcı"
+           Description="Oksijen sensörü ısıtıcısı, sensörü yaklaşık 1 dakika süren çalışma sıcaklığına getirir." />
+    <Param UID="O2_LONG_TERM1"
+           DispName="O2 Sensörü1 UzunSüreli"
+           Description="Oksijen sensörü 1 uzun vadeli yakıt düzeltmesi (entegre)" />
+    <Param UID="O2_LONG_TERM2"
+           DispName="O2 Sensörü2 UzunSüreli"
+           Description="Oksijen sensörü 2 uzun vadeli yakıt düzeltmesi (entegre)" />
+    <Param UID="O2_SHORT_TERM1"
+           DispName="O2 Sensörü1 KısaSüreli"
+           Description="Oksijen sensörü 1 kısa süreli yakıt düzeltmesi (entegre)" />
+    <Param UID="O2_SHORT_TERM2"
+           DispName="O2 Sensörü2 KısaSüreli"
+           Description="Oksijen sensörü 2 kısa süreli yakıt düzeltmesi (entegre)" />
+    <Param UID="O2_VOLT1"
+           DispName="O2 Sensörü1 Voltajı"
+           Description="O2 sensörünün voltajı.
+                        Bu, kapalı döngü modunda 100 mV ile 900 mV arasında salınım yapmalıdır." />
+    <Param UID="O2_VOLT2"
+           DispName="O2 Sensörü2 Voltajı"
+           Description="O2 sensörünün voltajı.
+                        Bu, kapalı döngü modunda 100 mV ile 900 mV arasında salınım yapmalıdır." />
+    <Param UID="OPER_TEMP"
+           DispName="Motor Sıcak"
+           Description="Motor çalışma sıcaklığına (80 santigrat derece) ulaştı" />
+    <Param UID="PARTCODE"
+           DispName="Bosch Parça Kodu"
+           Description="Bosch Parça Kodu" />
+    <Param UID="PARTCODEA"
+           DispName="Bosch Parça Kodu A"
+           Description="Bosch Parça Kodu A" />
+    <Param UID="PUMP_RELAY"
+           DispName="Yakıt Pompası Rölesi"
+           Description="Yakıt pompası rölesi açık.
+                        Yakıt pompası çalışıyor ve yakıt enjektörleri için basınç oluşturuyor." />
+    <Param UID="RUN_TIME"
+           DispName="Çalışma Süresi"
+           Description="Motorun çalıştığı süre" />
+    <Param UID="SLEW_EVAP"
+           DispName="Bidon Tahliye Vanası"
+           Description="Evaporatif kanister boşaltma valfini kontrol eder" />
+    <Param UID="SLEW_FAN"
+           DispName="Fan"
+           Description="Fan rölesini açar/kapatır" />
+    <Param UID="SLEW_FUELPUMP"
+           DispName="Benzin pompası"
+           Description="Yakıt pompası rölesini açar / kapatır" />
+    <Param UID="SLEW_IACV"
+           DispName="IACV Kademeli Konumu"
+           Description="IACV Step motorunu verilen konuma hareket ettirir (0 ... 255)" />
+    <Param UID="SLEW_IDLESPEED"
+           DispName="Hedef Rölanti Hızı"
+           Description="Rölanti hızını kontrol eder" />
+    <Param UID="SLEW_MIL"
+           DispName="Arıza Işığı"
+           Description="Arıza gösterge lambasını (MIL) açar / kapatır" />
+    <Param UID="SLEW_UNK_14"
+           DispName="Bilinmeyen Par.14"
+           Description="Lütfen bu dönüş parametresinin motosikletiniz üzerindeki etkisini test edin ve EgeMotor ile iletişime geçin." />
+    <Param UID="SLEW_UNK_15"
+           DispName="Bilinmeyen Par. 15"
+           Description="Lütfen bu dönüş parametresinin motosikletiniz üzerindeki etkisini test edin ve EgeMotor ile iletişime geçin." />
+    <Param UID="SLEW_UNK_18"
+           DispName="Bilinmeyen Par.18"
+           Description="Lütfen bu dönüş parametresinin motosikletiniz üzerindeki etkisini test edin ve EgeMotor ile iletişime geçin." />
+    <Param UID="SLEW_UNK_1E"
+           DispName="Bilinmeyen Par.1E"
+           Description="Lütfen bu dönüş parametresinin motosikletiniz üzerindeki etkisini test edin ve EgeMotor ile iletişime geçin." />
+    <Param UID="SLEW_UNK_38"
+           DispName="Bilinmeyen Par.38"
+           Description="Lütfen bu dönüş parametresinin motosikletiniz üzerindeki etkisini test edin ve EgeMotor ile iletişime geçin." />
+    <Param UID="SOFT_VER"
+           DispName="Yazılım. Sürüm"
+           Description="Bosch Yazılım Numarası" />
+    <Param UID="START_RELAY"
+           DispName="Başlatma Rölesi"
+           Description="Çalıştırma rölesini kontrol eden ECU üzerindeki Pin 15 (C2) AÇIK" />
+    <Param UID="SYSTEM_NAME"
+           DispName="Sistem Adı"
+           Description="Sistem Adı (çoğunlukla motosiklet modeli)" />
+    <Param UID="TARG_IDLE"
+           DispName="Hedef Rölanti Hızı"
+           Description="Hedef rölanti hızı, sürüş sırasında yaklaşık 2000 rpm'dir ve gaz kelebeği birkaç saniye serbest bırakıldıktan sonra yaklaşık 1400 rpm'ye düşürülür." />
+    <Param UID="TARG_IDLE_BASE"
+           DispName="Hedef Boşta Temel Hız"
+           Description="Hedef rölanti taban hızı, motor soğukken yaklaşık 1800 rpm'de başlar ve motor ısınırken yavaş yavaş 1400 rpm'ye düşürülür." />
+    <Param UID="TEV_ACT"
+           DispName="TEV Aktüatörü Aktif"
+           Description="Bosch TEV Aktüatörü çalışıyor" />
+    <Param UID="THROTTLE_HIGH"
+           DispName="TP Yüksek"
+           Description="Gaz kelebeği konumu %35'in üzerinde" />
+    <Param UID="TOT_FUEL"
+           DispName="Toplam Yakıt Tüketimi"
+           Description="ECU tarafından hesaplanan mililitre cinsinden toplam yakıt tüketimi." />
+    <Param UID="TPS_ABS"
+           DispName="TP Mutlak"
+           Description="Yüzde cinsinden mutlak gaz kelebeği konumu.
+                        TPS sensör voltajından hesaplanır." />
+    <Param UID="TPS_INVALID"
+           DispName="Kısma Geçersiz"
+           Description="Gaz kelebeği konumu bilinmiyor veya geçersiz" />
+    <Param UID="TPS_MAX"
+           DispName="Kısma Maksimum"
+           Description="Gaz kelebeği maksimum konumda." />
+    <Param UID="TPS_REL"
+           DispName="Kısma Bağıl"
+           Description="Yüzde cinsinden bağıl gaz kelebeği konumu şu şekilde hesaplanır:
+                        Bağıl Gaz Kelebeği = Gaz Kelebeği Mutlak - Gaz Kelebeği Sıfır konumu." />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensör Voltajı"
+           Description="Gaz kelebeği konum sensörü voltajı." />
+    <Param UID="TPS_ZERO"
+           DispName="Gaz Kelebeği Sıfır"
+           Description="Gaz kelebeği sıfır konumunda (Gaz serbest bırakılmış)." />
+    <Param UID="TPS_ZERO2"
+           DispName="Gaz Kelebeği Sıfır 2"
+           Description="Bu parametre 'Throttle Sıfır' ile aynıdır." />
+    <Param UID="VAL_UNKNOWN_A"
+           DispName="Bilinmeyen Değer A"
+           Description="Bu değerin anlamı bilinmiyor" />
+    <Param UID="VAL_UNKNOWN_B"
+           DispName="Bilinmeyen Değer B"
+           Description="Bu değerin anlamı bilinmiyor" />
+    <Param UID="VAL_UNKNOWN_C"
+           DispName="Bilinmeyen Değer C"
+           Description="Bu değerin anlamı bilinmiyor" />
+    <Param UID="VEH_MOV"
+           DispName="Araç Hareketi"
+           Description="Araç hız sensörü aracın hareket ettiğini gösterir." />
+    <Param UID="VEH_SPEED"
+           DispName="Araç hızı"
+           Description="Km / saat cinsinden sürüş hızı.
+                        DİKKAT: Bu parametre yalnızca ECU pin H4'e bir araç hız sensörü bağlıysa geçerlidir.
+                        Modern motosikletlerde araç hızı ABS sistemi tarafından ölçülür." />
+    <Param UID="VIN_NUMBER"
+           DispName="VIN Numarası"
+           Description="Araç Kimlik Numarası(Şase Numarasıda denilebilir)" />
+  </Parameters>
+</TranslateEcu>

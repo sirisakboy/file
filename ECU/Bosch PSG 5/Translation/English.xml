@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <FaultCodes>
+    <Enum Value="00080" Display="Fuel quantity solenoid valve output stage error" />
+    <Enum Value="00081" Display="Fuel quantity solenoid valve" />
+    <Enum Value="00082" Display="Angle sensor / IWZ system" />
+    <Enum Value="00083" Display="Angle sensor / IWZ system" />
+    <Enum Value="00084" Display="Control unit temperature too high" />
+    <Enum Value="00085" Display="Control unit temperature sensor" />
+    <Enum Value="00086" Display="Battery voltage out of range" />
+    <Enum Value="00087" Display="Timing device control. Permanent control deviation" />
+    <Enum Value="00088" Display="Fuel quantity / Timing solenoid valve" />
+    <Enum Value="00089" Display="BIP Fault (Begin of Injection Point)" />
+    <Enum Value="00090" Display="Engine speed signal" />
+    <Enum Value="00091" Display="Engine speed signal" />
+    <Enum Value="00092" Display="CAN Bus (sporadic)" />
+    <Enum Value="00093" Display="CAN Bus Error" />
+    <Enum Value="00094" Display="Selftest Error" />
+    <Enum Value="00300" Display="Selftest: EEPROM contains corrupt data (invalid complement bytes)" />
+    <Enum Value="00301" Display="Selftest: I2C bus error or EEPROM defect" />
+    <Enum Value="00302" Display="Selftest: ADC channel reading defect" />
+    <Enum Value="00303" Display="Selftest: The ROM has been re-programmed with invalid data" />
+    <Enum Value="00304" Display="Selftest: CAN bus chip defect" />
+    <Enum Value="00305" Display="Selftest: Fuel Quantity (Main) Valve no voltage or driver defect" />
+    <Enum Value="00306" Display="Selftest: Fuel Quantity (Main) Valve no voltage" />
+  </FaultCodes>
+  <Parameters>
+    <Param UID="CHANNEL_00"
+           DispName="Internal Temp Sensor"
+           Description="Channel 0, Analog input
+                        The voltage of the ECU's internal temperature sensor." />
+    <Param UID="CHANNEL_01"
+           DispName="Programming Voltage"
+           Description="Channel 1, Analog input
+                        For programming the EPROM the processor needs 12.5 Volt.
+                        The programming voltage must be applied externally and must be enabled internally.
+                        ATTENTION: Bosch is so STUPID that for each ECU model they use a different voltage divider.
+                        This formula shows the correct voltage for ECUs used in Opel, while for Ford it shows the double voltage." />
+    <Param UID="CHANNEL_02"
+           DispName="Battery Voltage"
+           Description="Channel 2, Analog input" />
+    <Param UID="CHANNEL_03"
+           DispName="Fuel Quant. Valve Voltage"
+           Description="Channel 3, Analog input
+                        The voltage at the fuel quantity (main) valve when the output power transistors are open.
+                        If you see 0 Volt here either the main valve is not connected or the ECU is defect.
+                        When the engine is running you see varying voltages between 0 Volt and battery voltage." />
+    <Param UID="CHANNEL_04"
+           DispName="Fuel Quant. Valve Current"
+           Description="Channel 4, Analog input
+                        The current through the fuel quantity (main) valve when the output power transistors are closed.
+                        When the engine is running you see varying currents between 0 Ampere and 13 Ampere." />
+    <Param UID="DPHI"
+           DispName="dPhi"
+           Description="ECU configuration parameter" />
+    <Param UID="ECU_ID"
+           DispName="ECU ID"
+           Description="" />
+    <Param UID="ENG_ACTIVE"
+           DispName="ECU Pin 5"
+           Description="This parameter shows if the ECU input pin 5 has voltage (12 Volt).
+                        It depends on the vehicle what this pin is used for." />
+    <Param UID="ID_BOOTLOADER"
+           DispName="Bootloader Software"
+           Description="Version of bootloader from Bosch" />
+    <Param UID="ID_DRIVE"
+           DispName="Drive Software"
+           Description="Version of main software from Bosch" />
+    <Param UID="ID_HARDWARE"
+           DispName="Hardware Number"
+           Description="Hardware number from Bosch" />
+    <Param UID="ID_MANUFACT"
+           DispName="Manufacturer OEM"
+           Description="Manufacturer OEM part number" />
+    <Param UID="ID_PUMP_NO"
+           DispName="Pump Bosch Nº"
+           Description="Software number from Bosch" />
+    <Param UID="ID_PUMP_SERIAL"
+           DispName="Pump Serial Nº"
+           Description="Individual number" />
+    <Param UID="IMMO_INVALID"
+           DispName="Ford Immo Key Invalid"
+           Description="This parameter is only used in ECUs with firmware for the Ford Immo system.
+                        If this is enabled the main ECU has tried to access the PSG 5 with an invalid Immo key over CAN bus.
+                        In this case you must execute the 'Reset Immo Key' procedure to marry both ECU's." />
+    <Param UID="IMMO_PROGRAMMED"
+           DispName="Ford Immo Key Programmed"
+           Description="This parameter is only used in ECUs with firmware for the Ford Immo system.
+                        If this is enabled the Immo Key has been programmed.
+                        If this is disabled the Immo Key has been reset and can be programmed by the main ECU over CAN bus." />
+    <Param UID="PHI1"
+           DispName="Phi 1"
+           Description="ECU configuration parameter" />
+    <Param UID="SERIAL"
+           DispName="Serial"
+           Description="The first 12 digits of a 20 digit number which is stored in the EEPROM of the ECU.
+                        The meaning of this number is unknown." />
+  </Parameters>
+</TranslateEcu>

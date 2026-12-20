@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" EcuModel="Bosch PSG 5 (Fake 1)" MacroFile="" >
+  <Help>
+    Into this file you must enter the captured data between ECU and Scantool.
+    You can capture data in Sniff Mode. (see Help)
+    Then you can modify this data byte by byte in the window 'ECU Emulator' to study the effect on the display of the scantool.
+
+    Attribute RxBytes = The command  bytes that HUD ECU Hacker receives from the scantool.
+    Text of Command   = The response bytes that HUD ECU Hacker sends to the scantool (emulating the ECU response).
+    
+    The RxBytes may end with XX (see: 83) which means that values and amount of the following bytes are ignored.
+
+    ATTENTION:
+    If a OBD2 command sends multiple responses for one command (see: 09 04) each response must be written into a separate line.
+
+    This file must only contain the payload bytes (displayed in parenthesis in the Trace pane).
+    HUD ECU Hacker will create complete packets with checksum from this data.
+  </Help>
+  <!-- Do not edit Config, KLine, CanBus manually. The values can be changed in the Emulator window with the button 'Configure'. -->
+  <Config Protocol="KW 1281">
+    <KLine Baudrate="9600" BusInit="FiveBaud" FiveBaud="0xF1" Keywords="8C 51" EcuAddr="0xF1" />
+    <CanBus />
+  </Config>
+  <Kw1281 CounterStart="0">
+    Normally the block counter starts with 1, while some ECU's start with 0.
+  </Kw1281>
+  <Commands>
+    <Command RxBytes="00">
+      F6 39 30 35 30 31 30 39 39 34 45 46 43 30
+      F6 36 32 5F 32 2E 56 35 30 43 30 36 32 5F
+      F6 30 2E 50 36 34 31 34 36 37 30 34 35 30
+      F6 32 33 37 38 32 20 20 20
+    </Command>
+    <Command RxBytes="01 01 00 AE">
+      FE 20
+    </Command>
+    <Command RxBytes="01 04 04 02">
+      FE B5 FF E4 1C
+    </Command>
+    <Command RxBytes="01 0C 04 40">
+      FE 34 35 38 34 35 39 33 39 30 33 39 30
+    </Command>
+    <Command RxBytes="01 01 1F D7">
+      FE FB
+    </Command>
+    <Command RxBytes="01 01 04 86">
+      FE 10
+    </Command>
+    <Command RxBytes="05">
+      09
+    </Command>
+    <Command RxBytes="06">
+      NoResponse
+    </Command>
+    <Command RxBytes="07">
+      FC 51 20 7C 02 9E 02 01 3F 59 20 54 19 0F
+      FC 00 02 9E 5E FF FF FF FF FF FF FF 00 FF
+      FC FF FF FF FF FF FF 00 FF FF FF FF FF FF
+      FC FF 00 FF FF FF FF FF FF FF 00 FF FF FF
+      FC FF FF FF FF 00 FF FF FF FF FF FF FF
+    </Command>
+    <Command RxBytes="09">
+      09
+    </Command>
+    <Command RxBytes="08 00">
+      FB 01 AE
+    </Command>
+    <Command RxBytes="08 01">
+      FB 00 6C
+    </Command>
+    <Command RxBytes="08 02">
+      FB 00 AD
+    </Command>
+    <Command RxBytes="08 03">
+      FB 00 00
+    </Command>
+    <Command RxBytes="08 04">
+      FB 00 00
+    </Command>
+  </Commands>
+</Xml>

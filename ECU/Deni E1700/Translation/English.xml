@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="ACCEL_ASYNC_FUEL"
+           DispName="Acceleration Async. Fuel"
+           Description="Acceleration Asynchronous Fuel Injection
+                        Indicates the amount of fuel that is added asynchronously when the throttle is turned up slowly.
+                        Translation from 加速异步油量" />
+    <Param UID="ACCEL_SYNC_FUEL"
+           DispName="Acceleration Syncr. Fuel"
+           Description="Acceleration Synchronous Fuel Injection
+                        Indicates the amount of fuel that is added simultaneously when the throttle is turned up slowly.
+                        Translation from 加速同步油量" />
+    <Param UID="AFR"
+           DispName="Air / Fuel Ratio"
+           Description="The Air / Fuel Ratio (optimal at 14.7)" />
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="BARO"
+           DispName="Baro Pressure"
+           Description="The barometric (ambient atmospheric) pressure.
+                        This is normally obtained from the MAP sensor." />
+    <Param UID="BIT_ACCEL"
+           DispName="Acceleration"
+           Description="The engine is accelerating" />
+    <Param UID="BIT_ASYNC_INJ"
+           DispName="Async. Injection Enabled"
+           Description="Asynchronous Fuel Injection
+                        Translation from 异步喷油" />
+    <Param UID="BIT_CL_ALLOW"
+           DispName="C/L Allowed"
+           Description="Closed loop allowed" />
+    <Param UID="BIT_CL_ENABLE"
+           DispName="C/L Enabled"
+           Description="Closed loop enabled" />
+    <Param UID="BIT_DECEL"
+           DispName="Deceleration"
+           Description="The engine is decelerating" />
+    <Param UID="BIT_ENG_DRIVING"
+           DispName="Engine Driving"
+           Description="" />
+    <Param UID="BIT_ENG_IDLE"
+           DispName="Engine Idle"
+           Description="" />
+    <Param UID="BIT_JUDGE_CYL"
+           DispName="Judge Cylinder"
+           Description="Meaning unknown. Maybe this means that the cylinder position has been determined successfully?
+                        Translation from 判缸. The first Chinese letter may mean: judge, distinguish, discriminate, decide" />
+    <Param UID="BIT_LEARN_ALLOW"
+           DispName="Fuel Learning Allowed"
+           Description="Fuel self-learning is allowed" />
+    <Param UID="BIT_MIL"
+           DispName="MIL Lamp"
+           Description="The fault indicator lamp is on." />
+    <Param UID="BIT_NUM_TEETH"
+           DispName="Tooth Count"
+           Description="Meaning unknown. Maybe this means that the counting of teeth on the crankshaft sensor was successful?
+                        Translation from 判缸数齿" />
+    <Param UID="BIT_PRE_INJ"
+           DispName="Pre-Injection"
+           Description="Pre-Injection. Fuel is injected once when the ignition key is turned on.
+                        Translation from 预喷油" />
+    <Param UID="BIT_THROT_HIGH"
+           DispName="Throttle High"
+           Description="The throttle is over 50%" />
+    <Param UID="BIT_UNKNOWN_1"
+           DispName="Unknown Flag 1"
+           Description="Same as 'Throttle High' but inverted when the motor is off" />
+    <Param UID="BIT_UNKNOWN_5"
+           DispName="Unknown Flag 5"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_6"
+           DispName="Unknown Flag 6"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_7"
+           DispName="Unknown Flag 7"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_8"
+           DispName="Unknown Flag 8"
+           Description="" />
+    <Param UID="CAL_VER"
+           DispName="Calibration Version"
+           Description="ECU Calibration Version" />
+    <Param UID="CAT_DELAY"
+           DispName="Catalyst Delay"
+           Description="Catalyst early burning delay ignition angle
+                        When the exhaust temperature becomes too high the ignition angle is reduced to protect the catalyst from overheating.
+                        Translation from 触媒早燃推迟点火角" />
+    <Param UID="CAT_PROT_FACT"
+           DispName="Catalyst Protect Enrich"
+           Description="Calayst Protection Enrichment Factor
+                        When the exhaust temperature becomes too high more fuel is injected to protect the catalyst from overheating.
+                        Translation from 触媒保护加浓系数" />
+    <Param UID="COOL_TEMP"
+           DispName="Engine Temperature"
+           Description="Engine Head Temperature (EHT) or Engine Coolant Temperature (ECT)" />
+    <Param UID="COOL_TEMP_VOLT"
+           DispName="ECT Sensor Voltage"
+           Description="Engine Temperature Sensor Voltage" />
+    <Param UID="DECEL_FUEL_CUT"
+           DispName="Deceleration Fuel Cutoff"
+           Description="Rapid deceleration fuel cut off
+                        Translation from 急减速退出油量" />
+    <Param UID="DECEL_SYNC_FUEL"
+           DispName="Deceleration Syncr. Fuel"
+           Description="Deceleration Synchronous Fuel Injection
+                        Indicates the amount of fuel that is reduced simultaneously when the throttle is released slowly.
+                        Translation from 减速同步油量" />
+    <Param UID="DRIVE_CL_CORR"
+           DispName="C/L Correction Driving"
+           Description="Closed loop fuel injection correction under driving conditions" />
+    <Param UID="ECU_MODEL"
+           DispName="ECU Model"
+           Description="The ECU model (E1700)" />
+    <Param UID="FPULSE_ASYNC"
+           DispName="Async. Injection Time"
+           Description="Asynchronous injection pulse width
+                        Translation from 异步喷油脉宽" />
+    <Param UID="FPULSEW"
+           DispName="Injection Time"
+           Description="Interval which the fuel injector opens to inject fuel.
+                        Fuel Pulse Width: longer = more fuel
+                        Translation from 喷油脉宽" />
+    <Param UID="FUEL_LEARN_DRIVE"
+           DispName="Fuel Learning Driving"
+           Description="Fuel self-learning correction under driving conditions" />
+    <Param UID="FUEL_LEARN_IDLE"
+           DispName="Fuel Learning Idle"
+           Description="Fuel self-learning correction under idle conditions" />
+    <Param UID="HARD_VER"
+           DispName="Hardware Version"
+           Description="ECU Hardware Version" />
+    <Param UID="IACV_FOLL_STEP"
+           DispName="IACV Follow Steps"
+           Description="Unit is steps" />
+    <Param UID="IACV_LEARN"
+           DispName="IACV Learning Value"
+           Description="Idle Air Control Valve self-learning offset (in steps)" />
+    <Param UID="IACV_LEARN_ALLOW"
+           DispName="IACV Learning Allowed"
+           Description="IACV self-learning permission sign
+                        Translation from IACV自学习允许标志" />
+    <Param UID="IACV_POS"
+           DispName="IACV Position"
+           Description="The position of the Idle Air Control Valve Stepper Motor (0 ... 255)" />
+    <Param UID="IAT"
+           DispName="Intake Air Temperature"
+           Description="Intake manifold air temperature" />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensor Voltage"
+           Description="Intake manifold air temperature sensor voltage" />
+    <Param UID="IDLE_CL_CORR"
+           DispName="C/L Correction Idle"
+           Description="Closed loop fuel injection correction under idle conditions" />
+    <Param UID="LOAD_ENR_FACT"
+           DispName="Full Load Enrich Factor"
+           Description="Full Load Enrichment Factor" />
+    <Param UID="MANU_DATE"
+           DispName="Manufacture Date"
+           Description="The first 6 digits in the serial number are the manufacturer date." />
+    <Param UID="MAP"
+           DispName="Intake Pressure"
+           Description="Manifold pressure from the Manifold Absolute Pressure (MAP) sensor" />
+    <Param UID="NEUTRAL_SW"
+           DispName="Neutral Gear"
+           Description="The neutral gear is engaged.
+                        NOTE: The Deni E1700 does not have a pin for a neutral gear switch. So this will always be zero." />
+    <Param UID="O2_VOLT"
+           DispName="O2 Sensor Voltage 1"
+           Description="The voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be alternating between 100 mV and 900 mV." />
+    <Param UID="REAL_PRESS"
+           DispName="Real Time Pressure"
+           Description="Real Time Pressure.
+                        Translation from 实时压力" />
+    <Param UID="ROLL"
+           DispName="Roll Over Sensor"
+           Description="The voltage at the Roll-Over sensor." />
+    <Param UID="RPM"
+           DispName="Engine Speed"
+           Description="The current speed of the engine" />
+    <Param UID="SERIAL"
+           DispName="Serial Nº"
+           Description="Serial number ?" />
+    <Param UID="SOFT_VER"
+           DispName="Firmware Version"
+           Description="ECU Firmware Version" />
+    <Param UID="SPDWELL"
+           DispName="Spark Dwell Time"
+           Description="The time the ignition coil is charged with energy (longer = stronger spark)
+                        The ECU calculates this based on battery voltage and speed." />
+    <Param UID="SPRKADV"
+           DispName="Spark Advance Angle"
+           Description="Dynamically advance or retard the spark at idle speed to get a smooth operation. Unit = Crank Angle." />
+    <Param UID="THROT_OPEN_CHANGE"
+           DispName="Throttle Change"
+           Description="Throttle opening change rate" />
+    <Param UID="THROT_OPEN_CHANGE2"
+           DispName="Throttle Change 2"
+           Description="This parameter is identical to parameter 'Throttle Change'." />
+    <Param UID="TPS"
+           DispName="Throttle Position"
+           Description="Throttle opening" />
+    <Param UID="TPS_UNK_2"
+           DispName="Throttle Unknown 2"
+           Description="This parameter seems to be related to the throttle. The meaning is unknown." />
+    <Param UID="TPS_UNK_3"
+           DispName="Throttle Unknown 3"
+           Description="This parameter seems to be related to the throttle. The meaning is unknown." />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensor Voltage"
+           Description="The voltage of the throttle sensor" />
+    <Param UID="VBAT"
+           DispName="Battery Voltage"
+           Description="The voltage of the battery." />
+    <Param UID="WARM_ENR_FACT"
+           DispName="Warm-Up Enrich Factor"
+           Description="Warm-Up Enrichment Factor" />
+    <Param UID="WORK_COND"
+           DispName="Working Condition"
+           Description="The current working condition of the engine" />
+  </Parameters>
+</TranslateEcu>

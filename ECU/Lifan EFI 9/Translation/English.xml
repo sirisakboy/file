@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="ATTENTION: The Lifan ECU is very primitive. It updates the scan parameters only once per second." />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="Cylinder 1 oxygen sensor heater voltage too low" />
+    <Enum Value="0x0032" Display="Cylinder 1 oxygen sensor heater voltage too high" />
+    <Enum Value="0x0051" Display="Cylinder 2 oxygen sensor heater voltage too low" />
+    <Enum Value="0x0052" Display="Cylinder 2 oxygen sensor heater voltage too high" />
+    <Enum Value="0x0130" Display="Cylinder 1 oxygen sensor fault" />
+    <Enum Value="0x0131" Display="Cylinder 1 oxygen sensor voltage too low" />
+    <Enum Value="0x0132" Display="Cylinder 1 oxygen sensor voltage too high" />
+    <Enum Value="0x0150" Display="Cylinder 2 oxygen sensor fault" />
+    <Enum Value="0x0151" Display="Cylinder 2 oxygen sensor voltage too low" />
+    <Enum Value="0x0152" Display="Cylinder 2 oxygen sensor voltage too high" />
+    <Enum Value="0x1410" Display="Secondary air supply valve fault" />
+    <Enum Value="0x1500" Display="Dump valve fault" />
+    <Enum Value="0x1511" Display="Side bracket fault" />
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="BARO"
+           DispName="Atomospheric Pressure"
+           Description="The ambient pressure" />
+    <Param UID="CLOSED_LOOP"
+           DispName="Closed Loop Enabled"
+           Description="The closed loop is enabled
+                        The O2 sensor monitors the exhaust gas to regulate the air/fuel mixture delivered to the engine." />
+    <Param UID="ECT"
+           DispName="Engine Temperature"
+           Description="Engine Coolant / Cylinder Temperature" />
+    <Param UID="FAN_ON"
+           DispName="Fan Running"
+           Description="The fan is running" />
+    <Param UID="FIRST_LOAD"
+           DispName="First Load"
+           Description="The meaning of this parameter is unknown" />
+    <Param UID="FUEL_PUMP"
+           DispName="Fuel Pump Running"
+           Description="The fuel pump is running" />
+    <Param UID="HARD_VER"
+           DispName="Hardware Version"
+           Description="The version of the hardware" />
+    <Param UID="IACV"
+           DispName="IACV Position"
+           Description="The current position of the Idle Air Control Valve (Stepper Motor)" />
+    <Param UID="IAT"
+           DispName="Intake Air Temperature"
+           Description="Intake Air Temperature" />
+    <Param UID="IDLE_ON"
+           DispName="Idle State"
+           Description="The engine is running idle" />
+    <Param UID="IDLE_TARG"
+           DispName="Idle Target Speed"
+           Description="Pre-programed desired idle engine speed" />
+    <Param UID="INJ_FACT"
+           DispName="Injection Coeff"
+           Description="Fuel Injection Correction Coefficient" />
+    <Param UID="INJ_TIME"
+           DispName="Injection Time"
+           Description="The interval for which the fuel injectors are opened" />
+    <Param UID="INTERFERE"
+           DispName="Interference Count"
+           Description="Counts the errors of the crank shaft sensor (?)" />
+    <Param UID="MAP"
+           DispName="MAP Pressure"
+           Description="The Manifold Absolute Pressure" />
+    <Param UID="OFF_TIME"
+           DispName="Offline Time"
+           Description="???" />
+    <Param UID="RPM"
+           DispName="Engine Speed"
+           Description="The current engine speed" />
+    <Param UID="RUNTIME"
+           DispName="Runtime"
+           Description="The engine runtime" />
+    <Param UID="SELF_LEARN"
+           DispName="Self Learning"
+           Description="The ECU is in self learning mode" />
+    <Param UID="SLEW_EM_THICK"
+           DispName="Emission Rich"
+           Description="Emission Concentration Control.
+                        The meaning of this slew value and it's unit are unknown.
+                        If you find out what this test does, please send an email to ElmueSoft" />
+    <Param UID="SLEW_EM_THIN"
+           DispName="Emission Lean"
+           Description="Emission Concentration Control.
+                        The meaning of this slew value and it's unit are unknown.
+                        If you find out what this test does, please send an email to ElmueSoft" />
+    <Param UID="SLEW_FAN"
+           DispName="Fan Test"
+           Description="This test switches the fan on/off to test if it works correctly" />
+    <Param UID="SLEW_FUEL"
+           DispName="Fuel Test"
+           Description="This test drives the fuel pump and the injector to check if fuel injection works correctly" />
+    <Param UID="SLEW_IDLE"
+           DispName="Idle Target Speed"
+           Description="This allows to modify the idle target speed" />
+    <Param UID="SLEW_IGN"
+           DispName="Ignition Test"
+           Description="This test drives the ignition coil to check if the sparks are generated correctly" />
+    <Param UID="SLEW_RARE"
+           DispName="Dilute Concentration"
+           Description="The meaning of the slew value and it's unit are unknown.
+                        If you find out what this test does, please send an email to ElmueSoft" />
+    <Param UID="SLEW_RELAY"
+           DispName="Relay Test"
+           Description="This test switches the fuel pump relay on/off to test if it works correctly" />
+    <Param UID="SLEW_STM_TGT"
+           DispName="Stepper Motor Target"
+           Description="Moves the Idle Air Control Valve Stepper motor to the given target position" />
+    <Param UID="SLEW_STM_ZERO"
+           DispName="Stepper Motor Parking"
+           Description="Moves the Idle Air Control Valve Stepper motor into the parking position" />
+    <Param UID="SOFT_VER"
+           DispName="Software Version"
+           Description="The version of the firmware" />
+    <Param UID="SPRK_ANG"
+           DispName="Spark Angle"
+           Description="The position of the crank shaft when the spark is fired" />
+    <Param UID="TPS"
+           DispName="Throttle Position"
+           Description="The throttle position" />
+    <Param UID="VBAT"
+           DispName="Battery Voltage"
+           Description="The battery voltage" />
+    <Param UID="VECT"
+           DispName="ECT Sensor"
+           Description="Engine Coolant / Cylinder Temperature Sensor Voltage" />
+    <Param UID="VIAT"
+           DispName="IAT Sensor"
+           Description="Intake Air Temperature Sensor Voltage" />
+    <Param UID="VO2"
+           DispName="O2 Sensor Voltage"
+           Description="The voltage of the oxygen sensor" />
+  </Parameters>
+</TranslateEcu>

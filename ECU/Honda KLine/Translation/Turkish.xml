@@ -1,0 +1,476 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Hava" />
+    <Group English="Electronic Throttle"
+           Translate="Elektronik Gaz Kelebeği" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Main"
+           Translate="Menü" />
+    <Group English="O2 Sensors"
+           Translate="O2 Sensörleri" />
+    <Group English="Steering Damper"
+           Translate="Direksiyon amortisörü" />
+    <Group English="Unknown"
+           Translate="Bilinmeyen" />
+    <Group English="Watercraft"
+           Translate="Deniz taşıtları" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="1-1" Display="Manifold Hava Basıncı (MAP) sensörü voltajı çok düşük" />
+    <Enum Value="1-2" Display="Manifold Hava Basıncı (MAP) sensörü voltajı çok yüksek" />
+    <Enum Value="2-1" Display="Manifold Hava Basıncı (MAP) sensörü performans sorunu" />
+    <Enum Value="6-1" Display="Barometrik sensör voltajı çok düşük" />
+    <Enum Value="6-2" Display="Barometrik sensör voltajı çok yüksek" />
+    <Enum Value="7-1" Display="Motor Soğutma Suyu Sıcaklığı (ECT) sensörü voltajı çok düşük" />
+    <Enum Value="7-2" Display="Motor Soğutma Suyu Sıcaklığı (ECT) sensörü voltajı çok yüksek" />
+    <Enum Value="8-1" Display="Gaz Kelebeği Konumu (TP) sensörü voltajı çok düşük" />
+    <Enum Value="8-2" Display="Gaz Kelebeği Konumu (TP) sensörü voltajı çok yüksek" />
+    <Enum Value="9-1" Display="Emme Havası Sıcaklığı (IAT) sensörü voltajı çok düşük" />
+    <Enum Value="9-2" Display="Emme Havası Sıcaklığı (IAT) sensörü voltajı çok yüksek" />
+    <Enum Value="11-1" Display="Araç Hızı (VS) sensörü sinyal yok" />
+    <Enum Value="12-1" Display="Birincil yakıt enjektörü 1 devresi arızası" />
+    <Enum Value="13-1" Display="Birincil yakıt enjektörü 2 devresi arızası" />
+    <Enum Value="14-1" Display="Birincil yakıt enjektörü 3 devresi arızası" />
+    <Enum Value="15-1" Display="Birincil yakıt enjektörü 4 devre arızası" />
+    <Enum Value="16-1" Display="İkincil yakıt enjektörü 1 devresi arızası" />
+    <Enum Value="17-1" Display="İkincil yakıt enjektörü 2 devresi arızası" />
+    <Enum Value="18-1" Display="CMP (Eksantrik konum sensörü) sensörü sinyal yok" />
+    <Enum Value="19-1" Display="Krank Mili Konumu (CKP) sensörü sinyal yok" />
+    <Enum Value="21-1" Display="O2 sensörü 1 voltajı çok düşük" />
+    <Enum Value="21-2" Display="O2 sensörü 1 voltajı çok yüksek" />
+    <Enum Value="22-1" Display="O2 sensörü 2 voltajı çok düşük" />
+    <Enum Value="22-2" Display="O2 sensörü 2 voltajı çok yüksek" />
+    <Enum Value="23-1" Display="O2 sensörü 1 ısıtıcı arızası" />
+    <Enum Value="24-1" Display="O2 sensörü 2 ısıtıcı arızası" />
+    <Enum Value="25-2" Display="Vuruntu sensörü devresi arızası" />
+    <Enum Value="25-3" Display="Vuruntu sensörü devresi arızası" />
+    <Enum Value="29-1" Display="Rölanti Hava Kontrol Valfi (IACV) devresi arızası" />
+    <Enum Value="33-2" Display="EEPROM arızası" />
+    <Enum Value="34-1" Display="ECV POT düşük voltaj arızası" />
+    <Enum Value="34-2" Display="ECV POT yüksek voltaj arızası" />
+    <Enum Value="35-1" Display="EGCA arızası" />
+    <Enum Value="36-1" Display="A/F sensörü arızası" />
+    <Enum Value="38-1" Display="A/F sensör ısıtıcısı arızası" />
+    <Enum Value="41-1" Display="Vites tamburu açı sensörü voltajı çok düşük" />
+    <Enum Value="41-2" Display="Vites tamburu açı sensörü voltajı çok yüksek" />
+    <Enum Value="48-1" Display="İkincil Yakıt Enjektörü 3 devresi arızası" />
+    <Enum Value="49-1" Display="İkincil Yakıt Enjektörü 4 devresi arızası" />
+    <Enum Value="51-1" Display="HESD doğrusal solenoid arızası" />
+    <Enum Value="54-1" Display="Şasi eğimi (Yatış Açısı) sensör voltajı çok düşük" />
+    <Enum Value="54-2" Display="Şasi eğimi (Yatış Açısı) sensör voltajı çok yüksek" />
+    <Enum Value="56-1" Display="Vuruntu sensörü IC arızası" />
+    <Enum Value="66-1" Display="Arka tekerlek hız sensöründe sinyal yok" />
+    <Enum Value="67-1" Display="Ön tekerlek hız sensöründe sinyal yok" />
+    <Enum Value="71-1" Display="Gaz Kelebeği Konum Sensörü 1 voltajı çok düşük" />
+    <Enum Value="71-2" Display="Gaz Kelebeği Konum Sensörü 1 voltajı çok yüksek" />
+    <Enum Value="72-1" Display="Gaz Kelebeği Konum Sensörü 2 voltajı çok düşük" />
+    <Enum Value="72-2" Display="Gaz Kelebeği Konum Sensörü 2 voltajı çok yüksek" />
+    <Enum Value="73-1" Display="Gaz Kelebeği Konum Sensörleri 1 ve 2 voltaj korelasyonu arızası" />
+    <Enum Value="73-2" Display="Gaz Kelebeği Konum Sensörleri 1 ve 2 kısayolu" />
+    <Enum Value="74-1" Display="Hızlandırıcı Konum Sensörü 1'in (APS, TCP olarak da adlandırılır) voltajı çok düşük" />
+    <Enum Value="74-2" Display="Hızlandırıcı Konum Sensörü 1'in (APS, TCP olarak da adlandırılır) voltajı çok yüksek" />
+    <Enum Value="75-1" Display="Hızlandırıcı Konum Sensörü 2'nin (APS, TCP olarak da adlandırılır) voltajı çok düşük" />
+    <Enum Value="75-2" Display="Hızlandırıcı Konum Sensörü 2'nin (APS, TCP olarak da adlandırılır) voltajı çok yüksek" />
+    <Enum Value="76-1" Display="Hızlandırıcı Konum Sensörü 1 - 2 (APS, TCP olarak da adlandırılır) voltaj korelasyonu arızası" />
+    <Enum Value="77-1" Display="Kabloyla Gaz (TBW) geri dönüş yayı arızası" />
+    <Enum Value="78-1" Display="Kabloyla Gaz (TBW) motor arızası" />
+    <Enum Value="79-1" Display="Gaz Kelebeği (TBW) sistemi kontrol korelasyon arızası" />
+    <Enum Value="82-1" Display="Hızlı rölanti solenoid valfı (IACV) arızası" />
+    <Enum Value="83-1" Display="Motor Yağı Basıncı (EOP) sensörü voltajı çok düşük" />
+    <Enum Value="83-2" Display="Motor Yağı Basıncı (EOP) sensörü voltajı çok yüksek" />
+    <Enum Value="84-1" Display="ECU'daki CPU arızası" />
+    <Enum Value="85-1" Display="Kabloyla Gaz (TBW) röle arızası (AÇIK tarafta)" />
+    <Enum Value="85-2" Display="Kabloyla Gaz (TBW) röle arızası (KAPALI taraf)" />
+    <Enum Value="86-1" Display="Kontrol paneli iletişim arızası (TxD/RxD hattı)" />
+    <Enum Value="87-1" Display="Motor Yağı Basıncı (EOP) sensörü arızası" />
+    <Enum Value="88-1" Display="EVAP boşaltma kontrolü solenoid valfı arızası" />
+    <Enum Value="89-1" Display="Egzoz Havası Enjeksiyon Solenoid Valfı arızası" />
+    <Enum Value="91-1" Display="Ateşleme bobini 1 devresi arızası" />
+    <Enum Value="92-1" Display="Ateşleme bobini 2 devresi arızası" />
+    <Enum Value="93-1" Display="Ateşleme bobini 3 devresi arızası" />
+    <Enum Value="94-1" Display="Ateşleme bobini 4 devresi arızası" />
+    <Enum Value="99-1" Display="IMU devre arızası" />
+    <Enum Value="103-1" Display="CAN iletişim arızası" />
+    <Enum Value="103-2" Display="CAN iletişim arızası" />
+    <Enum Value="103-3" Display="CAN iletişim arızası" />
+    <Enum Value="103-4" Display="CAN iletişim arızası" />
+    <Enum Value="107-1" Display="Vites değiştirme strok sensörü voltajı çok düşük" />
+    <Enum Value="107-2" Display="Vites değiştirme strok sensörü voltajı çok yüksek" />
+    <Enum Value="108-1" Display="Vites değiştirme mili anahtarı voltajı çok düşük" />
+    <Enum Value="108-2" Display="Vites değiştirme mili anahtarı voltajı çok yüksek" />
+    <Enum Value="113-1" Display="Debriyaj anahtarı voltajı çok düşük" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="APS_POS1"
+           DispName="Hızlandırıcı 1 Konumu"
+           Description="Gaz Pedalı Konum Sensörü 1'in (APS 1) gidondaki konumu, aynı zamanda TCP olarak da adlandırılır.
+                        ECU, gaz pedalı konumu 1'i APS 1 sensör voltajından hesaplar.
+                        Gaz pedalı bırakıldığında APS konumu %0'dır" />
+    <Param UID="APS_POS2"
+           DispName="Hızlandırıcı 2 Konumu"
+           Description="Gaz Pedalı Konum Sensörü 2'nin (APS 2) gidondaki konumu, aynı zamanda TCP olarak da adlandırılır.
+                        ECU, gaz pedalı konumu 2'yi APS 2 sensör voltajından hesaplar.
+                        Gaz pedalı bırakıldığında APS konumu %0'dır" />
+    <Param UID="APS_VOLT1"
+           DispName="APS Sensörü 1 Voltajı"
+           Description="Elektronik gaz kelebeğinin gidonun içinde TCP olarak da adlandırılan iki Hızlandırıcı Konum Sensörü (APS 1 ve APS 2) bulunur.
+                        Farklı voltajlara bağlı potansiyometrelerdir.
+                        ECU iki yedek voltajın bütünlüğünü doğrular.
+                        Örnek Africa Twin: APS 1, APS 2'nin çift voltajını sağlamalıdır, aksi takdirde bir DTC oluşturulur." />
+    <Param UID="APS_VOLT2"
+           DispName="APS Sensörü 2 Voltajı"
+           Description="Elektronik gaz kelebeğinin gidonun içinde TCP olarak da adlandırılan iki Hızlandırıcı Konum Sensörü (APS 1 ve APS 2) bulunur.
+                        Farklı voltajlara bağlı potansiyometrelerdir.
+                        ECU iki yedek voltajın bütünlüğünü doğrular.
+                        Örnek Africa Twin: APS 1, APS 2'nin çift voltajını sağlamalıdır, aksi takdirde bir DTC oluşturulur." />
+    <Param UID="AUTODETECT_TABLE"
+           DispName="Honda Veri Tablosu"
+           Description="Honda son derece tutarsız.
+                        Farklı ECU modelleri benzer parametrelere sahip farklı tablolar gönderir.
+                        Burada ECU'nun parametreleri göndermek için hangi tabloyu kullandığını görürsünüz.
+                        Çoğu motosiklet tablo 11'i kullanır.
+                        Tablo 16'ya sahip motosikletlerde elektronik gaz kelebeği bulunur.
+                        Tablo 17'ye sahip motosikletlerde ne IACV ne de MAP sensörü (scooter) bulunur." />
+    <Param UID="B_EMERGENCY"
+           DispName="Acil Durum anahtarı"
+           Description="Acil durum anahtarına basıldı." />
+    <Param UID="B_ENGINE_START"
+           DispName="Başlat /Motor Hareketi"
+           Description="Motorun çalıştırıldığını veya krank milinin ECU tarafından hareket ettirildiğini gösterir.
+                        Otomatik start/stop özelliği bulunan bazı scooterlarda marş motoru bulunmamaktadır.
+                        Bunun yerine ECU, motoru çalıştırmak için alternatörün bobinlerine 3 fazlı bir akım enjekte eder.
+                        Gaz kelebeğini çevirdiğinizde ECU motoru otomatik olarak çalıştırır ve bu bayrak kısa süreliğine AÇIK konuma gelir.
+                        Ayrıca ECU motoru durdurduktan sonra, ECU krank milini bir sonraki çalıştırma için en uygun konuma hareket ettirdiğinde bu bayrak kısa süreliğine AÇIK konuma gelir.
+                        Bu bayrak PCX 125 ve Spacy 110  tarafından kullanılır" />
+    <Param UID="B_EOP_SWITCH"
+           DispName="Yağ Basınç Müşiri"
+           Description="Yağ basınç müşiri kapalı.
+                        Motor çalıştırıldığı anda yağ basıncı artar ve şalter açılır.
+                        Motor çalışırken bu bayrağın yandığını görürseniz, yağ pompasını kontrol edin ve yağ eksikliği olup olmadığını kontrol edin.
+                        Bazı motosikletlerde yağ basınç sensörü bulunur, bazılarında yağ basınç anahtarı bulunur, bazılarında ise hiçbiri yoktur.
+                        Bu bayrak CB 500 X tarafından kullanılır." />
+    <Param UID="B_EVAP_VALVE"
+           DispName="EVAP Valfi"
+           Description="Bu bayrak Evaporatif Bidon Boşaltma Valfinin açık olduğunu gösterir.
+                        EVAP sistemi yakıt buharlarının çevreye kaçmasını engeller.
+                        Kömürle doldurulmuş bir teneke kutu, motor çalışırken yakıt deposundan yakıt buharını emer.
+                        Karbon kutusundaki yakıt bir valf vasıtasıyla emme manifolduna geri boşaltılır.
+                        Bu bayrak Africa Twin 1000 ve CB 500 X tarafından kullanılmaktadır." />
+    <Param UID="B_FAN_RUNS"
+           DispName="Fan Çalışıyor"
+           Description="Fan motoru soğutuyor" />
+    <Param UID="B_FUEL_PUMP"
+           DispName="Yakıt Pompası Çalışıyor"
+           Description="Yakıt pompası, yakıt enjektörleri için basınç oluşturmak üzere çalışıyor." />
+    <Param UID="B_GEAR_ENGAGED"
+           DispName="Dişli Devrede"
+           Description="Bir vites devreye giriyor." />
+    <Param UID="B_LANYARD"
+           DispName="Kordon Anahtarı"
+           Description="Bu anahtar Honda Kişisel Deniz Taşıtları (PWC) tarafından kullanılır; jetski.
+                        Spiral bir tel, sürücüyü bir acil durum anahtarına bağlar.
+                        Sürücü suya düşerse motor otomatik olarak durdurulur." />
+    <Param UID="B_LIMIT_SWITCH"
+           DispName="Limit anahtarı"
+           Description="Bu anahtar Honda Kişisel Deniz Taşıtları (PWC) tarafından kullanılır; jetski.
+                        Etkinleştirildiğinde, yeni sürücülerin bu çalışmaya alışmasını sağlamak için hızı yaklaşık 35 mil/saat ile sınırlandırır." />
+    <Param UID="B_MST_SWITCH"
+           DispName="MST Anahtarı"
+           Description="Bu anahtar Honda Kişisel Deniz Taşıtları (PWC) tarafından kullanılır; jetski.
+                        Egzoz manifoldundaki sıcaklık yüksek olduğunda devreye girer." />
+    <Param UID="B_NEUTRAL_CLUTCH"
+           DispName="Boş / Debriyaj"
+           Description="Bu, toprağa bağlanan ECU pininin durumunu gösterir
+                        Debriyaj çekildiğinde veya boş vites aktif olduğunda." />
+    <Param UID="B_OIL_PRESS_HIGH"
+           DispName="Yağ Basıncı Yüksek"
+           Description="Yağ basıncı yüksek." />
+    <Param UID="B_OIL_PRESS_LOW"
+           DispName="Yağ Basıncı Düşük"
+           Description="Yağ basıncı düşük." />
+    <Param UID="B_PAIR_VALVE"
+           DispName="EHAVA Valfi"
+           Description="Egzoz Havası Enjeksiyon Solenoid Valfı (Darbeli Hava Valfi), egzoz borusuna temiz hava girmesini sağlar
+                        bu, katalizörün daha hızlı ısınmasına, yanmamış gazların yakılmasına, karbon monoksit emisyonlarının azaltılmasına yardımcı olur
+                        ve yavaşlarken geri tepmeyi önleyin. ECU daha yüksek motor devirlerinde valfi kapatır.
+                        Bu valf motor performansını hiçbir şekilde ETKİLEMEZ." />
+    <Param UID="B_SCS"
+           DispName="Servis Kontrolü Kısayolu"
+           Description="Teşhis fişinin (Veri Bağlantı Konektörü, DLC) SCS pimi toprağa kısayol olduğunda,
+                        teşhis modu etkinleştirilir ve ECU, MIL lambasını yakıp söndürerek mevcut arıza kodlarını gösterir." />
+    <Param UID="B_SIDE_STAND"
+           DispName="Yan Sehpa"
+           Description="Bu, yan sehpa (yan ayak) yukarıdayken toprağa bağlanan ECU pininin durumunu gösterir." />
+    <Param UID="B_START_SWITCH"
+           DispName="Marş Butonu"
+           Description="Marş düğmesine basıldığını gösterir.
+                        Bu bayrak PCX 125 ve Spacy 110 tarafından kullanılır." />
+    <Param UID="B_START_VALVE"
+           DispName="Valfi Başlat"
+           Description="Bu bayrak yakl. Motor soğuksa motoru çalıştırıldığında 1 dakika sürer.
+                        Rölanti hızını yaklaşık 600 RPM artırır ve ısındıkça düşer.
+                        Bu bayrak Spacy 110 tarafından kullanılıyor" />
+    <Param UID="B_THROTTLE_CLOSED"
+           DispName="Gaz Kapalı"
+           Description="Gaz kelebeği kapalı. Bu, 'Gaz Kelebeği Dışında Direksiyon' Sistemini (OTS) etkinleştirir
+                        Bu, küçük bir su itişi yaratarak deniz aracının gaz kelebeği serbest bırakıldığında bile yönlendirilmesine olanak tanır." />
+    <Param UID="B_TILTED"
+           DispName="Eğim Sensörü"
+           Description="Yatma Açısı Sensörü kasanın aşırı eğimini tespit ettiğinde eğim bayrağı etkinleşir.
+                        Motosiklet bir kazada düştüğünde ECU motoru kapatır." />
+    <Param UID="BARO_PRESS"
+           DispName="Barom. Basınç"
+           Description="Barometrik (ortam) hava basıncı.
+                        Normalde motosikletlerde baro sensörü yoktur." />
+    <Param UID="BARO_VOLT"
+           DispName="Barom.Sensör Voltajı"
+           Description="Ortam (Barometrik) Hava Basıncı Sensörünün voltajı. (0V ila 5V)
+                        Normalde motosikletlerde baro sensörü yoktur." />
+    <Param UID="BATT_VOLT"
+           DispName="Akü Voltajı"
+           Description="Bu, akü voltajına eşdeğerdir ancak kontak anahtarı ve kapatma anahtarının arkasında ölçülür.
+                        Motor kapalıyken voltaj 12V ile 12,8V arasında olmalıdır.
+                        Motor çalışırken 14V - 15V'a çıkması gerekir.
+                        Aksi takdirde aküyü, statörü ve (regülatör)konjektörü kontrol edin.
+                        Işıkların ve vantilatörün tüketimi voltajı azaltır.
+                        Motorun çalıştırılması (marş basma) voltajı 8V'un altına düşürürse akü boştur veya kullanım ömrü sona ermiştir." />
+    <Param UID="CALIBRATION"
+           DispName="Calibration Version"
+           Description="The version of the calibration tables. This will only be displayed for newer ECU models." />
+    <Param UID="CATEGORY_CODE"
+           DispName="Kategori"
+           Description="Bu model için Honda dahili kategori kodu" />
+    <Param UID="ECT_TEMP"
+           DispName="Motor Sıcaklığı"
+           Description="Su soğutmalı motorlar için Motor Soğutma Suyu Sıcaklığı (ECT) sensörü tarafından ölçülen motor sıcaklığı
+                        veya hava soğutmalı motorlar için Silindir Kafası Sıcaklığı (CHT) sensörü." />
+    <Param UID="ECT_VOLT"
+           DispName="ECT Sensör Voltajı"
+           Description="Su soğutmalı motorlar için Motor Soğutma Suyu Sıcaklığı (ECT) sensöründen gelen voltaj (0V - 5V)
+                        veya hava soğutmalı motorlar için Silindir Kafası Sıcaklığı (CHT) sensörü." />
+    <Param UID="ECU_ID"
+           DispName="ECU ID"
+           Description="Bu 5 bayt, onaltılık formatta Kategori Kodu, Model Kodu ve Tip Kodunu içerir." />
+    <Param UID="EGCV_LOAD"
+           DispName="EGCV Yükü"
+           Description="Egzoz Gazı Kontrol Vanası: Servo motorun yükü.
+                        EGCV açıldığında egzoz borusuna temiz hava girmesini sağlayarak yanmamış gazların yakılmasına yardımcı olur.
+                        ve karbon monoksit emisyonlarını azaltın. Bu parametre CBR 600 RR tarafından kullanılır." />
+    <Param UID="EGCV_SENSOR"
+           DispName="EGCV Sensörü"
+           Description="Egzoz Gazı Kontrol Valfı: Bir potansiyometreden gelen Gerçek Konum Geri Bildirimi (0V ila 5V).
+                        EGCV açıldığında egzoz borusuna temiz hava girmesini sağlayarak yanmamış gazların yakılmasına yardımcı olur.
+                        ve karbon monoksit emisyonlarını azaltın. Bu parametre CBR 600 RR tarafından kullanılır." />
+    <Param UID="EGCV_TARGET"
+           DispName="EGCV Hedefi"
+           Description="Egzoz Gazı Kontrol Valfı: Hedef Konumu (0V ila 5V)
+                        EGCV açıldığında egzoz borusuna temiz hava girmesini sağlayarak yanmamış gazların yakılmasına yardımcı olur.
+                        ve karbon monoksit emisyonlarını azaltın. Bu parametre CBR 600 RR tarafından kullanılır." />
+    <Param UID="ENG_SPEED"
+           DispName="Motor Devri"
+           Description="Motorun mevcut hızı" />
+    <Param UID="EOP_SENSOR"
+           DispName="Yağ Basıncı Sensörü"
+           Description="Motor Yağı Basıncı (EOP) sensörü, yağ pompasındaki bir arızayı veya yağ eksikliğini tespit etmek için motordaki yağın basıncını ölçer.
+                        Bazı motosikletlerde yağ basınç sensörü bulunur, bazılarında yağ basınç anahtarı bulunur, bazılarında ise hiçbiri yoktur.
+                        Bu parametre Africa Twin 1000 tarafından kullanılır." />
+    <Param UID="FLASH_WKS"
+           DispName="Workshop Code"
+           Description="This number (0...255) is programmed when the flash memory is overwritten.
+                        The workshop can store an individual number in the EEPROM of the ECU.
+                        This is Honda's primitive way to store a calibration version number." />
+    <Param UID="GEAR"
+           DispName="Seçilen Vites"
+           Description="Şu anda takılı olan vites (1,2,3,4,5,R,N)" />
+    <Param UID="HESD_CURRENT"
+           DispName="HESD Akımı"
+           Description="Honda Elektronik Direksiyon Amortisöründeki yağ akışını kontrol eden doğrusal solenoid valftan geçen gerçek akım.
+                        Amortisör 60 km/saatin üzerindeki hızlarda aktif hale gelir ve aşırı direksiyon hareketini azaltmaya yardımcı olur.
+                        Bu parametre CBR 600 RR tarafından kullanılır" />
+    <Param UID="HESD_LOAD"
+           DispName="HESD Yükü"
+           Description="Honda Elektronik Direksiyon Amortisöründeki yağ akışını kontrol eden doğrusal solenoid valfin yük kuvveti.
+                        Amortisör 60 km/saatin üzerindeki hızlarda aktif hale gelir ve aşırı direksiyon hareketini azaltmaya yardımcı olur.
+                        Bu parametre CBR 600 RR tarafından kullanılır" />
+    <Param UID="HESD_TARGET"
+           DispName="HESD Hedefi"
+           Description="Honda Elektronik Direksiyon Amortisöründeki yağ akışını kontrol eden doğrusal solenoid valftan geçen hedef akım.
+                        Amortisör 60 km/saatin üzerindeki hızlarda aktif hale gelir ve aşırı direksiyon hareketini azaltmaya yardımcı olur.
+                        Bu parametre CBR 600 RR tarafından kullanılır" />
+    <Param UID="IACV_POS"
+           DispName="IACV Konumu"
+           Description="Rölanti Hava Kontrol Valfinin (IACV) step motorunun (0...255) mevcut konumu.
+                        IACV, gaz kelebeği serbest bırakıldığında motora giren hava miktarını kontrol eder.
+                        Gaz kelebeği bırakıldığında motor kapanırsa bunun nedeni IACV'de bir sorun olabilir.
+                        Bu parametre boşsa motosikletin IACV'si yoktur." />
+    <Param UID="IAT_TEMP"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Motora giren havanın sıcaklığı." />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensör Voltajı"
+           Description="Emme Havası Sıcaklık sensöründen gelen voltaj (0V ila 5V) dönüştürülür
+                        Giriş havası sıcaklığına doğrusal olmayan bir formülle." />
+    <Param UID="IDLE_FLOW"
+           DispName="Rolant.Hava Akış Hedefi"
+           Description="Rölantide çalışırken motora komut verilen hava akışı.
+                        Çoğu motosiklette bu, Rölanti Hava Kontrol Valfi (IACV) tarafından kontrol edilir.
+                        Bazı ucuz scooterların IACV'si yoktur ve rölanti hava akışını elektronik olarak düzenlemezler.
+                        Pahalı motosikletler boştaki hava akışını elektronik Throttle By Wire (TBW) ile kontrol eder." />
+    <Param UID="INJECT_CORR"
+           DispName="Enjeksiyon Süresi Düz."
+           Description="Düzeltmeler sonrasında hesaplanan son enjeksiyon süresi ham enjeksiyon süresine uygulandı.
+                        (yakıtın kesilmesi, sıcaklık, yoğunluk, zenginleştirme, marşlama vb.)" />
+    <Param UID="INJECT_RAW"
+           DispName="Ham Enjeksiyon Süresi"
+           Description="Kalibrasyon tablolarından düzeltme yapılmadan elde edilen ham enjeksiyon süresi.
+                        Hız Yoğunluğu Stratejisi kullanıldığında bu, MAP ve RPM'den hesaplanır.
+                        Alpha N Stratejisi kullanıldığında bu, gaz kelebeği konumu ve RPM'den hesaplanır." />
+    <Param UID="MAP_FILTERED"
+           DispName="MAP Filtersi"
+           Description="Filtre işleminden sonra emme döngüsü sırasında Manifold Hava Basıncı
+                        (pencere yöntemi, sonlu yanıt filtresi vb.)
+                        Bu parametre yalnızca motosikletin MAP sensörüne sahip olması durumunda geçerlidir." />
+    <Param UID="MAP_RAW"
+           DispName="MAP Ham"
+           Description="Manifold Hava Basıncı (MAP) sensörü tarafından ölçülen emme basıncı.
+                        Boştayken kısmi vakum: yaklaşık 40 kpa. 100 kpa'ya yakın tam yük.
+                        Bu basınç, motor üzerindeki yükün bir ölçüsüdür." />
+    <Param UID="MAP_VOLT"
+           DispName="MAP Sensör Voltajı"
+           Description="Manifold Hava Basıncı (MAP) Sensörünün voltajı. (0V ila 5V)" />
+    <Param UID="MODEL_CODE"
+           DispName="Model kodu"
+           Description="Motosiklet ve ECU modeli için Honda dahili kodu" />
+    <Param UID="MODEL_NAME"
+           DispName="Model"
+           Description="Motosiklet modeli" />
+    <Param UID="MODEL_YEAR"
+           DispName="Yıl"
+           Description="Motosiklet ve ECU'nun üretim yılları" />
+    <Param UID="OXY1_HEATER"
+           DispName="O2 Sensörü 1 Isıtıcı"
+           Description="O2 sensörü ısıtma elemanı etkin.
+                        Bu, O2 sensörü sensörünün çalışma sıcaklığına daha hızlı getirilmesine yardımcı olur.
+                        Sensörün çalışabilmesi için sıcaklığın en az 350 °C olması gerekir." />
+    <Param UID="OXY1_STFT"
+           DispName="O2 Sensörü 1 Kısa Düz."
+           Description="Kısa Süreli Yakıt düzeltme uyarlaması, kapalı döngüde çalışırken O2 sensörü voltajından hesaplanır.
+                        Adaptasyon, optimum hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerinden artırır (&gt;0) veya azaltır (&lt;0)." />
+    <Param UID="OXY1_VOLT"
+           DispName="O2 Sensörü 1 Voltajı"
+           Description="O2 (lambda) sensöründeki voltaj. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksektir.
+                        Motor Kapalı Döngüde düzgün şekilde çalışırken, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir." />
+    <Param UID="OXY2_HEATER"
+           DispName="O2 Sensörü 2 Isıtıcı"
+           Description="O2 sensörü ısıtma elemanı etkin.
+                        Bu, O2 sensörü sensörünün çalışma sıcaklığına daha hızlı getirilmesine yardımcı olur.
+                        Sensörün çalışabilmesi için sıcaklığın en az 350 °C olması gerekir." />
+    <Param UID="OXY2_STFT"
+           DispName="O2 Sensörü 2 Kısa Düz."
+           Description="Kısa Süreli Yakıt düzeltme uyarlaması, kapalı döngüde çalışırken O2 sensörü voltajından hesaplanır.
+                        Adaptasyon, doğru hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerinden artırır (&gt;0) veya azaltır (&lt;0)." />
+    <Param UID="OXY2_VOLT"
+           DispName="O2 Sensörü 2 Voltajı"
+           Description="O2 (lambda) sensöründeki voltaj. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksektir.
+                        Motor Kapalı Döngüde düzgün şekilde çalışırken, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir." />
+    <Param UID="REFLASH_ATTEMPT"
+           DispName="Yeniden Başl. Denemesi"
+           Description="ECU'yu yeniden başlatma girişiminin sayısı.
+                        Tüm ECU modelleri bu parametreyi desteklemez." />
+    <Param UID="REFLASH_COUNT"
+           DispName="Yeniden Flaş Sayısı"
+           Description="ECU'nun yeniden flash sayısı.
+                        Tüm ECU modelleri bu parametreyi desteklemez." />
+    <Param UID="SPARK_ADVANCE"
+           DispName="Kıvılcım İlerlemesi"
+           Description="Kıvılcım ilerlemesi, Krank Açısı = Üst Ölü Merkezden Önceki Derece (BTDC) cinsinden ölçülür.
+                        Pozitif değerler: Bujiler, piston üst ölü noktaya gelmeden ateşlenir.
+                        Negatif değerler: Bujiler, piston üst ölü noktayı geçtikten sonra ateşlenir.
+                        Kıvılcım açısı motor devrine, yüke ve sıcaklığa göre önemli ölçüde değişir." />
+    <Param UID="TBW_TARGET"
+           DispName="TBW Motor Hedefi"
+           Description="Elektronik Gaz Kelebeği (TBW), gaz kelebeği valflerini hedef konuma hareket ettiren bir motora sahiptir.
+                        İstenilen konum gidondaki APS sensörlerinden gelir ve ECU mevcut konumu gaz kelebeğindeki iki TPS sensörüyle doğrular.
+                        Motorbikes with electronic throttle do not have an IACV. The ECU regulates the idle air flow with the TBW motor." />
+    <Param UID="TILT_SENSOR"
+           DispName="Eğim Sensörü Girişi"
+           Description="Bu parametre Yatma Açısı Sensörünün 0V ila 5V aralığındaki voltajını temsil eder.
+                        Bu sensör şasinin eğimini ölçer ve bir kaza durumunda motoru kapatmak için kullanılır.
+                        Bu parametre Africa Twin 1000 ve CB 500 X tarafından kullanılır." />
+    <Param UID="TPS_POS"
+           DispName="Gaz Kelebeği Konumu"
+           Description="%0'dan (tam olarak serbest bırakılmış) %100'e (Geniş Açık Gaz Kelebeği) kadar olan gaz kelebeği konumu, TPS sensör voltajından hesaplanır.
+                        ECU, hangi voltajın serbest bırakılan gaz kelebeği konumuna karşılık geldiğini otomatik olarak öğrenir.
+                        Bu parametre, mekanik gaz kelebeği olan motosikletler tarafından kullanılır." />
+    <Param UID="TPS_POS1"
+           DispName="Gaz Kelebeği 1 Konumu"
+           Description="Gaz Kelebeği Konum Sensörü 1'in (TPS 1) elektronik Gaz Kelebeği Kablosuyla (TBW) içindeki konumu.
+                        ECU, gaz kelebeği konumu 1'i TPS sensörü 1 voltajından hesaplar.
+                        Gaz pedalı bırakıldığında, rölantideki hava akışını sağlamak için gaz kelebeği yaklaşık %2 açıktır." />
+    <Param UID="TPS_POS2"
+           DispName="Gaz Kelebeği 2 Konumu"
+           Description="Gaz Kelebeği Konum Sensörü 2'nin (TPS 2) elektronik Gaz Kelebeği Kablosu'ndaki (TBW) konumu.
+                        ECU, gaz kelebeği konumu 2'yi TPS sensörü 2 voltajından hesaplar.
+                        Gaz pedalı bırakıldığında, rölantideki hava akışını sağlamak için gaz kelebeği yaklaşık %2 açıktır." />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensör Voltajı"
+           Description="Gaz Kelebeği Konum Sensöründen Gelen Gerilim (0V ila 5V)
+                        Bu parametre, elektronik gaz kelebeğine sahip olmayan motosikletler tarafından kullanılır." />
+    <Param UID="TPS_VOLT1"
+           DispName="TPS Sensör 1 Voltajı"
+           Description="Elektronik gaz kelebeğinin gaz kelebeğinde iki Gaz Kelebeği Konum Sensörü (TPS 1 ve TPS 2) vardır.
+                        Farklı voltajlara bağlı potansiyometrelerdir.
+                        ECU, iki yedek voltajın bütünlüğünü doğrular ve bu voltajlardan gaz kelebeği konumunu hesaplar." />
+    <Param UID="TPS_VOLT2"
+           DispName="TPS Sensör 2 Voltajı"
+           Description="Elektronik gaz kelebeğinin gaz kelebeğinde iki Gaz Kelebeği Konum Sensörü (TPS 1 ve TPS 2) vardır.
+                        Farklı voltajlara bağlı potansiyometrelerdir.
+                        ECU, iki yedek voltajın bütünlüğünü doğrular ve bu voltajlardan gaz kelebeği konumunu hesaplar." />
+    <Param UID="TYPE_CODE"
+           DispName="Tip Kodu"
+           Description="Muhtemelen ECU'nun kalibre edildiği ülke hakkında bilgi içeren başka bir Honda dahili kodu." />
+    <Param UID="UNK_ALTI"
+           DispName="Bilinmeyen irt.Düzeltme"
+           Description="Tablo 17'deki bu parametrenin anlamı bilinmemektedir.
+                        Çin tarama aleti 'İrtifa Düzeltme' diyor, ancak bu ne BARO'ya ne de MAP sensörüne sahip olmayan bir ECU'da anlamlı değil." />
+    <Param UID="UNK_RISE"
+           DispName="Bilinmeyen Yükseliş"
+           Description="Bu parametrenin anlamı bilinmiyor.
+                        Bu parametre Africa Twin 1000 tarafından kullanılır." />
+    <Param UID="UNK_SMALL"
+           DispName="Bilinmeyen Küçülme"
+           Description="Bu parametrenin anlamı bilinmiyor.
+                        Bu parametre CBR 600 RR tarafından kullanılır." />
+    <Param UID="UNK_TABLE_15"
+           DispName="Unknown Table 15"
+           Description="The meaning of this parameter is unknown.
+                        This parameter is used by CB 250 F." />
+    <Param UID="VEH_SPEED"
+           DispName="Araç hızı"
+           Description="Aracın mevcut hızı.
+                        Bu parametre yalnızca motosiklette araç hız sensörü varsa kullanılabilir.
+                        Çoğunlukla ucuz scooterlarda araç hız sensörü yoktur." />
+  </Parameters>
+</TranslateEcu>

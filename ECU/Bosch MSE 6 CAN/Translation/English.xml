@@ -1,0 +1,305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="Scanning is very slow because Bosch uses a totally inefficient protocol over CAN bus." />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="AFR_TARGET"
+           DispName="AFR Target"
+           Description="This parameter is disabled because the value never changes." />
+    <Param UID="AIR_CHARGE"
+           DispName="Air Charge"
+           Description="Relative air charge" />
+    <Param UID="AIR_FLOW"
+           DispName="Air Mass Flow"
+           Description="The amount of air that enters the engine" />
+    <Param UID="AMBIENT_TEMP"
+           DispName="Ambient Air Temperature"
+           Description="The temperature of the ambient air." />
+    <Param UID="B_DECEL_FUEL_CUTOFF"
+           DispName="Decel. Fuel Cutoff"
+           Description="Deceleration Fuel Cutoff
+                        This is enabled during periods of deceleration.
+                        In this mode, the ECU momentarily turns off the fuel injectors
+                        in order to reduce high emissions and engine backfire." />
+    <Param UID="B_DECEL_FUEL_REDUCT"
+           DispName="Decel. Fuel Reduction"
+           Description="Deceleration Fuel Reduction
+                        This is enabled during periods of deceleration.
+                        In this mode, the ECU reduces the fuel injection
+                        in order to reduce high emissions and engine backfire." />
+    <Param UID="B_ENGINE_RUN"
+           DispName="Engine Running"
+           Description="This flag is disabled to increase scanning speed." />
+    <Param UID="B_ENGINE_RUNS"
+           DispName="Engine Running"
+           Description="The engine is running" />
+    <Param UID="B_GEAR_ENGAGED"
+           DispName="Gear Engaged"
+           Description="The neutral gear is not selected." />
+    <Param UID="B_HEAD_LAMP"
+           DispName="Head Lamp Relay"
+           Description="The ECU has turned on the relay that controls the head lamp.
+                        As the lamp consumes current from the battery it is switched on after the engine is running." />
+    <Param UID="B_RAPID_ACCEL"
+           DispName="Rapid Acceleration"
+           Description="This flag indicates rapid acceleration" />
+    <Param UID="B_SECOND_AIR"
+           DispName="Secondary Air Injection"
+           Description="The secondary air injection system lets fresh air enter into the exhaust pipe
+                        which helps to burn unburnt gases and lower the carbon monoxide emmissions." />
+    <Param UID="BARO_PRESS"
+           DispName="Ambient Air Pressure"
+           Description="The ambient atmospheric pressure" />
+    <Param UID="BATT_VOLT"
+           DispName="Battery Voltage"
+           Description="The battery voltage should be above 11.7 V when engine is off and between 14V and 16V when engine is running
+                        otherwise check the battery, generator and rectifier." />
+    <Param UID="BATT_VOLT_ADC"
+           DispName="Battery Voltage ADC"
+           Description="The battery voltage at the Analog to Digital Converter (in a range from 0 to 5 Volt).
+                        This parameter is disabled because it does not show useful information." />
+    <Param UID="ECT_ACT"
+           DispName="Engine Temperature"
+           Description="The actual engine temperature" />
+    <Param UID="ECT_CALC"
+           DispName="Engine Temp Calculated"
+           Description="The calculated engine temperature" />
+    <Param UID="ECT_START"
+           DispName="Engine Temp at Start"
+           Description="The engine temperature when the engine was started" />
+    <Param UID="ECT_SUBST"
+           DispName="ECT Substitute"
+           Description="The ECU needs the engine temperature for several internal calculations.
+                        If the engine temperature sensor fails, an estimated value is used instead which
+                        is calculated from the 'Engine Temperature at Start' and the engine runtime." />
+    <Param UID="ECT_VOLT"
+           DispName="ECT Sensor Voltage"
+           Description="The voltage (0V to 5V) of the Engine Coolant Temperature sensor is converted
+                        by a non-linear formula into the engine temperature" />
+    <Param UID="ENG_SPEED"
+           DispName="Engine Speed"
+           Description="The rotation speed of the engine" />
+    <Param UID="EXHAUST_DOWN_CATA"
+           DispName="Exhaust Down Catalyst"
+           Description="" />
+    <Param UID="EXHAUST_TEMP"
+           DispName="Exhaust Gas Temp."
+           Description="Exhaust gas temperature before precatalyst" />
+    <Param UID="FUEL_FLOW1"
+           DispName="Fuel Flow 1"
+           Description="Volumetric flow of fuel into the engine" />
+    <Param UID="FUEL_FLOW2"
+           DispName="Fuel Flow 2"
+           Description="Volumetric flow of fuel into the engine" />
+    <Param UID="IACV_STEP"
+           DispName="IACV Stepper Pos"
+           Description="The current position of the stepper motor (0...255) of the Idle Air Control Valve (IACV).
+                        The IACV controls the amount of air that enters into the engine while the throttle is released.
+                        If the motor goes off when releasing the throttle, a problem with the IACV may be the cause." />
+    <Param UID="IACV_STEP2"
+           DispName="IACV Stepper Pos2"
+           Description="This parameter is disabled because it shows the same as 'IACV Stepper Pos'" />
+    <Param UID="IACV_TARGET"
+           DispName="IACV Target"
+           Description="The target position of the Idle Air Control Valve stepper motor (0 ... 255)" />
+    <Param UID="IAT_CALC"
+           DispName="Intake Air Temp Linear"
+           Description="Intake air temperature, linearised and calculated." />
+    <Param UID="IAT_TEMP"
+           DispName="Intake Air Temperature"
+           Description="The temperature of the air entering the engine, measured by the IAT sensor." />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensor Voltage"
+           Description="The voltage (0V to 5V) of the Intake Air Temperature sensor (IAT) is converted
+                        by a non-linear formula into the intake air temperature" />
+    <Param UID="IDLE_SPEED"
+           DispName="Idle Speed Target"
+           Description="The desired idle speed" />
+    <Param UID="IGN_ANGL_BASE"
+           DispName="Ignition Angle Base"
+           Description="Basic ignition angle (Spark Advance)." />
+    <Param UID="IGN_ANGL_REAL1"
+           DispName="Ignition Angle 1"
+           Description="Real ignition angle (Spark Advance) measured in Crank Angle = degrees Before Top Dead Center (BTDC)
+                        Positive values: Spark plugs are fired before the piston is at top dead center.
+                        Negative values: Spark plugs are fired after the piston has passed over top dead center.
+                        The spark angle varies considerably with engine speed, load and temperature." />
+    <Param UID="IGN_ANGL_REAL2"
+           DispName="Ignition Angle 2"
+           Description="Real ignition angle (Spark Advance) measured in Crank Angle = degrees Before Top Dead Center (BTDC)
+                        Positive values: Spark plugs are fired before the piston is at top dead center.
+                        Negative values: Spark plugs are fired after the piston has passed over top dead center.
+                        The spark angle varies considerably with engine speed, load and temperature." />
+    <Param UID="INJ_TIME1"
+           DispName="Injection Time 1"
+           Description="Length of time that fuel is injected in milliseconds (longer = more fuel)" />
+    <Param UID="INJ_TIME2"
+           DispName="Injection Time 2"
+           Description="Length of time that fuel is injected in milliseconds (longer = more fuel)" />
+    <Param UID="INTAKE_AIR_LEARN"
+           DispName="Intake Air Learned Value"
+           Description="The ECU learns from the feedback of the oxygen sensor which is
+                        the optimal air / fuel mix for different driving conditions." />
+    <Param UID="LOAD_CALC"
+           DispName="Calculated Engine Load"
+           Description="The engine load calculated from throttle position and other parameters." />
+    <Param UID="LONG_ACCEL"
+           DispName="Acceleration"
+           Description="Longitudinal Acceleration of the vehicle." />
+    <Param UID="LTFT1"
+           DispName="Long Term Fuel Trim 1"
+           Description="Long Term Fuel Trim Correction Factor
+                        A value of 1.1 means more fuel, 0.9 means less fuel. Ideal value is 1.0
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0)
+                        the amount of fuel from the calibration tables to get the optimal air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted
+                        and stored in the flash memory of the ECU.
+                        This factor may compensate e.g. a worn fuel pump or a clogged fuel injector." />
+    <Param UID="LTFT2"
+           DispName="Long Term Fuel Trim 2"
+           Description="Long Term Fuel Trim Correction Factor
+                        A value of 1.1 means more fuel, 0.9 means less fuel. Ideal value is 1.0
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0)
+                        the amount of fuel from the calibration tables to get the optimal air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted
+                        and stored in the flash memory of the ECU.
+                        This factor may compensate e.g. a worn fuel pump or a clogged fuel injector." />
+    <Param UID="MAP_PRESS"
+           DispName="MAP Pressure"
+           Description="Intake manifold air pressure (absolute)" />
+    <Param UID="MASS_CORR"
+           DispName="Mass Flow Correction"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="MISFIRE_COUNTER"
+           DispName="Misfire Counter"
+           Description="Amount of severe misfires (fuel does not burn in the cylinder) which may damage the catalyst.
+                        Check the spark plugs." />
+    <Param UID="MISFIRE_CYL1"
+           DispName="Misfire Count Cyl 1"
+           Description="Amount of severe misfires (fuel does not burn in the cylinder) which may damage the catalyst.
+                        Check the spark plugs." />
+    <Param UID="MISFIRE_CYL2"
+           DispName="Misfire Count Cyl 2"
+           Description="Amount of severe misfires (fuel does not burn in the cylinder) which may damage the catalyst.
+                        Check the spark plugs." />
+    <Param UID="MISFIRE_MAX_SPEED"
+           DispName="Misfire Max Eng Speed"
+           Description="The maximum enginge speed to enable misfire detection" />
+    <Param UID="MISFIRE_MIN_SPEED"
+           DispName="Misfire Min Eng Speed"
+           Description="The minimum enginge speed to enable misfire detection" />
+    <Param UID="O2_VOLT_1"
+           DispName="O2 Sensor 1 Volt"
+           Description="The current voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be oscillating between 100 mV and 900 mV." />
+    <Param UID="O2_VOLT_2"
+           DispName="O2 Sensor 2 Volt"
+           Description="The current voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be oscillating between 100 mV and 900 mV." />
+    <Param UID="O2R_DOWNSTREAM"
+           DispName="O2 Sensor Downstream"
+           Description="This parameter is disabled because the value is always zero" />
+    <Param UID="O2V_DOWN_CATA"
+           DispName="O2 Volt Down Catalyst"
+           Description="This parameter is disabled because the value never changes" />
+    <Param UID="SPARK_ADV1"
+           DispName="Ign Timing Retard Cyl1"
+           Description="Ignition Timing Retard Cylinder 1
+                        This parameter is disabled because it shows always zero." />
+    <Param UID="SPARK_DWELL"
+           DispName="Spark Dwell Time"
+           Description="The time the spark coil is charged with energy (longer = stronger spark)
+                        The ECU calculates this based on battery voltage and engine speed." />
+    <Param UID="STFT1"
+           DispName="Short Term Fuel Trim 1"
+           Description="Closed loop fuel correction addition.
+                        The ECU may add fuel to (&gt;0) or subtract from (&lt;0) the default amount
+                        to get the optimal air / fuel mix based on the oxygen sensor feedback.
+                        When this deviates too much the Long Term Fuel Trim will be adapted." />
+    <Param UID="STFT2"
+           DispName="Short Term Fuel Trim 2"
+           Description="Closed loop fuel correction addition.
+                        The ECU may add fuel to (&gt;0) or subtract from (&lt;0) the default amount
+                        to get the optimal air / fuel mix based on the oxygen sensor feedback.
+                        When this deviates too much the Long Term Fuel Trim will be adapted." />
+    <Param UID="TIME_COUNT"
+           DispName="Engine Run Time"
+           Description="Time elapsed since engine start" />
+    <Param UID="TORQ_MAX"
+           DispName="Max. Indicated Torque"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="TORQ_REAL"
+           DispName="Engine Torque"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="TORQ_TARGET"
+           DispName="Torque Target"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="TPS_REL"
+           DispName="Throttle Position (rel)"
+           Description="The position of the throttle. 0% means throttle released, lower mechanical stop" />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensor Voltage"
+           Description="The voltage (0V to 5V) from the throttle position sensor.
+                        The ECU learns automatically which voltage corresponds to the released throttle." />
+    <Param UID="UDS_F1A0"
+           DispName="Bosch Softw."
+           Description="A properietary Bosch parameter that shows the software number" />
+    <Param UID="UNK_CMD_02"
+           DispName="UNK_CMD_02"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_03"
+           DispName="UNK_CMD_03"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_04"
+           DispName="Unknown AFR"
+           Description="The meaning of the parameter is unknown" />
+    <Param UID="UNK_CMD_05"
+           DispName="Unknown 2"
+           Description="Chinese scantool says 'O2 Sensor Upstream Cylinder 1' which is surely nonsense
+                        because the ECU does not even have a pin to connect an upstream O2 sensor." />
+    <Param UID="UNK_CMD_42"
+           DispName="UNK_CMD_42"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_43"
+           DispName="UNK_CMD_43"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_44"
+           DispName="UNK_CMD_44"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_45"
+           DispName="UNK_CMD_45"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="UNK_CMD_46"
+           DispName="UNK_CMD_46"
+           Description="This parameter is disabled because the value is always zero." />
+    <Param UID="VEH_SOAK_TIME"
+           DispName="Vehicle Soak Time"
+           Description="A vehicle is considered to be soaking if its engine is not running.
+                        The soak time is the time a vehicle’s engine is at rest prior to being started.
+                        After a long soak time the intake air temperature and the coolant temperature should be equal." />
+    <Param UID="VSPEED"
+           DispName="Vehicle Speed"
+           Description="If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="VSPEED_OUT"
+           DispName="Vehicle Speed Output"
+           Description="Vehicle speed output value to scan tool.
+                        This parameter is disabled because it shows the same as 'Vehicle Speed'." />
+  </Parameters>
+</TranslateEcu>

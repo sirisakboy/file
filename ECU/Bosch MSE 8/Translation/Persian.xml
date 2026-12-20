@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="هوا" />
+    <Group English="Closed Loop"
+           Translate="حلقه بسته" />
+    <Group English="ECU"
+           Translate="ای سی یو" />
+    <Group English="Engine"
+           Translate="قوای محرکه" />
+    <Group English="Fuel"
+           Translate="سوخت" />
+    <Group English="Main"
+           Translate="پارامترهای اصلی" />
+    <Group English="Miscellaneous"
+           Translate="سایر پارامترها" />
+    <Group English="Only if Veh. Speed Sensor"
+           Translate="سنسورسرعت چرخ" />
+    <Group English="Spark"
+           Translate="جرقه" />
+    <Group English="Unknown"
+           Translate="" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="AIR_CHARGE"
+           DispName="شارژ هوا"
+           Description="درصد شارژ هوا در ترکیب خوارک انجین به صورت نسبی را نشان می دهد." />
+    <Param UID="AMBIENT_TEMP"
+           DispName="دمای هوای محیط"
+           Description="دمای هوای محیط اطراف را نمایش می دهد." />
+    <Param UID="AVG_FUEL_CONS"
+           DispName="مصرف سوخت میانگین"
+           Description="میزان میانگین مصرف سوخت در پنج سیکل رانندگی اخیر را نشان می دهد.
+                        اگر موتورسیکلت شما به سنسور سرعت روی چرخ که به ای سی یو متصل است مجهز نباشد این پارامترهمیشه مقدار صفر را نمایش می دهد" />
+    <Param UID="AVG_VEH_SPEED"
+           DispName="سرعت میانگین موتورسیکلت"
+           Description="میزان میانگین سرعت موتورسیکلت را در پنج سیکل رانندگی اخیر را نشان می دهد.
+                        اگر موتورسیکلت شما به سنسور سرعت روی چرخ که به ای سی یو متصل است مجهز نباشد این پارامترهمیشه مقدار صفر را نمایش می دهد" />
+    <Param UID="B_GEAR_ENGAGED"
+           DispName="Gear Engaged"
+           Description="The neutral gear is not selected.
+                        This parameter is disabled because it always reports zero." />
+    <Param UID="BARO_PRESS"
+           DispName="فشار هوای محیط"
+           Description="فشار اتمسفریک محیط اطراف را نشان می دهد.
+                        دقت داشته باشید که میزان فشار محیط با افزایش ارتفاع از سطح دریا کاهش می یابد.
+                        فشار کمتر هوا به معنی مولکول های کمتری از اکسیژن برای ترکیب با سوخت است وبا تغییر ارتفاع
+                        سیستم انژکتور باید میزان مولکول سوختی که پاشش می کند را تنظیم کند در غیر این صورت تزریق بیش از حد باعث خام سوزی و دوده گرفتن سر شمع می شود
+                        یا تزریق کمتر از حد باعث کسر آوردن یا افزایش دمای احتراق و خراب شدن رینگ و پیستون می شود
+                        .وظیقه تنظیم دقیق میزان پاشش حسب ارتقاع از سطح دریا به عهده ای سی یو است." />
+    <Param UID="BATT_VOLT"
+           DispName="ولتاژ باتری"
+           Description="ولتاژ باتری هنگامی که موتور سیکت خاموش است بایدحدود 12 ولت باشد
+                        در هنگامی که موتورسیکلت روشن است این مقدارباید مابین 14 تا16 ولت باشد
+                        درصورتی که این مقدار درست نباشد بیم خرابی شارژر یا ژنراتور دستگاه برق می رود و ممکن است باعث خراب شدن باتری شود." />
+    <Param UID="BATT_VOLT_ADC"
+           DispName="ولتاژ باتری ADC"
+           Description="مقدار ولتاژ باتری را در مبدل آنالوگ به دیجیتال نشان می دهد..
+                        این پارامتر دربرنامه غیر فعال است زیرا مقداری مشابه پارامتر ولتاژ باتری را نمایش می دهد." />
+    <Param UID="CKP_EVAL"
+           DispName="سنسور موقعیت لنگ"
+           Description="مقدار متناظر با وضعیت سنسور موقعیت لنگ را نشان می دهد.
+                        مقدار این پارامتر بین صفر تا شش است و مفهوم آن از اسرار سیستم انژکتور بوش است.
+                        مقداری غیر از مقادیر فوق در نرم افزار به صورت خطای سنسور موقعیت لنگ نشان داده می شود." />
+    <Param UID="ECT_ACT"
+           DispName="دمای حقیقی اِنچین"
+           Description="این پارامتر غیر فعال است زیرا سیستم انژکتوری بوش اقدامی اشتباه انجام داده است و این مقدار
+                        راتا حدود 143 درجه سانتیگراد محدود کرده است که برای اِنجین هایی که هواخنک هستن مقدار کمی است." />
+    <Param UID="ECT_CALC"
+           DispName="دمای اِنجین"
+           Description="این پارامتر غیر فعال است زیرا سیستم انژکتوری بوش اقدامی اشتباه انجام داده است و این مقدار
+                        راتا حدود 143 درجه سانتیگراد محدود کرده است که برای اِنجین هایی که هواخنک هستن مقدار کمی است." />
+    <Param UID="ECT_START"
+           DispName="دمای استارت اِنجین"
+           Description="دمای اِنجین در هنگامی که موتور سیکلت استارت می خورد را نمایش می دهد." />
+    <Param UID="ECT_SUBST"
+           DispName="ECT Substitute"
+           Description="ای سی یو دمای اِنجین را برای مجموعه ای از محاسبات داخلی لازم دارد..
+                        اگر به هر دلیلی سنسور دمای عامل خنک کننده از کار بیافتد سیستم انژکتور به صورت خودکار
+                        با استفاده از دمای اِنجین در هنگام روشن شدن و مدت زمان کارکرد اِنجین به صورت داخلی محاسبه و تخمین می زند." />
+    <Param UID="ECT_VOLT"
+           DispName="ولتاژ سنسور دمای اِنجین"
+           Description="ولتاژ سنسور دمای اِنجین را نشان می دهد.
+                        این پارامتر غیر فعال شده است زیرا همیشه مقدار صفر ولت را نشان می دهد." />
+    <Param UID="ENG_SPEED"
+           DispName="دور موتور"
+           Description="سرعت دوران قوای محرکه را برحسب دور بر دقیقه نشان می دهد." />
+    <Param UID="EVAP_DUTY"
+           DispName="سیکل وظیفه شیربرقی کنیستر"
+           Description="در موتور سیکلت های که دارای کنیستر کنترل شونده توسط ای سی یو هستن این مقدار
+                        میزان سیکل وظیفه در شکل موج پی دبیلو ام را نشان می دهد که به نوعی بیانگر میزان باز بودن
+                        شیر برقی کنیستر در هر دوره تناوب سیگنال است" />
+    <Param UID="EVAP_FLOW"
+           DispName="دبی مکش کنیستر"
+           Description="میزان استاندارد شده دبی جرمی مکش در سیستم جذب آلاینده های تبخیری را نشان می دهد." />
+    <Param UID="EXHAUST_TEMP"
+           DispName="دمای دود اگزوز"
+           Description="دمای محصولات احتراق (دود داخل اگزوز) قبل ازکاتالیست را نشان می دهد." />
+    <Param UID="FUEL_ADAPT"
+           DispName="تطبیق اضافی سوخت"
+           Description="ضریب تطبیقی تزریق سوخت اضافه نسبت به حالت استاندارد را نشان می دهد." />
+    <Param UID="FUEL_FLOW"
+           DispName="جریان سوخت"
+           Description="دبی حجمی سوخت را نشان می دهد." />
+    <Param UID="IACV_PERCENT"
+           DispName="موقعیت هدف عملگردورآرام"
+           Description="در صورتیکه از عملگری برای تنظیم میزان دور آرام استفاده شده باشد موقعیت هدف آن را که دربرنامه
+                        ای سی یو گنجانده شده است را می توان مشاهده کرد." />
+    <Param UID="IACV_PERCENT2"
+           DispName="IACV Relative 2"
+           Description="This parameter is disabled because it shows the same as 'IACV Relative' but with only 1 byte resolution" />
+    <Param UID="IACV_POS"
+           DispName="موقعیت فعلی اِستِپر"
+           Description="موقعیتی که در حال حاضر موتور اِستِپر در آن قرار گرفته است را نشان می دهد.
+                        این مقدار عددی بین 0تا255 می تواند باشد." />
+    <Param UID="IACV_TARGET"
+           DispName="موقعیت هدف اِستِپِر"
+           Description="موقعیت مورد نیاز موتور اِستِپر که در برنامه ای سی یو گنجانده شده است را نشان می دهد.
+                        این مقدار می تواند عددی بین 0 تا 255 باشد." />
+    <Param UID="IAT_CALC"
+           DispName="خطی ساز دمای هوای ورودی"
+           Description="دمای هوای ورودی-خطی سازی شده و محاسبه شده
+                        این پارامتر غیر فعال شده است زیرا مقداری معادل پارامتر دمای هوای ورودی را نشان می دهد.'." />
+    <Param UID="IAT_TEMP"
+           DispName="دمای هوای ورودی"
+           Description="دمای هوایی که وارد قوای محرکه می شود را نشان می دهد." />
+    <Param UID="IAT_VOLT"
+           DispName="ولتاژسنسوردمای هوای ورودی"
+           Description="ولتاژ سنسور دمای هوای ورودی را در این پارامتر می توانید مشاهده کنید." />
+    <Param UID="IDLE_SPEED"
+           DispName="دورآیدِل هدف"
+           Description="مقدار دور آرام (آیدل) که برای کارکرد بدون خاموش شدن موتورسیکلت در برنامه ای سی یو
+                        گنجانده شده است را در این مکان می توانید مشاهده کنید." />
+    <Param UID="IGN_ANGL_BASE"
+           DispName="زاویه جرقه پایه"
+           Description="این پارامتر غیر فعال شدیده است زیرا مقدار آن معادل پارامتر استاندارد او بی دو برای آوانس جرقه است." />
+    <Param UID="IGN_ANGL_REAL"
+           DispName="زاویه جرقه واقعی"
+           Description="این پارامتر غیر فعال شده است زیرا مقدار آن معادل پارامتر استاندارد او بی دی دو برای زاویه جرقه است." />
+    <Param UID="INJ_TIME"
+           DispName="زمان تزریق"
+           Description="پهنای پالس تزریق را نشان می دهد.
+                        فرمان جرقه توسط پالس پی دبیلو ام ارسال می شود و هر چه پهنای پالس طولانی تر باشد یعنی زمان تزریق بیشتر است و سوخت بیشتری پاشش می شود." />
+    <Param UID="LOAD_CALC"
+           DispName="Calculated Engine Load"
+           Description="The calculated engine load" />
+    <Param UID="LTFT"
+           DispName="Long Term Fuel Trim"
+           Description="Multiplicative correction of the air/fuel mixture adaptation" />
+    <Param UID="MAP_PRESS"
+           DispName="MAP Pressure"
+           Description="Intake manifold air pressure (absolute)" />
+    <Param UID="MAP_VOLT"
+           DispName="ولتاژسنسور فشار"
+           Description="ولتاژ اندازه گیری شده از سنسور فشار هوای مانیفولد را نشان می دهد." />
+    <Param UID="MASS_CORR"
+           DispName="تصحیح دبی جرمی"
+           Description="ضریب تصحیحی که با محاسبه بار روی اِنجین اعمال می شود را می گویند." />
+    <Param UID="MIL_LAMP"
+           DispName="چراغ چک"
+           Description="هنگامی که چراغ چک روشن می شود این نشانگر فعال می گردد.
+                        توجه شود که هنگامی که سوئیچ باز می شود این چراغ روشن هست و در صورتی که خطایی وجود نداشته باشد با روشن شدن
+                        اِنجین فعال می گردد." />
+    <Param UID="MIL_STATUS"
+           DispName="وضعیت چراغ چک"
+           Description="این پارامتر غیر فعال است زیرا مقداری مشابه باپارامتر چراغ چک را نشان می دهد.'" />
+    <Param UID="MIL_TRAVEL"
+           DispName="پیمایش با چراغ چک روشن"
+           Description="میزان مسافتی که پس از روشن شدن چراغ چک توسط موتور سیکلت پیموده می شود را می گوید.
+                        اگر موتور سیکلت شما دارای سنسور سرعت روی چرخ ها و متصل به ای سی یو نباشد این مقدار همیشه صفر است." />
+    <Param UID="O2_HEATER"
+           DispName="گرمکن سنسور اکسیژن"
+           Description="گرمکنی که روی سنسور اکسیژن تعبیه شده است کمک می کند که این سنسور طی مدت یک دقیقه به دمای کاری خود برسد." />
+    <Param UID="RELAY_FAN"
+           DispName="رله فُن خنک کننده"
+           Description="ای سی یو فرمان روشن شدن فُن هنگامی که دمای انجین به بیش از 80 یا 90 درچه برسد صادر می کند." />
+    <Param UID="RELAY_FUEL"
+           DispName="رله پمپ بنزین"
+           Description="هنگامی که سوئیچ را باز می کنید ای سی یو توسط تحریک این رله پمپ بنزین را بکار می اندازد
+                        تا فشار استاتیکی لازم پشت سوزن انژکتور ایجاد شود.." />
+    <Param UID="SIDE_STAND_VOLT"
+           DispName="سنسور جک بغل"
+           Description="ولتاژ سنسور جک بغل را بیان می کند.
+                        برخی موتور سیکلت ها تا زمانی که سنسور جک بغل فعال است اجازه روشن شده به اِنجین را نمی دهند." />
+    <Param UID="SPK_DWELL"
+           DispName="زاویه داوِل جرقه"
+           Description="مدت زمانی که کویل برای تولید جرقه شارژ می شود را زاویه داوِل جرقه می گویند.
+                        ای سی یو این مقدار رو بر اساس ولتاژ منبع تغذیه و دور موتور محاسبه می کند.." />
+    <Param UID="STFT"
+           DispName="Short Term Fuel Trim"
+           Description="Lambda controller output." />
+    <Param UID="THROT_POS"
+           DispName="موقعیت نسبی دریچه گاز"
+           Description="موقعیت دریچه گاز نسبت به پایین ترین نقطه مکانیکی دستگیره گاز را نشان می دهد..
+                        این پارامتر غیر فعال است زیرا مقداری مشابه با پارامتر موقعیت دریچه گاز را نشان می دهد." />
+    <Param UID="THROT_TARGET"
+           DispName="موقعیت دریچه گاز"
+           Description="موقعیت دریچه گاز را نشان می دهد. عدد صفر یعنی دستگیره گاز رها شده است
+                        و در پایین ترین نقطه مکانیکی خود قرار گرفته است." />
+    <Param UID="TILT_VOLT"
+           DispName="ولتاژسنسورواژگونی"
+           Description="این پارامتر ولتاژ سنسور واژگونی را نشان می دهد. دقت کنید مقدار صفر یعنی سنسور فعال شده است.
+                        هنگامی که موتور سیکلت به علت صانحه یا تصادف افتاده باشد ای سی یو اِنجین و پمپ بنزین را خاموش می کند." />
+    <Param UID="TIME_COUNT"
+           DispName="زمان کارکرد اِنجین"
+           Description="مقدار زمانی که از روشن شدن انجین در سیکل فعلی گذشته است را نمایش می دهد." />
+    <Param UID="TORQ_ADAPT"
+           DispName="تطبیق گشتاور آیدل"
+           Description="ضریب تطبیق گشتاور در حالت دور آرام(آیدل) را نشان می دهد." />
+    <Param UID="TORQ_PD"
+           DispName="تغییر گشتاور آیدل"
+           Description="میزان تغییر مطلوب گشتاور آیدل است و در حقیقت در یک کنترلPID شامل قسمت PD می شود.
+                        برای اطلاعات بیشتر به لینگ زیر مراجعه کنید.
+                        https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="TORQ_REAL"
+           DispName="گشتاور اِنچین"
+           Description="گشتاور واقعی قوای محرکه را نشان می دهد." />
+    <Param UID="TORQ_TARGET"
+           DispName="گشتاور هدف"
+           Description="گشتاور هدف قوای محرکه که در برنامه ای سی یو طراحی شده است را نشان می دهد." />
+    <Param UID="TOT_HOUR"
+           DispName="زمان کارکرد کلی اِنجین"
+           Description="میزان کل مدتی که قوای محرکه روشن بوده تا کنون را در این پارامتر می توانید مشاهده کنید." />
+    <Param UID="TOT_KM"
+           DispName="پیمایش کلی موتورسیکلت"
+           Description="میزان کل مسافتی که قوای محرکه روشن بوده تا کنون را در این پارامتر می توانید مشاهده کنید.
+                        در صورتی که موتور سیکلت فاقد سنسور سرعت روی چرخ ها و متصل به ای سی یو باشد این مقدارهمیشه صفر نشان داده می شود." />
+    <Param UID="TOT_REVOL"
+           DispName="شمارنده دوران اِنجین"
+           Description="این پارامتر به نظر میزان کل دوران انچین را پس از روشن شدن نشان می دهد اما
+                        ایرادی که در ای سی یو بوش وچود دارد پس از رسیدن به یک مقدار حداکثر متوقف می شود." />
+    <Param UID="TOT_SPARK"
+           DispName="شمارنده تعداد جرقه اِنجین"
+           Description="میزان کل احتراق هایی که داخل قوای محرکه پس از روشن شدن روی می دهد را نشان می دهد." />
+    <Param UID="TPS_VOLT"
+           DispName="ولتاژسنسوردریچه گاز"
+           Description="ولتاژی که از روی سنسور دریچه گاز توسط ای سی یو اندازه گیری می شود را نشان می دهد." />
+    <Param UID="TPS_ZERO"
+           DispName="درموقعیت صفرTPSولتاژ"
+           Description="ولتاژی که از روی سنسور موقعیت دریچه گاز هنگامی که دستگیره گاز کاملاً رها شده است  توسط ای سی یو اندازه گیری می شود را نشان می دهد." />
+    <Param UID="UDS_F1F2"
+           DispName="نام سیستم"
+           Description="نام سیستم رابیان می دارد" />
+    <Param UID="UNKNOWN_01"
+           DispName="پارامترناشناخته یک"
+           Description="مقدار این پارامتر برای ما نامشخص است. چنانچه مفهوم آن را درک نمودید به ما اطلاع دهید." />
+    <Param UID="UNKNOWN_02"
+           DispName="پارامترناشناخته دو"
+           Description="مقدار این پارامتر برای ما نامشخص است. چنانچه مفهوم آن را درک نمودید به ما اطلاع دهید." />
+    <Param UID="UNKNOWN_AFR"
+           DispName="AFRنسبت سوخت به هوا"
+           Description="مقدار این پارامتر تقریباً معادل با پارامتر تصحیح نسبت سوخت به هوا است." />
+    <Param UID="VSPEED"
+           DispName="سرعت موتورسیکلت"
+           Description="چنانچه موتور سیکلت فاقد سنسور سرعت روی چرخ ها و متصل به ای سی یو باشد ، این پارمتر همیشه مقدار صفر را نشان می دهد." />
+    <Param UID="VSPEED_OUT"
+           DispName="خروچی سرعت موتورسیکلت"
+           Description="مقدار سرعت موتور سیکلت که به دستگاه دیاگ گزارش می شود را نشان می دهد.
+                        چنانچه موتور سیکلت فاقد سنسور سرعت روی چرخ ها و متصل به ای سی یو باشد ، این پارمتر همیشه مقدار صفر را نشان می دهد." />
+  </Parameters>
+</TranslateEcu>

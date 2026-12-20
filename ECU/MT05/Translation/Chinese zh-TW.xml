@@ -1,0 +1,590 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="空 氣" />
+    <Group English="Closed Loop"
+           Translate="閉迴路" />
+    <Group English="Cylinder 1"
+           Translate="1號缸" />
+    <Group English="Cylinder 2"
+           Translate="2號缸" />
+    <Group English="ECU Info"
+           Translate="ECU資訊" />
+    <Group English="Fuel"
+           Translate="燃 油" />
+    <Group English="Main"
+           Translate="主 要" />
+    <Group English="OBD 2"
+           Translate="OBD 2" />
+    <Group English="Sensors"
+           Translate="感測器" />
+    <Group English="Spark"
+           Translate="點 火" />
+    <Group English="Statistic"
+           Translate="統 計" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="氣缸 1 含氧感知器加熱器電壓過低。" />
+    <Enum Value="0x0032" Display="氣缸 1 含氧感知器加熱器電壓過高。" />
+    <Enum Value="0x0037" Display="氣缸 2 含氧感知器加熱器電壓過低。" />
+    <Enum Value="0x0038" Display="氣缸 2 含氧感知器加熱器電壓過高。" />
+    <Enum Value="0x0061" Display="故障碼傳輸結束（或不存在 DTC）。" />
+    <Enum Value="0x0107" Display="進氣壓力感知器電壓過低。" />
+    <Enum Value="0x0108" Display="進氣壓力感知器電壓過高。" />
+    <Enum Value="0x0112" Display="進氣溫度感知器電壓過低。" />
+    <Enum Value="0x0113" Display="進氣溫度感知器電壓過高。" />
+    <Enum Value="0x0117" Display="引擎溫度感知器電壓過低。原因可能是缺少冷卻液。" />
+    <Enum Value="0x0118" Display="引擎溫度感測器電壓過高。" />
+    <Enum Value="0x0122" Display="節氣門位置感知器電壓過低。" />
+    <Enum Value="0x0123" Display="節氣門位置感知器電壓過高。" />
+    <Enum Value="0x0131" Display="氣缸 1 含氧感知器電壓過低。" />
+    <Enum Value="0x0132" Display="氣缸 1 含氧感知器電壓過高。" />
+    <Enum Value="0x0137" Display="氣缸 2 含氧感知器電壓過低。" />
+    <Enum Value="0x0138" Display="氣缸 2 含氧感知器電壓過高。" />
+    <Enum Value="0x0171" Display="最大適應限制（區塊學習最大值）超出數次。" />
+    <Enum Value="0x0172" Display="最小適應限制（區塊學習最小值）超出數次。" />
+    <Enum Value="0x0174" Display="Power Enrichment (PE) 重負載下的貧油狀態。" />
+    <Enum Value="0x0201" Display="汽缸 1 噴油嘴故障。" />
+    <Enum Value="0x0202" Display="汽缸 2 噴油嘴故障。" />
+    <Enum Value="0x0230" Display="燃油幫浦/鎖定故障。" />
+    <Enum Value="0x0231" Display="燃油幫浦/鎖定電壓太低。" />
+    <Enum Value="0x0232" Display="燃油幫浦/鎖定電壓過高。" />
+    <Enum Value="0x0261" Display="噴油嘴 1 電壓過低。" />
+    <Enum Value="0x0262" Display="噴油嘴 1 電壓過高。" />
+    <Enum Value="0x0264" Display="噴油嘴 2 電壓過低。" />
+    <Enum Value="0x0265" Display="噴油嘴 2 電壓過高。" />
+    <Enum Value="0x0336" Display="曲軸位置感測器雜訊訊號（干擾）。" />
+    <Enum Value="0x0337" Display="曲軸位置感測器無訊號。" />
+    <Enum Value="0x0351" Display="汽缸 1 點火線圈故障。" />
+    <Enum Value="0x0352" Display="汽缸 2 點火線圈故障。" />
+    <Enum Value="0x0444" Display="碳罐淨化電壓太低。" />
+    <Enum Value="0x0445" Display="碳罐淨化電壓太高。" />
+    <Enum Value="0x0458" Display="碳罐淨化電壓太低。" />
+    <Enum Value="0x0459" Display="碳罐淨化電壓太高。" />
+    <Enum Value="0x0500" Display="車速感知器沒有訊號。" />
+    <Enum Value="0x0505" Display="怠速控制錯誤。如果您掛檔下坡行駛，可能會發生這種情況。
+                                  重要提示：請閱讀說明文件中有關 IACV 的附錄" />
+    <Enum Value="0x0562" Display="電池（點火）電壓太低。" />
+    <Enum Value="0x0563" Display="電池（點火）電壓過高。" />
+    <Enum Value="0x0601" Display="快閃記憶體校驗與錯誤。" />
+    <Enum Value="0x0650" Display="故障燈 (MIL) 故障。" />
+    <Enum Value="0x0850" Display="空檔位置感測器和離合器開關回饋丟失超過 20 次打開點火開關。" />
+    <Enum Value="0x1500" Display="傾倒感應器已觸發。" />
+    <Enum Value="0x1693" Display="轉速計電壓太低。" />
+    <Enum Value="0x1694" Display="轉速計電壓過高。" />
+    <Enum Value="0x2300" Display="點火線圈 1 電壓過低。" />
+    <Enum Value="0x2301" Display="點火線圈 1 電壓過高。" />
+    <Enum Value="0x2303" Display="點火線圈 2 電壓過低。" />
+    <Enum Value="0x2304" Display="點火線圈 2 電壓過高。" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="AFFNLAFR"
+           DispName="測量的空燃比"
+           Description="來自燃油調整、氧氣感知器等的輸入。ECU 嘗試匹配空燃比目標。
+                        該值應接近空燃比目標。完美的化學計量空燃比 (AFR) 為 14.7:1" />
+    <Param UID="AFTAFR"
+           DispName="空燃比目標"
+           Description="針對該情況的預編程空燃比（目標 AFR）
+                        完美的化學計量空燃比 (AFR) 為 14.7:1" />
+    <Param UID="ALTITUDE"
+           DispName="海拔高度"
+           Description="海拔高度是根據大氣壓力和進氣溫度計算得出的。" />
+    <Param UID="B_CATLOENB"
+           DispName="啟用催化劑啟動"
+           Description="啟用催化劑啟動邏輯" />
+    <Param UID="B_CYCSENBL"
+           DispName="歧管壓力汽缸識別 啟用"
+           Description="歧管絕對壓力感知器氣缸識別 (CID) 啟用。
+                        當進氣門突然打開時，歧管壓力（MAP）感知器檢測到壓力急劇下降（約1 kPa）。
+                        這樣可以偵測氣缸的位置。" />
+    <Param UID="B_DFCOCMET"
+           DispName="已滿足減速燃油切斷(DFCO)"
+           Description="滿足減速燃油切斷標準" />
+    <Param UID="B_DFCOEENBL"
+           DispName="推出減速燃油切斷(DFCO)"
+           Description="減速燃油切斷退出" />
+    <Param UID="B_DFCOENBL"
+           DispName="進入減速燃油切斷(DFCO)"
+           Description="進入減速燃油切斷" />
+    <Param UID="B_DIAGSWTCH"
+           DispName="診斷模式"
+           Description="這顯示了 ECU 引腳 J1-16 的狀態（低電平有效），該狀態啟用診斷模式。
+                        此引腳的含義在校準「J1-16 輸入用法」中定義。
+                        請閱讀幫助文件以獲取更多詳細資訊。" />
+    <Param UID="B_ENGSTATE3"
+           DispName="引擎正在運轉"
+           Description="引擎正在運轉" />
+    <Param UID="B_FCLCEN1"
+           DispName="閉迴路啟用汽缸 1"
+           Description="閉迴路修正已啟用。O2感知器監測廢氣，以調節輸送到引擎的空氣/燃料混合物。
+                        當引擎處於高負載時，必須停用閉環以使空氣/燃油混合物變得濃。" />
+    <Param UID="B_FCLCEN2"
+           DispName="閉迴路啟用汽缸 2"
+           Description="閉迴路修正已啟用。O2感知器監測廢氣，以調節輸送到引擎的空氣/燃料混合物。
+                        當引擎處於高負載時，必須停用閉環以使空氣/燃油混合物變得濃。" />
+    <Param UID="B_FCLREST1"
+           DispName="閉迴路重置汽缸 1"
+           Description="閉迴路自適應重置。ECU 將短期調整重置為零。" />
+    <Param UID="B_FCLREST2"
+           DispName="閉迴路重置汽缸 2"
+           Description="閉迴路自適應重置。ECU 將短期調整重置為零。" />
+    <Param UID="B_FCOCRFLD"
+           DispName="啟動清除淹水"
+           Description="清除淹水模式模式旨在幫助解決因為過多燃油導致引擎無法啟動的問題，使得車輛可以重新啟動並正常運行。" />
+    <Param UID="B_FCOHRPM"
+           DispName="限速器"
+           Description="超速燃油切斷" />
+    <Param UID="B_FO2REDY1"
+           DispName="O2 感測器就緒(汽缸1)"
+           Description="O2 sensor has reached operating temperature.
+                        (Closed loop is only possible once this has happened)" />
+    <Param UID="B_FO2REDY2"
+           DispName="O2 感測器就緒(汽缸2)"
+           Description="O2 感測器已達到工作溫度。
+                        （只有發生這種情況才可能形成閉迴路）" />
+    <Param UID="B_FO2STAT1"
+           DispName="O2 感測器油氣過濃(汽缸1)"
+           Description="這是 O2 感知器電壓的數位化值。
+                        如果 O2 感知器電壓高於 500 mV，則開啟；如果低於 500 mV，則關閉。
+                        油氣過濃：廢氣中氧氣很少或沒有，燃料多於燃燒所需的氧氣。
+                        油氣過稀：廢氣中存在氧氣，燃料燃燒後留下多餘的氧氣。" />
+    <Param UID="B_FOSHTREN"
+           DispName="O2 感測器加熱器啟用"
+           Description="O2 感測器加熱元件已啟用。這有助於使 O2 感測器更快達到工作溫度。
+                        感測器必須至少達到 350 °C 才能正常工作。." />
+    <Param UID="B_FPEAFREN"
+           DispName="動力濃縮保護啟用"
+           Description="動力濃縮空燃比保護已啟用。
+                        確保引擎在負載下時空燃比不會變得太稀，否則可能會造成損壞。" />
+    <Param UID="B_FPENABL"
+           DispName="燃油幫浦開啟"
+           Description="汽油引擎：燃油泵運行，為噴油器產生壓力。
+                        丙烷引擎：燃料鎖定閥已啟用。" />
+    <Param UID="B_FPESTAT"
+           DispName="動力增油啟動"
+           Description="在引擎上施加連續負載時應用（空氣/燃料混合物中含有更多燃料）" />
+    <Param UID="B_FTRNSAEDCLOAD"
+           DispName="離開加速增油"
+           Description="加速濃縮狀態已關閉以減少負載" />
+    <Param UID="B_FTRNSAES"
+           DispName="進入加速增油"
+           Description="加速增油（濃混合物）已開始。表示由於油門已快速打開，正在噴射額外的燃油。
+                        有助於消除加速時的延遲。
+                        油門打開時應短時間加速加濃然後返回關閉狀態並在不移動油門的情況下保持關閉。" />
+    <Param UID="B_FTRNSDEINLOAD"
+           DispName="退出減速稀燃"
+           Description="減速時稀薄燃燒狀態已關閉以增加負載" />
+    <Param UID="B_FTRNSDES"
+           DispName="進入減速稀燃"
+           Description="減速稀化或燃油切斷模式已啟動。這是在減速期間啟用的。
+                        在此模式下，ECU 會減少噴油嘴脈衝寬度或暫時關閉噴油嘴以減少高排放和引擎回火。" />
+    <Param UID="B_FUELCOFF"
+           DispName="啟用燃油切斷"
+           Description="燃油切斷是指ECU暫時停止噴射燃油。
+                        這可能是因為油門已釋放（減速）或限制引擎轉速而發生" />
+    <Param UID="B_IACMVIHB"
+           DispName="怠速控制閥無法移動"
+           Description="怠速空氣控制閥（步進馬達）無法移動。表示IAV被阻塞。" />
+    <Param UID="B_IACVMODE0"
+           DispName="怠速控制閥修正開啟"
+           Description="怠速控制閥（步進馬達）閉環校正啟用" />
+    <Param UID="B_IAMTRLOST"
+           DispName="怠速控制閥失步"
+           Description="怠速空氣控制閥（步進馬達）失步。
+                        這可能會在電池電量不足的情況下發生，從而導致步數丟失。" />
+    <Param UID="B_IDLCONM"
+           DispName="怠速模式"
+           Description="引擎處於怠速狀態。這意味著引擎正在運轉且節氣門位置為零。" />
+    <Param UID="B_MILSTATUS"
+           DispName="故障燈 MIL 亮起"
+           Description="故障指示燈（‘MIL’）表明存在故障。" />
+    <Param UID="B_NISTBLIDLE"
+           DispName="穩定熱怠速"
+           Description="ECU 確信所有因素均符合穩定有效怠速的要求。
+                        其中一個因素是冷卻液溫度需要達到 60 至 70 °C。" />
+    <Param UID="B_PNSWITCH"
+           DispName="離合器/空檔開關"
+           Description="這顯示了 ECU 引腳 J1-18 的狀態（低電平有效）。
+                        當離合器被拉動或空檔處於活動狀態時，此引腳通常會切換到接地。
+                        它還可以用作全地形車的倒檔輸入或用於測試超速燃油切斷。
+                        此引腳的含義在校準「J1-18 輸入用法」中定義。
+                        也要研究您的車輛圖，看看灰色 ECU 插頭的第 18 號針連接到了哪個。" />
+    <Param UID="B_PPDSEBL"
+           DispName="主要脈衝停用"
+           Description="點火開關打開時，ECU 會噴射少量燃油。
+                        在引擎起動之前不再噴射燃油。
+                        引擎運轉時應禁用啟動脈衝。" />
+    <Param UID="B_SATITRIG"
+           DispName="啟用提前點火時機"
+           Description="踩油門加速時，提前點火時機的延遲調整觸發.
+                        踩油門(Tip-In) = 油門快速打開" />
+    <Param UID="B_VAFCMET"
+           DispName="啟用氣流修正"
+           Description="進氣壓力校正開啟。(應該是到高海拔地區時自動修正進氣壓力)
+                        ECU在實際大氣壓力和海平面大氣壓力（101 kPa）之間進行修正" />
+    <Param UID="B_VBAROCMET"
+           DispName="啟用大氣壓力更新"
+           Description="已啟用大氣壓力更新" />
+    <Param UID="B_VCSINSYN"
+           DispName="歧管壓力汽缸識別成功"
+           Description="歧管絕對壓力感知器汽缸識別 (CID) 成功" />
+    <Param UID="B_VCSINSYNSPRK"
+           DispName="循序點火啟用"
+           Description="順序火花模式”。與浪費火花相反。
+                        使用歧管絕對壓力感知器了解產生火花的正確時刻。
+                        順序點火的優點是在怠速和低速時。
+                        它將提供更清潔的排放和更平穩的怠速。
+                        超過大約 2500 RPM 就沒有優勢了。" />
+    <Param UID="B_VIGNS"
+           DispName="點火開關打開"
+           Description="點火鑰匙已打開" />
+    <Param UID="B_VRLVENBL"
+           DispName="啟用傾倒感知"
+           Description="這顯示了 ECU 引腳 J1-14 的狀態（低電平有效）。
+                        在某些摩托車上，該引腳連接到翻轉開關，該開關將該引腳切換至接地
+                        當摩托車在事故中摔倒時，引擎將關閉（連鎖燃油切斷）。
+                        此引腳的含義在校準「J1-14 輸入用法」中定義。
+                        請同時研究您車輛的圖表，看看灰色 ECU 插頭的第 14 針連接到了哪個。" />
+    <Param UID="CALIBID"
+           DispName="校準 ID"
+           Description="ECU快閃記憶體中標定表區域的ID" />
+    <Param UID="CALIBVER"
+           DispName="校準版本"
+           Description="ECU快閃記憶體中標定表區域的版本號" />
+    <Param UID="EHTRAW"
+           DispName="汽缸頭溫度感知器感測器電壓"
+           Description="引擎汽缸蓋溫度感知器的電壓（0V 到 5V 之間）" />
+    <Param UID="ESTCO"
+           DispName="廢氣一氧化碳"
+           Description="根據空燃比計算出廢氣中的一氧化碳 (CO) 估算值。
+                        當閉迴路啟用時，該值應為零。" />
+    <Param UID="FBLMCOR1"
+           DispName="LTFT校正因子 汽缸1"
+           Description="長期燃油調整修正係數（BLM = 塊學習乘數）”
+                        理想值為 1。例如，1.1 = 更多燃料，0.9 = 更少燃料。
+                        文件稱該參數對於怠速應在 0.75 至 1.15 範圍內。
+                        根據O 2 感測器，短期適應從校準值增加(＞0)或減少(＜0)燃料量以獲得最佳空氣/燃料混合。
+                        如果短期適應偏差太大，則長期適應將被適應並儲存在ECU的快閃記憶體中。
+                        BLM 可以補償，例如燃油幫浦磨損或噴油嘴堵塞。" />
+    <Param UID="FBLMCOR2"
+           DispName="LTFT校正因子 汽缸2"
+           Description="長期燃油調整修正係數（BLM = 塊學習乘數）”
+                        理想值為 1。例如，1.1 = 更多燃料，0.9 = 更少燃料。
+                        文件稱該參數對於怠速應在 0.75 至 1.15 範圍內。
+                        根據O 2 感測器，短期適應將燃料量增加(＞0)或減少(＜0)至校準值以獲得最佳空氣/燃料混合。
+                        如果短期適應偏差太大，則長期適應將被適應並儲存在ECU的快閃記憶體中。
+                        BLM 可以補償，例如燃油幫浦磨損或噴油嘴堵塞。" />
+    <Param UID="FBPWCORR1"
+           DispName="修正燃油 BPW"
+           Description="燃料基本脈衝寬度 = BPW * BLM + CLC" />
+    <Param UID="FCATCYL1"
+           DispName="增壓空氣溫度汽缸 1"
+           Description="1 號汽缸的增壓空氣溫度。
+                        進入汽缸的空氣/燃料混合物的估計溫度。
+                        根據進氣溫度和引擎（冷卻液）溫度和其他參數計算。" />
+    <Param UID="FCATCYL2"
+           DispName="增壓空氣溫度汽缸 2"
+           Description="2 號汽缸的增壓空氣溫度。
+                        進入汽缸的空氣/燃料混合物的估計溫度。
+                        根據進氣溫度和引擎（冷卻液）溫度和其他參數計算。" />
+    <Param UID="FCLCINT1"
+           DispName="短期適應積分汽缸1"
+           Description="在閉迴路中學習的短期適應積分。
+                        文件稱該參數對於怠速應在 -15 到 +15 的範圍內。
+                        根據O 2 感測器，短期適應將燃料量增加(＞0)或減少(＜0)至校準值以獲得正確的空氣/燃料混合物。
+                        如果短期適應偏差太大，則長期適應將被適應並儲存在ECU的快閃記憶體中。
+                        請參閱 https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCINT2"
+           DispName="短期適應積分汽缸2"
+           Description="在閉迴路中學習的短期適應積分。
+                        文件稱該參數對於怠速應在 -15 到 +15 的範圍內。
+                        根據O 2 感測器，短期適應將燃料量增加(＞0)或減少(＜0)至校準值以獲得正確的空氣/燃料混合物。
+                        如果短期適應偏差太大，則長期適應將被適應並儲存在ECU的快閃記憶體中。
+                        請參閱 https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCMUL1"
+           DispName="短期修正添加汽缸 1"
+           Description="閉迴路燃油修正添加”。
+                        ECU 可以將燃油添加到（＞0）或從預設量中減去（＜0）。" />
+    <Param UID="FCLCMUL2"
+           DispName="短期修正添加汽缸 2"
+           Description="閉迴路燃油修正添加”。
+                        ECU 可以將燃油添加到（＞0）或從預設量中減去（＜0）。" />
+    <Param UID="FCNO"
+           DispName="長期 BLM 單元"
+           Description="BLM（塊學習乘數）單元 (0-35)：儲存表中使用的長期燃料調整單元。
+                        從 BLM 表中的該儲存格讀取「LTFT 校正因子」。
+                        看幫助--&gt;詳情請見附錄" />
+    <Param UID="FIRMVER"
+           DispName="韌體版本"
+           Description="ECU韌體版本號碼" />
+    <Param UID="FPPDC"
+           DispName="燃油幫浦工作週期"
+           Description="定義燃油幫浦馬達的運轉速度。" />
+    <Param UID="FPWVC1"
+           DispName="噴射時間汽缸 1"
+           Description="燃油噴射的時間長度（以毫秒為單位）（更長=更多燃油）
+                        文件稱，對於怠速，該參數的範圍應為 1.5 毫秒至 2.6 毫秒；對於更高的速度，該參數的範圍應為 6 毫秒。" />
+    <Param UID="FPWVC2"
+           DispName="噴射時間汽缸 2"
+           Description="燃油噴射的時間長度（以毫秒為單位）（更長=更多燃油）
+                        文件稱，對於怠速，該參數的範圍應為 1.5 毫秒至 2.6 毫秒；對於更高的速度，該參數的範圍應為 6 毫秒。" />
+    <Param UID="FVE1"
+           DispName="汽缸 1 容積效率"
+           Description="描述氣缸中相對於常規大氣的燃料/空氣量。
+                        如果氣缸充滿大氣壓力下的燃料/空氣，則引擎的容積效率據說為 100%。
+                        自然進氣引擎通常在 80% 到 100% VE 之間運作。
+                        該值來自 ECU 中的校準表。" />
+    <Param UID="FVE2"
+           DispName="汽缸 2 容積效率"
+           Description="描述氣缸中相對於常規大氣的燃料/空氣量。
+                        如果氣缸充滿大氣壓力下的燃料/空氣，則引擎的容積效率據說為 100%。
+                        自然進氣引擎通常在 80% 到 100% VE 之間運作。
+                        該值來自 ECU 中的校準表。" />
+    <Param UID="IACVDSMP"
+           DispName="怠速控制閥目標位置"
+           Description="怠速空氣控制閥（步進馬達）所需的樞軸位置，控制釋放油門時進入發動機的空氣量。
+                        重要提示：任何與啟動/怠速有關的問題：請閱讀說明文件中有關 IACV 的附錄。" />
+    <Param UID="IAINTEGOFST"
+           DispName="怠速控制閥積分"
+           Description="怠速空氣控制閥的氣流積分偏移，在 IAC 閉環模式期間學習。
+                        請參閱 https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="IARDRPM"
+           DispName="目標怠速"
+           Description="預先編程的所需引擎怠速d" />
+    <Param UID="IARPMERR"
+           DispName="怠速錯誤"
+           Description="與目標怠速的速度偏差" />
+    <Param UID="IATRAW"
+           DispName="進氣溫度感測器電壓"
+           Description="進氣溫度感知器電壓（0V 至 5V 之間）" />
+    <Param UID="IGNCOUNT"
+           DispName="點火計數器"
+           Description="計算點火鑰匙打開的頻率。
+                        若要增加此計數器，點火鑰匙必須關閉至少 10 秒，然後才能再次開啟。" />
+    <Param UID="INSTFC1"
+           DispName="單缸油耗"
+           Description="當前燃油消耗是根據燃油脈衝寬度和引擎轉速計算得出的。
+                        此參數僅計算1號缸的燃油消耗量。
+                        注意：此參數僅當您的馬達有 1 個汽缸時才有效。" />
+    <Param UID="INSTFC2"
+           DispName="雙缸油耗"
+           Description="當前燃油消耗是根據燃油脈衝寬度和引擎轉速計算得出的。
+                        此參數計算1缸+2缸的燃油消耗量。
+                        注意：此參數僅當您的馬達有 2 個汽缸時才有效。" />
+    <Param UID="MALFCURR"
+           DispName="目前故障碼"
+           Description="當前故障碼。它打開EFI/MIL指示燈。
+                        只要故障仍然存在，當前的 DTC 就無法清除。" />
+    <Param UID="MALFHIST"
+           DispName="歷史故障碼"
+           Description="以前引擎運轉時儲存的舊故障碼。
+                        歷史 DTC 會保留，直到其被清除或在多個駕駛循環中故障不再出現為止。
+                        它不會打開 EFI/MIL 故障指示燈。" />
+    <Param UID="MAPRAW"
+           DispName="進氣壓力感知器電壓"
+           Description="來自歧管氣壓感知器的電壓（0V 和 5V 之間）" />
+    <Param UID="MAXAIRTEMP"
+           DispName="最大進氣溫度"
+           Description="最高進氣溫度" />
+    <Param UID="MAXBATT"
+           DispName="最大電池電壓"
+           Description="最大電池電壓" />
+    <Param UID="MAXENGTEMP"
+           DispName="最高引擎溫度"
+           Description="最高引擎溫度" />
+    <Param UID="MAXSPEED"
+           DispName="最大引擎轉速"
+           Description="最大引擎轉速" />
+    <Param UID="PRODUCT1"
+           DispName="硬體部件號"
+           Description="Delphi 零件號碼（印在 ECU 標籤上）" />
+    <Param UID="PRODUCT2"
+           DispName="軟體部件號"
+           Description="Delphi 軟體編號" />
+    <Param UID="PRUNTIME"
+           DispName="上一個引擎運作時間"
+           Description="關閉點火開關之前馬達最後一次運行的時間。" />
+    <Param UID="RUNTIME"
+           DispName="運行時間"
+           Description="馬達運轉時間" />
+    <Param UID="RUNTOTAL"
+           DispName="引擎運轉時間（總計）"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="RUNTRIP"
+           DispName="引擎運轉時間（行程）"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="SAESTA"
+           DispName="進階點火已測量"
+           Description="ECU 嘗試匹配 Spark Advance 目標。
+                        以曲柄角測量 = 上止點之前的度數 (BTDC)" />
+    <Param UID="SAGLOBAL1"
+           DispName="進階點火目標"
+           Description="針對該條件的預編程火花提前（所需火花提前）。
+                        以曲柄角測量 = 上止點之前的度數 (BTDC)
+                        正值：火星塞在活塞到達上止點前點火。
+                        負值：活塞越過上止點後火星塞點火。
+                        火星角隨引擎轉速、負載和溫度變化很大。
+                        怠速的典型值在 8 到 15 度之間。" />
+    <Param UID="SAIDLDYN"
+           DispName="動態進階怠速點火"
+           Description="在怠速時動態提前或延遲火花以獲得平穩操作。" />
+    <Param UID="SERIALNUM"
+           DispName="引擎序號"
+           Description="引擎序號" />
+    <Param UID="SLEW_FUELPUMP"
+           DispName="測試幫浦（僅限 MT05.2）"
+           Description="此測試打開燃油泵。
+                        執行此測試時引擎不得運作。" />
+    <Param UID="SLEW_IACV"
+           DispName="測試 怠速控制器（僅限 MT05.2）"
+           Description="此測試將怠速空氣控制閥步進馬達無限循環地移動到最小、最大和停車位置，直到將其關閉。
+                        執行此測試時引擎不得運作。" />
+    <Param UID="SLEW_INJECTOR"
+           DispName="測試噴油嘴（僅限 MT05.2）"
+           Description="此測試打開燃油噴射器。
+                        執行此測試時引擎不得運作。" />
+    <Param UID="SLEW_SPARK"
+           DispName="測試點火（僅限 MT05.2）"
+           Description="此測試會在火星塞中產生連續的火花。
+                        執行此測試時引擎不得運作。" />
+    <Param UID="SPDWELL"
+           DispName="火花停留時間"
+           Description="火花線圈充滿能量的時間（越長=火花越強）
+                        ECU 根據電池電壓和速度進行計算。" />
+    <Param UID="TERRCNT"
+           DispName="曲軸位置感測器錯誤"
+           Description="曲軸位置錯誤計數器指示無法正確確定曲軸位置的次數
+                        自從引擎啟動以來。這應該保持為零，否則可能會產生適得其反的結果。
+                        飛輪上的曲軸感知器每 15 度發出一個脈衝。
+                        有 24 個位置，但缺少一顆齒，因此每轉有 23 個脈衝。
+                        這樣，ECU 始終知道曲軸的準確位置。
+                        當曲軸一轉計數的齒數不是 23 時，此「同步遺失計數器」加 1。
+                        當遺失同步計數的數量足夠高時，將發出故障碼訊號。
+                        原因可能是 CKP 感知器間隙不正確、電纜屏蔽層損壞
+                        或由於火星塞錯誤或電纜太近，火花脈衝輻射到曲軸位置感知器訊號中。" />
+    <Param UID="TIMELOADHIGH"
+           DispName="&gt; 60% 油門時間"
+           Description="油門位置高於高閾值的時間。
+                        注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMELOADLOW"
+           DispName="&lt; 10% 油門時間"
+           Description="油門位置低於低閾值的時間。
+                        注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMELOADMID"
+           DispName="10%...60% 油門時間"
+           Description="油門位置處於低閾值和高閾值之間的時間。
+                        注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMESPEEDHIGH"
+           DispName="&gt; 3500 rpm 時間"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMESPEEDLOW"
+           DispName="&lt; 1900 rpm 時間"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMESPEEDMID1"
+           DispName="1900...2800 rpm 時間"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="TIMESPEEDMID2"
+           DispName="2800...3500 rpm 時間"
+           Description="注意：這次的解析度為 3.75 分鐘" />
+    <Param UID="VAFCCLNUM"
+           DispName="氣流校正單元"
+           Description="這表示正在使用儲存表的哪個儲存格。" />
+    <Param UID="VAFCMULT"
+           DispName="氣流修正係數"
+           Description="氣流修正係數" />
+    <Param UID="VAFRRAW1"
+           DispName="車輛速度"
+           Description="如果存在車速感知器，則可以使用此參數。" />
+    <Param UID="VAFRRAW2"
+           DispName="活性碳罐淨化"
+           Description="有些摩托車有蒸發排放減少系統：
+                        當引擎運轉時，充滿木炭的罐子會吸收油箱中的燃油蒸氣
+                        碳罐中的燃油經由閥門淨化回到引擎進氣歧管。
+                        ECU 透過控制閥門電壓的佔空比來調節 ECP（蒸發罐淨化）的流量。
+                        請參閱 Delphi MT05 手冊第 51 頁。在 Benelli TRK 251 日誌中，您可以看到此參數的作用。" />
+    <Param UID="VBARO"
+           DispName="進氣歧管壓力"
+           Description="歧管氣壓/溫度感知器：大氣壓力（平均海平面氣壓為 101 kPa）" />
+    <Param UID="VCLTS"
+           DispName="冷卻液溫度"
+           Description="氣缸溫度（來自引擎缸蓋溫度 (EHT) 感知器）”
+                        或冷卻液溫度（來自引擎冷卻液溫度 (ECT) 感知器）" />
+    <Param UID="VCSFC"
+           DispName="歧管壓力汽缸識別失敗計數器"
+           Description="歧管氣壓/溫度感知器氣壓缸識別 (CID) 失敗。
+                        未偵測到汽缸入口行程計數器。該值應保持為零。" />
+    <Param UID="VCSPC"
+           DispName="歧管壓力汽缸識別成功計數器"
+           Description="歧管氣壓/溫度感知器氣壓缸識別 (CID) 成功。
+                        汽缸入口行程成功偵測計數器" />
+    <Param UID="VIAT"
+           DispName="進氣溫度"
+           Description="歧管氣壓/溫度感知器：進氣溫度" />
+    <Param UID="VIGN"
+           DispName="點火電壓"
+           Description="這相當於電池電壓，但在點火開關和熄火開關後面測量。
+                        馬達關閉時電壓應在 12V 至 12.8V 之間。
+                        當馬達運轉時，它應該增加到14V-15V。
+                        否則檢查蓄電池、發電機和整流器。
+                        電燈和通風機的消耗會降低電壓。
+                        如果啟動馬達（啟動）將電壓降低至 8V 以下，則電池已耗盡或壽命終止。
+                        Delphi MT05 至少需要 6.3V 才能正常運作。" />
+    <Param UID="VMAP"
+           DispName="進氣歧管壓力"
+           Description="歧管氣壓/溫度感知器：進氣壓力（部分真空例如怠速40 kpa，滿載接近100 kpa）
+                        此壓力是引擎負載的量度。" />
+    <Param UID="VMAPALTC"
+           DispName="歧管壓力高度補償"
+           Description="歧管氣壓/溫度感知器：海拔補償歧管壓力讀數" />
+    <Param UID="VMAPEXP"
+           DispName="預期入口壓力"
+           Description="根據歧管壓力感知器值計算出的預期歧管入口氣壓" />
+    <Param UID="VMAPRANG"
+           DispName="進氣歧管壓力讀取角度"
+           Description="每個引擎循環讀取一次 進氣歧管壓力感知器的曲軸角度。
+                        測量單位為曲柄角 = 上止點之前的度數 (BTDC)。
+                        獲得代表負載的測量結果。
+                        它必須在與傳播真空脈衝相關的最小值處進行測量。" />
+    <Param UID="VO2"
+           DispName="O2 感知器電壓汽缸 1"
+           Description="來自 O2 (lambda) 感知器的當前電壓。（高 = 濃 = 排氣中沒有氧氣，低 = 稀 = 存在氧氣）
+                        感測器加熱時最初為高電位。
+                        當引擎閉環正常運轉時，O2 電壓應始終在 100 mV 至 900 mV 之間振盪。" />
+    <Param UID="VO2B"
+           DispName="O2 感知器電壓汽缸 2"
+           Description="來自 O2 (lambda) 感知器的當前電壓。（高 = 濃 = 排氣中沒有氧氣，低 = 稀 = 存在氧氣）
+                        感測器加熱時最初為高電位。
+                        當引擎閉環正常運轉時，O2 電壓應始終在 100 mV 至 900 mV 之間振盪。" />
+    <Param UID="VRPM"
+           DispName="引擎轉速"
+           Description="引擎的當前速度" />
+    <Param UID="VTHROT"
+           DispName="油門位置(TPS)"
+           Description="從 0%（完全釋放）到 100%（節氣門全開）的節氣門位置是根據 TPS 感知器電壓計算的。
+                        透過油門自學習，ECU可以學習哪一個電壓對應0%，哪一個電壓對應100%" />
+    <Param UID="VTHROTIA"
+           DispName="油門位置與怠速控制器補償"
+           Description="具有怠速空氣控制閥位置補償的節氣門位置感知器值" />
+    <Param UID="VTHROTRAW"
+           DispName="油門位置感測器電壓"
+           Description="來自節氣門位置感知器的電壓（0V 和 5V 之間）" />
+  </Parameters>
+</TranslateEcu>

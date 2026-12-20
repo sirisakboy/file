@@ -1,0 +1,452 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Bosch MSA 15 (Diesel)">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <KLine>
+        <Settings Protocol="Kw1281" BusInit="FiveBaud" Baudrate="9600">
+            Protocol = "Iso9141", "Iso14230", "Kw1281" or "Honda".
+            Baudrate = most ECUs use 10400 or 9600 baud.
+            BusInit  = "None", "Fast", "FiveBaud" or "Honda" for the type of bus initialization.
+                       For a K-Line (VAG) adapter you can additionally chose between FastInit mode 1 and 2 in window 'Configure Adapter'.
+                       Some USB-RS232 adapter chips only work with mode 1 or mode 2. The timing with FastInit mode 2 is more precise.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries multiple combinations of ISO protocols, bus init modes, baudrates
+                       and physical / functional addresses until the ECU responds. (See Trace for details)
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Address ECU="0x11" Tester="0xF1" FiveBaud="0x01">
+            ECU      = This is the physical address on which the ECU listens. It is mostly between 0x10 and 0x17 for engine controllers.
+                       Set ECU address 0x33 to use functional addressing.
+                       The ECU address is not used with the ISO 9141, Kw1281 and Honda protocol.
+            Tester   = This is the address of the tester (HUD ECU Hacker)
+                       The tester address is not used with the Kw1281 and Honda protocol.
+            FiveBaud = This address is sent with 5 baud to the ECU if BusInit = "FiveBaud" is selected.
+                       The 5-Baud address is ignored by chinese ELM327 fake clones.
+        </Address>
+        <TimingHUD DelayP3="0" DelayP4="0">
+            DelayP3 instructs HUD ECU Hacker to make a pause after receiving an ECU response, before sending the next command.
+                    This is only needed for slow ECU's if you see multiple Timeout errors. (ISO 9141 and ISO 14239 recommend 50 ms)
+            DelayP4 instructs HUD ECU Hacker to make a pause after EACH byte that is sent to the ECU !
+                    This makes data transfer very slow. But some ECU's (e.g. Bosch) require it. (ISO 9141 and ISO 14239 recommend 5 ms)
+        </TimingHUD>
+    </KLine>
+    <Main ShowUnknown="false">
+        <DTC Decode="MSA" Clear="05">
+        Decode:
+            The MSA 15 and the PSG 5 transmit the DTC's in a completely different way.
+            THE MSA 15 sends blocks of 3 bytes where each DTC code is 2 bytes.
+            The PSG 5  sends blocks of 8 bytes where each DTC code is 1 byte.
+        Clear:
+            The vendor specific command for clearing DTC codes.
+        </DTC>
+        <Vendor>
+            <!-- The following parameters are received from the ECU after bus init without having to send the command 00 to the ECU -->
+            <Command TxBytes="00 01" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xF6" />
+                <RxParam ByteOffset="1" Type="MultiAscii" UID="ECU_ID_1" />
+                <RxParam Type="JoinAscii" Input="ECU_ID_1" ByteOffset="0"  ByteCount="11" UID="ID_VAG_NUM" />
+                <RxParam Type="JoinAscii" Input="ECU_ID_1" ByteOffset="11" ByteCount="99" UID="ID_COMPONENT" />
+            </Command>
+            <Command TxBytes="00 02" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xF6" />
+                <RxParam ByteOffset="1" Type="MultiAscii" UID="ECU_ID_2" StrFormat="$Str.Replace(' ', '0')" />
+            </Command>
+            <Command TxBytes="00 03" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xF6" />
+                <RxParam ByteOffset="1" Type="MultiAscii" UID="ECU_ID_3" />
+            </Command>
+            <Command TxBytes="00 04" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xF6" />
+                <RxParam ByteOffset="4" ByteCount="2" Type="Unsigned" StrFormat="'WSC ' + $Str" UID="ECU_ID_4" />
+            </Command>
+            <Command TxBytes="00 05" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xF6" />
+                <RxParam ByteOffset="1" Type="MultiHex" UID="ECU_ID_5" />
+            </Command>
+
+            <!-- Read ADC (Analog Input) channels -->
+            <Command TxBytes="08 00" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_00" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 01" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_01" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 02" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_02" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 03" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_03" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 04" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_04" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 05" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_05" Unit=" V" Formula="21 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 06" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_06" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 07" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_07" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 08" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_08" Unit=" V" Formula="16 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 09" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_09" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 0A" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_10" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 0B" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_11" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 40" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_64" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 41" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_65" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 42" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_66" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 43" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_67" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 44" RxPacketSize="3" Disabled="true">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_68" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 45" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_69" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+            <Command TxBytes="08 46" RxPacketSize="3" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check"    Expected="0xFB" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned" Digits="2" UID="CHANNEL_70" Unit=" V" Formula="5 *$Val /1023" />
+            </Command>
+
+            <!-- Read Group Data (4 Parameters of 3 bytes each: Formula, Factor, Measured Value) -->
+            <Command TxBytes="29 01" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_1_1" Unit=" rpm"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="39" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_1_2" Unit=" mg/str" Formula="$B1 / 256 *$B0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="21" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="2" UID="GROUP_1_3" Unit=" V"      Formula="$B0 * $B1 /1000" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_1_4" Unit=" °C"     Formula="$B0 * ($B1-100) /10" />
+            </Command>
+            <Command TxBytes="29 02" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="0" UID="GROUP_2_1" Unit=" rpm" Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="33" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_2_2" Unit=" %"   Formula="$B0 > 0 ? (100 * $B1 / $B0) : 0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="16" />
+                <RxParam ByteOffset="9"  ByteCount="1" Type="BitFlags" UID="GROUP_2_3">
+                    <Bit0 UID="GROUP_2_3_B0" />
+                    <Bit3 UID="GROUP_2_3_B3" />
+                    <Bit7 UID="GROUP_2_3_B7" />
+                </RxParam>
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_2_4" Unit=" °C" Formula="$B0 * ($B1-100) *0.1" />
+            </Command>
+            <Command TxBytes="29 03" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_3_1" Unit=" rpm"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="49" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_3_2" Unit=" mg/str" Formula="$B1 / 40 *$B0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="49" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_3_3" Unit=" mg/str" Formula="$B1 / 40 *$B0" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="23" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_3_4" Unit=" %"     Formula="$B1 / 256 *$B0" />
+            </Command>
+            <Command TxBytes="29 04" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_4_1" Unit=" rpm"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="27" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_4_2" Unit=" °CA" Formula="($B1 - 128) /100 *$B0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="27" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_4_3" Unit=" °CA" Formula="($B1 - 128) /100 *$B0" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="23" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_4_4" Unit=" %"     Formula="$B1 / 256 *$B0" />
+            </Command>
+            <Command TxBytes="29 05" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_5_1" Unit=" rpm"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="39" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_5_2" Unit=" mg/str" Formula="$B1 / 256 *$B0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="27" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_5_3" Unit=" °CA" Formula="($B1 - 128) /100 *$B0" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_5_4" Unit=" °C"     Formula="$B0 * ($B1-100) *0.1" />
+            </Command>
+            <Command TxBytes="29 06" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="7" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_6_1" Unit=" km/h"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="16" />
+                <RxParam ByteOffset="6"  ByteCount="1" Type="BitFlags" UID="GROUP_6_2">
+                    <!-- https://forums.tdiclub.com/index.php?threads/00741-brake-pedal-monitoring.457255/ -->
+                    <Bit0 UID="GROUP_6_2_B0" />
+                    <Bit3 UID="GROUP_6_2_B3" />
+                    <Bit7 UID="GROUP_6_2_B6" />
+                </RxParam>
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="16" />
+                <RxParam ByteOffset="9"  ByteCount="1" Type="BitFlags" UID="GROUP_6_3">
+                    <Bit0 UID="GROUP_6_3_B0" />
+                    <Bit1 UID="GROUP_6_3_B1" />
+                    <Bit2 UID="GROUP_6_3_B2" />
+                    <Bit3 UID="GROUP_6_3_B3" />
+                    <Bit4 UID="GROUP_6_3_B4" />
+                    <Bit5 UID="GROUP_6_3_B5" />
+                </RxParam>
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="8" />
+                <RxParam ByteOffset="12" ByteCount="1" Type="BitFlags" UID="GROUP_6_4">
+                <Bit0 UID="GROUP_6_4_B0" />
+                <Bit1 UID="GROUP_6_4_B1" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="29 07" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_7_1" Unit=" °C"    Formula="$B0 * ($B1-100) *0.1" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="17" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="0" UID="GROUP_7_2" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_7_3" Unit=" °C" Formula="$B0 * ($B1-100) *0.1" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="5" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_7_4" Unit=" °C" Formula="$B0 * ($B1-100) *0.1" />
+            </Command>
+            <Command TxBytes="29 08" RxPacketSize="13" Disabled="false">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="Check"    Expected="0xE7" />
+
+                <RxParam ByteOffset="1"  ByteCount="1" Type="Check"    Expected="1" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_8_1" Unit=" rpm"    Formula="$B0 * $B1 /5" />
+
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Check"    Expected="39" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_8_2" Unit=" mg/str" Formula="$B1 / 256 *$B0" />
+
+                <RxParam ByteOffset="7"  ByteCount="1" Type="Check"    Expected="39" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_8_3" Unit=" mg/str" Formula="$B1 / 256 *$B0" />
+
+                <RxParam ByteOffset="10" ByteCount="1" Type="Check"    Expected="39" />
+                <RxParam ByteOffset="11" ByteCount="2" Type="Unsigned" Digits="1" UID="GROUP_8_4" Unit=" mg/str" Formula="$B1 / 256 *$B0" />
+            </Command>
+
+            <!-- Read the fault codes -->
+            <Command TxBytes="07" RxPacketSize="MultiResp" >
+                <RxParam ByteOffset="0" ByteCount="1" Type="Check" Expected="0xFC" />
+                <RxParam ByteOffset="1" Type="DtcCodes" UID="DTC_VENDOR" />
+            </Command>
+        </Vendor>
+    </Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Air" Left="545" Top="160" Witdh="Small">
+            <Param UID="GROUP_7_3" />
+            <Param UID="GROUP_3_2" />
+            <Param UID="GROUP_3_3" />
+            <Param UID="GROUP_4_4" />
+        </Group>
+        <Group Title="Analog Voltages" Left="275" Top="5" Witdh="Small">
+            <Param UID="CHANNEL_05" Color="Yellow" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Param UID="CHANNEL_00" Flags="6" MinValue="0.000" MaxValue="5.000" />
+            <Param UID="CHANNEL_01" />
+            <Param UID="CHANNEL_07" />
+            <Param UID="CHANNEL_02" />
+            <Param UID="CHANNEL_08" />
+            <Param UID="CHANNEL_67" />
+            <Param UID="CHANNEL_66" />
+            <Param UID="CHANNEL_69" />
+            <Param UID="CHANNEL_70" />
+            <Param UID="GROUP_1_3" />
+        </Group>
+        <Group Title="Cruise Control" Left="275" Top="235" Witdh="Small">
+            <Param UID="GROUP_6_4_B1" Color="Blue" />
+            <Param UID="GROUP_6_4_B0" Color="Blue" />
+            <Param UID="GROUP_6_3_B4" Color="Blue" />
+            <Param UID="GROUP_6_3_B5" Color="Blue" />
+            <Param UID="GROUP_6_3_B2" Color="Blue" />
+            <Param UID="GROUP_6_3_B3" Color="Blue" />
+            <Param UID="GROUP_6_3_B1" Color="Blue" />
+            <Param UID="GROUP_6_3_B0" Color="Blue" />
+        </Group>
+        <Group Title="Fuel" Left="545" Top="5" Witdh="Small">
+            <Param UID="GROUP_7_1" />
+            <Param UID="GROUP_4_2" />
+            <Param UID="GROUP_5_3" />
+            <Param UID="GROUP_5_2" />
+            <Param UID="GROUP_8_2" />
+            <Param UID="GROUP_8_3" />
+            <Param UID="GROUP_8_4" />
+            <Param UID="GROUP_1_2" />
+        </Group>
+        <Group Title="Main" Left="5" Top="5" Witdh="Small">
+            <Param UID="DTC_MUXER" />
+            <Separator />
+            <Param UID="ID_VAG_NUM" />
+            <Param UID="ID_COMPONENT" />
+            <Param UID="ECU_ID_2" />
+            <Param UID="ECU_ID_3" />
+            <Param UID="ECU_ID_4" />
+            <Separator />
+            <Param UID="GROUP_2_2" />
+            <Param UID="GROUP_2_1" />
+            <Param UID="GROUP_1_4" />
+            <Param UID="GROUP_6_1" />
+            <Separator />
+            <Param UID="GROUP_6_2_B6" Color="Blue" />
+            <Param UID="GROUP_6_2_B3" Color="Blue" />
+            <Param UID="GROUP_6_2_B0" Color="Blue" />
+            <Param UID="GROUP_2_3_B3" Color="Blue" />
+            <Separator />
+            <Param UID="GROUP_2_3_B0" Color="Blue" />
+            <Param UID="GROUP_2_3_B7" Color="Blue" />
+            <Separator />
+            <Param UID="GROUP_3_4" />
+        </Group>
+        <Unused Left="815" Top="5" />
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+    </Graph>
+</Xml>

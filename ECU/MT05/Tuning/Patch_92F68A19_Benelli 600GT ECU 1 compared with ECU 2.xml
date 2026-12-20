@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" SourceFile="Benelli 600GT (4 cylinder) ECU 1.bin" SourceCRC="0x86679C77" Locked="True" Calibration="20120207">
+  <Table Addr="0x6334" Shift="1" Head="2" Data="2">owCjAKMABgF8AcAB4QHqAe8B8gHzAfQB9gH4AfgB+AH4AQ==</Table>
+  <Table Addr="0x75AE" Shift="1" Head="2" Data="2">uH64frh+uH64frh+uH64frh+uH64frh+uH64frh+uH64fg==</Table>
+  <Table Addr="0x6DE8" Shift="128" Head="3" Data="1">d3yDiI6TmqGpsLa8wMTGx8jIyMjIyMjIyMjIyMjIyMjIaXGAh4ySmJ+nrrS6vsLExsjIyMjIyMjIyMjIyMjIyMjIYWOAh4ySmJ6lrLK3ur3AwsTFx8jIyMjIyMjIyMjIyMjIXGZ3gIeOlJmgqK2zt7q+wMLExsjIyMjIyMjIyMjIyMjIVmJqdX+GjJKZoKassbS5vcDCxMbIyMjIyMjIyMjIyMjITFlka3R8hImRmJ+kqq6zt7u+wMHDxMXGxsjIyMjIyMjIRFFdZ251fYOIj5Wboqetsba5vL6/wMDCw8TFxsXGx8jIP0xZZGxyeH6EiY+Vm6Clqq+ztrm6u7y9vr7AwsLExcjIPEhWY2pxdnyBhYqQlpygpKmsr7K0t7m6vL2+v8DCxMXGOEZTYGhudHl9gYeNkpiboKSoq62vsrS2ubu8vb7BwsPENkNRX2dtcnd8gISJj5SYnaCkp6msrrCytLa5u72/wMHBNkFOXWVrcHR4fYGGi5GWmZ2go6eprK+xtLa4ury9vr6+Nj9NW2NpbnJ2e3+Eio+Ul5ufoaSoqq2vsrS2uLq7vLy8Nj5NW2JobXF1en6Ch42SlpqdoKKmqKutsLK0tri5urq6Nj5MW2Fna290eH2CiI2SlpqdoKKlp6mrrrCytLa3uLi4Nj5MW2Bmam5zd32Ch42SlpqdoKKkpaeprK6wsrS1tra2Nj5NWmBkaW5ydnuAho2SlpqdoKGjpKanqqyusLKztLS0</Table>
+  <Table Addr="0x708E" Shift="256" Head="3" Data="1">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</Table>
+  <Table Addr="0x78E2" Shift="128" Head="3" Data="1">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</Table>
+  <Table Addr="0x7AC0" Shift="128" Head="3" Data="1">BQUFBQYICAgICAgICAYGBgYHCQkJCQkJCQkICAgKDA4ODgsLCwsLCgoKDA4PDw8MDAwMDAsLCw0PEBAQDQ0ODg4LCwsLDA0ODg4ODw8PCwsLCwwNDg4ODg8PDwsLCwsMDQ4ODg4PDw8LCwsLDA0ODg4ODw8P</Table>
+  <Table Addr="0x50DA" Shift="1" Head="2" Data="2">gAwAGYAlADJQRgBLgFcAZIBw</Table>
+  <Table Addr="0x506A" Shift="1" Head="0" Data="1">Aw==</Table>
+  <Table Addr="0x507F" Shift="1" Head="0" Data="1">AA==</Table>
+  <Table Addr="0x77B2" Shift="1" Head="0" Data="1">AQ==</Table>
+  <Table Addr="0x7964" Shift="1" Head="0" Data="1">AA==</Table>
+  <Table Addr="0x7C8A" Shift="1" Head="0" Data="1">AA==</Table>
+  <Table Addr="0x5066" Shift="1" Head="0" Data="2">BAA=</Table>
+  <Table Addr="0x620E" Shift="1" Head="0" Data="2">ECc=</Table>
+  <Table Addr="0x62D4" Shift="1" Head="0" Data="2">gH8=</Table>
+  <Table Addr="0x62D8" Shift="1" Head="0" Data="2">AIA=</Table>
+  <Table Addr="0x6384" Shift="1" Head="0" Data="2">qgE=</Table>
+  <Table Addr="0x6386" Shift="1" Head="0" Data="2">7AE=</Table>
+  <Table Addr="0x64B4" Shift="1" Head="0" Data="2">EwA=</Table>
+  <Table Addr="0x7404" Shift="1" Head="0" Data="2">qgE=</Table>
+  <Table Addr="0x758C" Shift="1" Head="0" Data="2">lgA=</Table>
+  <Table Addr="0x7590" Shift="1" Head="0" Data="2">ABk=</Table>
+  <Table Addr="0x7592" Shift="1" Head="0" Data="2">AAA=</Table>
+  <Table Addr="0x7594" Shift="1" Head="0" Data="2">uH4=</Table>
+  <Table Addr="0x7596" Shift="1" Head="0" Data="2">LQI=</Table>
+  <Table Addr="0x759A" Shift="1" Head="0" Data="2">ADI=</Table>
+  <Table Addr="0x759C" Shift="1" Head="0" Data="2">gCA=</Table>
+  <Table Addr="0x75A0" Shift="1" Head="0" Data="2">wBI=</Table>
+  <Table Addr="0x75A2" Shift="1" Head="0" Data="2">oA8=</Table>
+  <Table Addr="0x75A4" Shift="1" Head="0" Data="2">ZgA=</Table>
+  <Table Addr="0x75A6" Shift="1" Head="0" Data="2">QAA=</Table>
+  <Table Addr="0x75A8" Shift="1" Head="0" Data="2">AGQ=</Table>
+  <Table Addr="0x7E2E" Shift="1" Head="0" Data="2">AAAABQ==</Table>
+  <Table Addr="0x5B50" Shift="1" Head="0" Data="2">QB/YJ1AtQDhoQnBJqGE=</Table>
+  <Table Addr="0x707A" Shift="1" Head="0" Data="2">AABIATMDHwUAIA==</Table>
+  <Table Addr="0x75D6" Shift="1" Head="0" Data="2">M3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3MzczNzM3M=</Table>
+  <Table Addr="0x761A" Shift="1" Head="0" Data="2">/v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v/+//7//v8=</Table>
+  <Table Addr="0x765E" Shift="1" Head="0" Data="2">zGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGzMbMxszGw=</Table>
+  <Table Addr="0x76A2" Shift="1" Head="0" Data="2">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</Table>
+  <Table Addr="0x76E6" Shift="1" Head="0" Data="2">HgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgUeBR4FHgU=</Table>
+  <Table Addr="0x772A" Shift="1" Head="0" Data="2">RwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwFHAUcBRwE=</Table>
+</Xml>

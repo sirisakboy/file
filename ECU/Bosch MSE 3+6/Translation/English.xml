@@ -1,0 +1,371 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="Some parameters may not be supported by your ECU model. They will always be zero." />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+    <Enum Value="0x1098" Display="Tilt Sensor Fault" />
+    <Enum Value="0x1105" Display="Idle Speed Actuator TEV voltage too high" />
+    <Enum Value="0x1116" Display="Engine temperature exceeds limit" />
+    <Enum Value="0x1117" Display="Idle Speed Actuator TEV voltage too low" />
+    <Enum Value="0x1118" Display="Idle Speed Actuator TEV circuit open" />
+    <Enum Value="0x1136" Display="K-Line disconnection fault" />
+    <Enum Value="0x2177" Display="Air/Fuel ratio closed loop self-learning value exceeds upper limit" />
+    <Enum Value="0x2178" Display="Air/Fuel ratio closed loop self-learning value exceeds lower limit" />
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="ACC_ENRICH"
+           DispName="Acceleration Enrichment"
+           Description="When the throttle is turned up rapidly, the ECU orders more fuel to enrich the air/fuel mix." />
+    <Param UID="ACCELERATION"
+           DispName="Vehicle Acceleration"
+           Description="The acceleration of the vehicle (the mathematical differential of the vehicle speed).
+                        This parameter is negative when the vehicle speed decreases.
+                        The formula and unit for this parameter are unknown." />
+    <Param UID="ALT_CORR"
+           DispName="Altitude Correction"
+           Description="The altitude correction factor" />
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="BARO_PRESS"
+           DispName="Barometric Pressure"
+           Description="The ambient atmospheric pressure" />
+    <Param UID="BAT_VOLT"
+           DispName="Battery Voltage"
+           Description="The battery voltage should be above 11.7 V when engine is off and between 14V and 16V when engine is running" />
+    <Param UID="CLOSED_LOOP"
+           DispName="Closed Loop Enabled"
+           Description="The O2 sensors measure the oxygen in the exhaust which is used to calculate the perfect air/fuel mix" />
+    <Param UID="DECEL_CUTOFF"
+           DispName="Deceleration Fuel Cutoff"
+           Description="When the engine load is very low (throttle is rapidly released), fuel injection is stopped for a short while." />
+    <Param UID="DECEL_CUTOFF2"
+           DispName="Deceleration Fuel Cut 2"
+           Description="This parameter is the same as 'Deceleration Fuel Cutoff'." />
+    <Param UID="DTC_COUNT"
+           DispName="DTC Count"
+           Description="The count of fault codes (DTC's) reported by the ECU
+                        It is not required to display this parameter in the dashboard.
+                        The parameter 'All Fault Codes' shows the DTC count if there are multiple DTCs." />
+    <Param UID="ECONOMY_CTRL"
+           DispName="Economy Fuel Control"
+           Description="The fuel control process is activated (economy fuel comsumption)" />
+    <Param UID="ECT_TEMP"
+           DispName="Coolant Temperature"
+           Description="Water cooled engines should not become hotter than 95 degree Celsius." />
+    <Param UID="ECT_VOLT"
+           DispName="ECT Sensor Voltage"
+           Description="The voltage of the Engine Coolant Temperature (ECT) sensor or Engine Cylinder Head Temperature (EHT) sensor." />
+    <Param UID="ENG_LOAD"
+           DispName="Engine Load"
+           Description="The calculated engine load.
+                        If the engine is off the ECU stupidly reports an engine load of 100%" />
+    <Param UID="ENG_OFF"
+           DispName="Engine Off"
+           Description="The engine is not running" />
+    <Param UID="ENG_ON_TIME"
+           DispName="Engine-Run Time"
+           Description="The time the engine is running.
+                        The precision is 22 seconds." />
+    <Param UID="ENG_RUNNING"
+           DispName="Engine Running"
+           Description="The engine is running" />
+    <Param UID="ENG_SPEED"
+           DispName="Engine Speed"
+           Description="The rotation speed of the engine" />
+    <Param UID="ENG_STABLE"
+           DispName="Engine Stable"
+           Description="The engine is running stable after cranking has finished
+                        This parameter is only available for the BOSCH MSE 6.0 'new'" />
+    <Param UID="ENG_STABLE2"
+           DispName="Engine Stable 2"
+           Description="This parameter is the same as 'Engine Stable', but only available on MSE 6.0 new." />
+    <Param UID="EVAP_ACTIVE"
+           DispName="Purge Valve Active"
+           Description="The Evaporative Emission Control System (EVAP) is used to prevent that gasoline vapors escape into the environment from the fuel tank.
+                        The EVAP System controls the purge valve" />
+    <Param UID="EVAP_DUTY"
+           DispName="Canister Purge Valve"
+           Description="The opening (duty cycle) of the evaporative canister purge valve solenoid" />
+    <Param UID="EVAP_INJECT"
+           DispName="EVAP Rel. Fuel Injection"
+           Description="The relative EVAP canister fuel injection" />
+    <Param UID="EVAP_LOAD"
+           DispName="EVAP Load Rate"
+           Description="The EVAP canister load rate" />
+    <Param UID="EVAP_REFINARY"
+           DispName="EVAP Refinery Rate"
+           Description="The EVAP canister refinery rate of the fuel" />
+    <Param UID="FAN_RELAY"
+           DispName="Fan Relay"
+           Description="ECU Pin D4 turns on the fan relay which starts the cooling fan when the engine becomes hot." />
+    <Param UID="FAULT_CODE1"
+           DispName="Fault Code 1"
+           Description="The first fault code
+                        It is not required to display this parameter in the dashboard.
+                        The parameter 'All Fault Codes' contains this DTC." />
+    <Param UID="FAULT_CODE2"
+           DispName="Fault Code 2"
+           Description="The second fault code
+                        It is not required to display this parameter in the dashboard.
+                        The parameter 'All Fault Codes' contains this DTC." />
+    <Param UID="FAULT_STATUS1"
+           DispName="Fault Status 1"
+           Description="The DTC status flags (hexadecimal) of the first fault code.
+                        It is not required to display this parameter in the dashboard.
+                        The parameter 'All Fault Codes' contains this DTC." />
+    <Param UID="FAULT_STATUS2"
+           DispName="Fault Status 2"
+           Description="The DTC status flags (hexadecimal) of the second fault code.
+                        It is not required to display this parameter in the dashboard.
+                        The parameter 'All Fault Codes' contains this DTC." />
+    <Param UID="FLAG_UNKNOWN_1"
+           DispName="Unknown Flag 1"
+           Description="The meaning of this flag is unknown. It turns on shortly after 'Closed Loop Enabled'" />
+    <Param UID="FLAG_UNKNOWN_2"
+           DispName="Unknown Flag 2"
+           Description="The meaning of this flag is unknown" />
+    <Param UID="FLAG_UNKNOWN_3"
+           DispName="Unknown Flag 3"
+           Description="The meaning of this flag is unknown" />
+    <Param UID="FUEL_CONSUM"
+           DispName="Fuel Consumption"
+           Description="The fuel consumption in liter per 100 km calculated from Fuel Flow and Vehicle Speed.
+                        When the parameter 'Deceleration Fuel Cutoff' is active the fuel consumption is zero.
+                        ATTENTION: If the engine is running but the motorbike is not moving (Vehicle Speed = 0) the fuel consumption will be the maximum value (256 Liter / 100 km)
+                        IMPORTANT: If the motorbike does not have a vehicle speed sensor the ECU cannot calculate this parameter." />
+    <Param UID="FUEL_ECONOMY"
+           DispName="Fuel Economy"
+           Description="Fuel economy in km per liter" />
+    <Param UID="FUEL_FLOW"
+           DispName="Fuel Flow"
+           Description="The fuel flow rate in liters per hour
+                        This is calculated from the Injector Pulse Width which is the time that the fuel injectors are open and fuel enters into the cylinders." />
+    <Param UID="FUEL_LEARNING"
+           DispName="Fuel Self-Learning"
+           Description="In self-learning mode the ECU learns how much fuel must be injected based on
+                        the current speed and load to get the perfect air/fuel ratio.
+                        The self learning data is stored in the BLM table in the flash memory." />
+    <Param UID="HARDW_VER"
+           DispName="Hardw. Version"
+           Description="The hardware version (printed on the ECU label)" />
+    <Param UID="IACV_OPEN"
+           DispName="IACV Opening"
+           Description="The meaning of this parameter is unknown." />
+    <Param UID="IACV_POS"
+           DispName="IACV Stepper Position"
+           Description="The IACV stepper motor position in steps from 0 to 255.
+                        The Idle Air Control Valve regulates the amount of air that enters into the engine at idle speed" />
+    <Param UID="IAT_TEMP"
+           DispName="Intake Air Temperature"
+           Description="The temperature of the air entering the engine." />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensor Voltage"
+           Description="The voltage of the Intake Air Temperature (IAT) sensor.
+                        The sensor is mostly built into the MAP sensor." />
+    <Param UID="IDLE_EXCEED"
+           DispName="Idle Exceeded"
+           Description="The engine is running faster than idle (&gt; 2000 rpm)." />
+    <Param UID="IGN_ANGLE1"
+           DispName="Cylinder 1 Ignition Angle"
+           Description="The position of the crank shaft when the spark for cylinder 1 is generated (in degree)" />
+    <Param UID="IGN_CHARGE"
+           DispName="Ignition Coil Charge Time"
+           Description="The ignition coil charging time. (longer interval = stronger spark)" />
+    <Param UID="INJ_PULSE1"
+           DispName="Injector 1 Pulse Width"
+           Description="Cylinder 1 injector pulse width. (longer pulse = more fuel)" />
+    <Param UID="INJ_PULSE2"
+           DispName="Injector 2 Pulse Width"
+           Description="Cylinder 2 injector pulse width. (longer pulse = more fuel)" />
+    <Param UID="INJECT_PHASE"
+           DispName="Injector Phase"
+           Description="The the Injector Phase.
+                        The meaning of this parameter is unknown." />
+    <Param UID="KEY_ON_TIME"
+           DispName="Key-On Time"
+           Description="The time since the ignition key was switched on.
+                        The precision is 60 seconds." />
+    <Param UID="LTFT"
+           DispName="Long Term Fuel Trim"
+           Description="The Long Term Fuel Trim (learned by self-learning)" />
+    <Param UID="MAF_RATE"
+           DispName="Mass Air Flow"
+           Description="The mass air flow entering into the engine in kg per hour" />
+    <Param UID="MAIN_RELAY"
+           DispName="Main Relay"
+           Description="ECU Pin E1 turns on the main relay which gives battery power to many electric parts and also to ECU pin L4 (see diagram)" />
+    <Param UID="MANU_DATE"
+           DispName="Manufacture Date"
+           Description="The manufacture date." />
+    <Param UID="MAP_PRESS"
+           DispName="Manifold Air Pressure"
+           Description="The absolute pressure in the inlet air manifold in kilo Pascal" />
+    <Param UID="MAP_VOLT"
+           DispName="MAP Sensor Voltage"
+           Description="The voltage of the MAP sensor" />
+    <Param UID="MIL_STATUS"
+           DispName="MIL Status"
+           Description="The Malfunction Indicator Light ('MIL') shows that a fault is present when it is on or flashing." />
+    <Param UID="O2_HEATER1"
+           DispName="O2 Sensor 1 Heater"
+           Description="The oxygen sensor heater brings the sensor to it's operating temperature which takes approx 1 minute." />
+    <Param UID="O2_HEATER2"
+           DispName="O2 Sensor 2 Heater"
+           Description="The oxygen sensor heater brings the sensor to it's operating temperature which takes approx 1 minute." />
+    <Param UID="O2_LONG_TERM1"
+           DispName="O2 Sensor 1 Long Term"
+           Description="Oxygen sensor 1 long term fuel correction (integral)" />
+    <Param UID="O2_LONG_TERM2"
+           DispName="O2 Sensor 2 Long Term"
+           Description="Oxygen sensor 2 long term fuel correction (integral)" />
+    <Param UID="O2_SHORT_TERM1"
+           DispName="O2 Sensor 1 Short Term"
+           Description="Oxygen sensor 1 short term fuel correction (integral)" />
+    <Param UID="O2_SHORT_TERM2"
+           DispName="O2 Sensor 2 Short Term"
+           Description="Oxygen sensor 2 short term fuel correction (integral)" />
+    <Param UID="O2_VOLT1"
+           DispName="O2 Sensor 1 Voltage"
+           Description="The voltage of the O2 sensor.
+                        This should be oscillating between 100 mV and 900 mV in closed loop mode" />
+    <Param UID="O2_VOLT2"
+           DispName="O2 Sensor 2 Voltage"
+           Description="The voltage of the O2 sensor.
+                        This should be oscillating between 100 mV and 900 mV in closed loop mode" />
+    <Param UID="OPER_TEMP"
+           DispName="Engine Warm"
+           Description="The engine has reached the operating temperature (80 degree Celsius)" />
+    <Param UID="PARTCODE"
+           DispName="Bosch Part Code"
+           Description="The Bosch Part Code" />
+    <Param UID="PARTCODEA"
+           DispName="Bosch Part Code A"
+           Description="The Bosch Part Code A" />
+    <Param UID="PUMP_RELAY"
+           DispName="Fuel Pump Relay"
+           Description="ECU Pin C4 turns on the fuel pump relay which gives battery voltage to the fuel pump
+                        which creates the fuel pressure for the fuel injectors." />
+    <Param UID="RUN_TIME"
+           DispName="Running Time"
+           Description="This value never changes. It is probably wrong." />
+    <Param UID="SLEW_EVAP"
+           DispName="Canister Purge Valve"
+           Description="Controls the evaporative canister purge valve" />
+    <Param UID="SLEW_FAN"
+           DispName="Fan"
+           Description="Turns on / off the fan relay" />
+    <Param UID="SLEW_FUELPUMP"
+           DispName="Fuel Pump"
+           Description="Turns on / off the fuel pump relay.
+                        ATTENTION: The Bosch ECU does not update the scan parameter 'Fuel Pump Relay' in the dashboard correctly." />
+    <Param UID="SLEW_IACV"
+           DispName="IACV Stepper Position"
+           Description="Moves the IACV Stepper motor to the given position (0 ... 255)" />
+    <Param UID="SLEW_IDLESPEED"
+           DispName="Target Idle Speed"
+           Description="Controls the idle speed" />
+    <Param UID="SLEW_MIL"
+           DispName="Malfunction Light"
+           Description="Turns on / off the malfunction indicator lamp (MIL)
+                        ATTENTION: The Bosch ECU does not update the scan parameter 'MIL Lamp On' in the dashboard correctly." />
+    <Param UID="SLEW_UNK_14"
+           DispName="Unknown Param 14"
+           Description="Please test which effect this slew parameter has on your motorbike and contact ElmueSoft" />
+    <Param UID="SLEW_UNK_15"
+           DispName="Unknown Param 15"
+           Description="Please test which effect this slew parameter has on your motorbike and contact ElmueSoft" />
+    <Param UID="SLEW_UNK_18"
+           DispName="Unknown Param 18"
+           Description="Please test which effect this slew parameter has on your motorbike and contact ElmueSoft" />
+    <Param UID="SLEW_UNK_1E"
+           DispName="Unknown Param 1E"
+           Description="This parameter requires the engine to be off.
+                        Please test which effect this slew parameter has on your motorbike and contact ElmueSoft" />
+    <Param UID="SLEW_UNK_38"
+           DispName="Unknown Param 38"
+           Description="This parameter requires the engine to be off.
+                        Please test which effect this slew parameter has on your motorbike and contact ElmueSoft" />
+    <Param UID="SOFT_VER"
+           DispName="Softw. Version"
+           Description="The Bosch Software Number" />
+    <Param UID="START_RELAY"
+           DispName="Start Relay"
+           Description="ECU Pin C2 turns on the start relay which gives battery voltage to the starter motor for cranking.
+                        (not used in all motorbikes)" />
+    <Param UID="SYSTEM_NAME"
+           DispName="System Name"
+           Description="The System Name (mostly motorbike model)" />
+    <Param UID="TARG_IDLE"
+           DispName="Target Idle Speed"
+           Description="The target idle speed is approx 2000 rpm while driving and reduced to approx 1400 rpm after the throttle has been released for a few seconds." />
+    <Param UID="TARG_IDLE_BASE"
+           DispName="Target Idle Base Speed"
+           Description="The target idle base speed is starting at approx 1800 rpm when the engine is cold and is slowly reduced to 1400 rpm while the engine becomes warm." />
+    <Param UID="TEV_ACT"
+           DispName="TEV Actuator Active"
+           Description="The Bosch TEV Actuator is working" />
+    <Param UID="THROTTLE_HIGH"
+           DispName="Throttle High"
+           Description="The throttle position is over 35%" />
+    <Param UID="TOT_FUEL"
+           DispName="Total Fuel Consumption"
+           Description="Total fuel consumption in milliliters calculated by the ECU." />
+    <Param UID="TPS_ABS"
+           DispName="Throttle Absolute"
+           Description="The absolute throttle position in percent.
+                        It is calculated from the TPS sensor voltage." />
+    <Param UID="TPS_INVALID"
+           DispName="Throttle Invalid"
+           Description="The throttle position is unknown or invalid" />
+    <Param UID="TPS_MAX"
+           DispName="Throttle Maximum"
+           Description="The throttle is at maximum position." />
+    <Param UID="TPS_REL"
+           DispName="Throttle Relative"
+           Description="Relative throttle position in percent calculated as:
+                        Throttle Relative = Throttle Absolute - Throttle Zero position." />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensor Voltage"
+           Description="Throttle position sensor voltage." />
+    <Param UID="TPS_ZERO"
+           DispName="Throttle Zero"
+           Description="The throttle is in zero position (released)." />
+    <Param UID="TPS_ZERO2"
+           DispName="Throttle Zero 2"
+           Description="This parameter is the same as 'Throttle Zero'." />
+    <Param UID="VAL_UNKNOWN_A"
+           DispName="Unknown Value A"
+           Description="The meaning of this value is unknown" />
+    <Param UID="VAL_UNKNOWN_B"
+           DispName="Unknown Value B"
+           Description="The meaning of this value is unknown" />
+    <Param UID="VAL_UNKNOWN_C"
+           DispName="Unknown Value C"
+           Description="The meaning of this value is unknown" />
+    <Param UID="VEH_MOV"
+           DispName="Vehicle Moving"
+           Description="The vehicle speed sensor indicates that the vehicle is moving." />
+    <Param UID="VEH_SPEED"
+           DispName="Vehicle Speed"
+           Description="The driving speed in km / hour.
+                        ATTENTION: This parameter is only valid if a vehicle speed sensor is connected to the ECU pin H4.
+                        In modern motorbikes the vehicle speed is measured by the ABS system." />
+    <Param UID="VIN_NUMBER"
+           DispName="VIN Number"
+           Description="The Vehicle Identification Number." />
+  </Parameters>
+</TranslateEcu>

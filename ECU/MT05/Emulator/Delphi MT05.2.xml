@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" EcuModel="Delphi MT05.2" MacroFile="Flashing.cs">
+  <Help>
+    Into this file you must enter the captured data between ECU and Scantool.
+    You can capture data in Sniff Mode. (see Help)
+    Then you can modify this data byte by byte in the window 'ECU Emulator' to study the effect on the display of the scantool.
+
+    Attribute RxBytes = The command  bytes that HUD ECU Hacker receives from the scantool.
+    Text of Command   = The response bytes that HUD ECU Hacker sends to the scantool (emulating the ECU response).
+    
+    The RxBytes may end with XX (see: 83) which means that values and amount of the following bytes are ignored.
+
+    ATTENTION:
+    If a OBD2 command sends multiple responses for one command (see: 09 04) each response must be written into a separate line.
+
+    This file must only contain the payload bytes (displayed in parenthesis in the Trace pane).
+    HUD ECU Hacker will create complete packets with checksum from this data.
+  </Help>
+  <!-- Do not edit Config, KLine, CanBus manually. The values can be changed in the Emulator window with the button 'Configure'. -->
+  <Config Protocol="ISO 14230">
+    <KLine Baudrate="10400" BusInit="Fast" FiveBaud="0x33" Keywords="08 08" EcuAddr="0x11" />
+    <CanBus />
+  </Config>
+  <Commands>
+    <Command RxBytes="01 00">
+      41 00 BF BE A0 11
+    </Command>
+    <Command RxBytes="01 01">
+      41 01 00 66 64 00
+    </Command>
+    <Command RxBytes="01 03">
+      41 03 00 00
+    </Command>
+    <Command RxBytes="01 04">
+      41 04 18
+    </Command>
+    <Command RxBytes="01 05">
+      41 05 5B
+    </Command>
+    <Command RxBytes="01 06">
+      41 06 85
+    </Command>
+    <Command RxBytes="01 07">
+      41 07 86
+    </Command>
+    <Command RxBytes="01 08">
+      41 08 80
+    </Command>
+    <Command RxBytes="01 09">
+      41 09 80
+    </Command>
+    <Command RxBytes="01 0B">
+      41 0B 52
+    </Command>
+    <Command RxBytes="01 0C">
+      41 0C 3E 00
+    </Command>
+    <Command RxBytes="01 0D">
+      41 0D 00
+    </Command>
+    <Command RxBytes="01 0E">
+      41 0E 90
+    </Command>
+    <Command RxBytes="01 0F">
+      41 0F 39
+    </Command>
+    <Command RxBytes="01 11">
+      41 11 1B
+    </Command>
+    <Command RxBytes="01 13">
+      41 13 01
+    </Command>
+    <Command RxBytes="01 1C">
+      41 1C 06
+    </Command>
+    <Command RxBytes="01 20">
+      41 20 80 00 00 01
+    </Command>
+    <Command RxBytes="01 21">
+      41 21 00 00
+    </Command>
+    <Command RxBytes="01 40">
+      41 40 00 08 00 01
+    </Command>
+    <Command RxBytes="01 4D">
+      41 4D 00 00
+    </Command>
+    <Command RxBytes="01 60">
+      41 60 00 00 00 02
+    </Command>
+    <Command RxBytes="01 7F">
+      41 7F 01 00 06 1C F9
+    </Command>
+    <Command RxBytes="03">
+      43 03 36 00 00 00 00
+    </Command>
+    <Command RxBytes="04">
+      44
+    </Command>
+    <Command RxBytes="07">
+      47 01 71 00 00 00 00
+    </Command>
+    <Command RxBytes="09 00">
+      49 00 01 3C 00 00 00
+    </Command>
+    <Command RxBytes="09 03">
+      49 03 04
+    </Command>
+    <Command RxBytes="09 04">
+      49 04 01 42 4A 32 35
+      49 04 02 30 31 38 46
+      49 04 03 00 00 00 00
+      49 04 04 00 00 00 00
+    </Command>
+    <Command RxBytes="09 05">
+      49 05 01
+    </Command>
+    <Command RxBytes="09 06">
+      49 06 01 00 00 F2 29
+    </Command>
+    <Command RxBytes="10 85">
+      50 85
+    </Command>
+    <Command RxBytes="14 00 00">
+      54 00 00
+    </Command>
+    <Command RxBytes="18 00 00 00">
+      58 02 36 03 E0 71 01 20
+    </Command>
+    <Command RxBytes="21 01">
+      61 01 00 66 36 78 36 78 7D 6A 78 F4 12 60 12 60 00 00 00 00 7F FF 7F FF 00 21 00 00 00 00 00 00 7B 2E 7B 2E A8 2C E4 16 80 00 00 03 36 01 71 00 00 00 D4 00 D4 00 00 00 60 80 00 83 80 00 00 00 08 80 00 00 5E A1 0F 65 00 00 00 00 14 D9 66 F6 52 4F 57 24 43 05 1B E2 FD B1 16 81 00 00 03 17 27 80 0E 21 FD B1
+    </Command>
+    <Command RxBytes="21 03">
+      61 03 01 AF 81 C6
+    </Command>
+    <Command RxBytes="21 04">
+      61 04 01 AF 91 A2
+    </Command>
+    <Command RxBytes="21 FF">
+      61 FF 10 14 00 00
+    </Command>
+    <Command RxBytes="27 01">
+      67 01 12 34
+    </Command>
+    <Command RxBytes="27 02 84 74">
+      67 02 34
+    </Command>
+    <Command RxBytes="3E">
+      7E
+    </Command>
+    <Command RxBytes="81">
+      C1 EF 8F
+    </Command>
+    <Command RxBytes="82">
+      C2
+    </Command>
+    <Command RxBytes="83 03 XX">
+      C3 03
+    </Command>
+  </Commands>
+</Xml>

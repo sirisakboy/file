@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="DİKKAT: Lifan ECU çok ilkeldir. Tarama parametrelerini saniyede yalnızca bir kez günceller." />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Main"
+           Translate="Ana" />
+    <Group English="OBD2"
+           Translate="OBD2" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="Silindir 1 oksijen sensörü ısıtıcı voltajı çok düşük" />
+    <Enum Value="0x0032" Display="Silindir 1 oksijen sensörü ısıtıcı voltajı çok yüksek" />
+    <Enum Value="0x0051" Display="Silindir 2 oksijen sensörü ısıtıcı voltajı çok düşük" />
+    <Enum Value="0x0052" Display="Silindir 2 oksijen sensörü ısıtıcı voltajı çok yüksek" />
+    <Enum Value="0x0130" Display="Silindir 1 oksijen sensörü hatası" />
+    <Enum Value="0x0131" Display="Silindir 1 oksijen sensörü voltajı çok düşük" />
+    <Enum Value="0x0132" Display="Silindir 1 oksijen sensörü voltajı çok yüksek" />
+    <Enum Value="0x0150" Display="Silindir 2 oksijen sensörü hatası" />
+    <Enum Value="0x0151" Display="Silindir 2 oksijen sensörü voltajı çok düşük" />
+    <Enum Value="0x0152" Display="Silindir 2 oksijen sensörü voltajı çok yüksek" />
+    <Enum Value="0x1410" Display="İkincil hava besleme valfi arızası" />
+    <Enum Value="0x1500" Display="Boşaltma valfi hatası" />
+    <Enum Value="0x1511" Display="Yan Sehpa müşir hatası" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="ALTITUDE"
+           DispName="Rakım"
+           Description="Deniz seviyesinden yükseklik, Atmosfer Basıncı ve Emme Havası Sıcaklığından hesaplanır." />
+    <Param UID="BARO"
+           DispName="Atomosferik Basınç"
+           Description="Ortam basıncı" />
+    <Param UID="CLOSED_LOOP"
+           DispName="Kapalı Döngü Etkin"
+           Description="Kapalı döngü etkinleştirilir
+                        O2 sensörü, motora iletilen hava/yakıt karışımını düzenlemek için egzoz gazını izler." />
+    <Param UID="ECT"
+           DispName="Motor Sıcaklığı"
+           Description="Motor Soğutma Suyu / Silindir Sıcaklığı" />
+    <Param UID="FAN_ON"
+           DispName="Fan Koşusu"
+           Description="fan çalışıyor" />
+    <Param UID="FIRST_LOAD"
+           DispName="İlk Yük"
+           Description="Bu parametrenin anlamı bilinmiyor" />
+    <Param UID="FUEL_PUMP"
+           DispName="Yakıt Pompası Çalışıyor"
+           Description="Yakıt pompası çalışıyor" />
+    <Param UID="HARD_VER"
+           DispName="Donanım versiyonu"
+           Description="Donanım versiyonu" />
+    <Param UID="IACV"
+           DispName="IACV Konumu"
+           Description="Rölanti Hava Kontrol Valfinin (Kademe Motoru) mevcut konumu" />
+    <Param UID="IAT"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Emme Havası Sıcaklığı" />
+    <Param UID="IDLE_ON"
+           DispName="Rolanti Durumu"
+           Description="Motor boşta çalışıyor" />
+    <Param UID="IDLE_TARG"
+           DispName="İstenen Rolanti Devri"
+           Description="Önceden programlanmış istenen rölanti motor devri" />
+    <Param UID="INJ_FACT"
+           DispName="Enjeksiyon Katsayısı"
+           Description="Yakıt Enjeksiyon Düzeltme Katsayısı" />
+    <Param UID="INJ_TIME"
+           DispName="Enjeksiyon Süresi"
+           Description="Yakıt enjektörlerinin açık kaldığı süre:ms" />
+    <Param UID="INTERFERE"
+           DispName="Girişim Sayısı"
+           Description="Krank mili sensörünün  hatalarını(?) sayar." />
+    <Param UID="MAP"
+           DispName="MAP Basıncı"
+           Description="Manifold Mutlak Basıncı" />
+    <Param UID="OFF_TIME"
+           DispName="Çevrimdışı Zaman"
+           Description="Motorun kontak açık iken geçen süre" />
+    <Param UID="RPM"
+           DispName="Motor hızı"
+           Description="Geçerli motor hızı" />
+    <Param UID="RUNTIME"
+           DispName="Çalışma süresi"
+           Description="motor çalışma zamanı" />
+    <Param UID="SELF_LEARN"
+           DispName="Kendi kendine öğrenme"
+           Description="ECU kendi kendine öğrenme modunda" />
+    <Param UID="SLEW_EM_THICK"
+           DispName="Emisyon Zenginliği"
+           Description="Emisyon Konsantrasyon Kontrolü.
+                        Bu dönüş değerinin anlamı ve birimi bilinmiyor.
+                        Bu testin ne yaptığını öğrenirseniz, lütfen ElmueSoft'a bir e-posta gönderin." />
+    <Param UID="SLEW_EM_THIN"
+           DispName="Emisyon Yalın"
+           Description="Emisyon Konsantrasyon Kontrolü.
+                        Bu dönüş değerinin anlamı ve birimi bilinmiyor.
+                        Bu testin ne yaptığını öğrenirseniz, lütfen ElmueSoft'a bir e-posta gönderin." />
+    <Param UID="SLEW_FAN"
+           DispName="Fan Testi"
+           Description="Bu test, doğru çalışıp çalışmadığını test etmek için fanı açar/kapatır" />
+    <Param UID="SLEW_FUEL"
+           DispName="Yakıt Testi"
+           Description="Bu test, yakıt enjeksiyonunun doğru çalışıp çalışmadığını kontrol etmek için yakıt pompasını ve enjektörü çalıştırır." />
+    <Param UID="SLEW_IDLE"
+           DispName="Rolanti Hedef Hızı"
+           Description="Bu, rölanti hedef hızını değiştirmeye izin verir" />
+    <Param UID="SLEW_IGN"
+           DispName="Ateşleme Testi"
+           Description="Bu test, kıvılcımların doğru şekilde üretilip üretilmediğini kontrol etmek için ateşleme bobinini çalıştırır." />
+    <Param UID="SLEW_RARE"
+           DispName="Seyreltik Konsantrasyon"
+           Description="Dönüş değerinin anlamı ve birimi bilinmiyor.
+                        Bu testin ne yaptığını öğrenirseniz, lütfen ElmueSoft'a bir e-posta gönderin" />
+    <Param UID="SLEW_RELAY"
+           DispName="Röle Testi"
+           Description="Bu test, doğru çalışıp çalışmadığını test etmek için yakıt pompası rölesini açar/kapatır" />
+    <Param UID="SLEW_STM_TGT"
+           DispName="Rolanti Motor Hedefi"
+           Description="Rölanti Hava Kontrol Valfi Step motorunu verilen hedef konuma hareket ettirir" />
+    <Param UID="SLEW_STM_ZERO"
+           DispName="Step Motoru Durdur"
+           Description="Rölanti Hava Kontrol Valfi Step motorunu park konumuna getirir" />
+    <Param UID="SOFT_VER"
+           DispName="Yazılım Versiyonu"
+           Description="Bellenim Sürümü" />
+    <Param UID="SPRK_ANG"
+           DispName="Kıvılcım Açısı"
+           Description="Kıvılcım ateşlendiğinde krank milinin konumu" />
+    <Param UID="TPS"
+           DispName="Gaz Kelebeği Konumu"
+           Description="Gaz Kelebeğinin Konumu" />
+    <Param UID="VBAT"
+           DispName="Akü voltajı"
+           Description="akü voltajı" />
+    <Param UID="VECT"
+           DispName="ECT Sensörü"
+           Description="Motor Soğutma Suyu / Silindir Sıcaklık Sensörü Voltajı" />
+    <Param UID="VIAT"
+           DispName="IAT Sensörü"
+           Description="Emme Havası Sıcaklık Sensörü Voltajı" />
+    <Param UID="VO2"
+           DispName="O2 Sensör Voltajı"
+           Description="Oksijen sensörünün voltajı" />
+  </Parameters>
+</TranslateEcu>

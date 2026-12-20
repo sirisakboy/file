@@ -1,0 +1,576 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="Cylinder 1 oxygen sensor heater voltage too low." />
+    <Enum Value="0x0032" Display="Cylinder 1 oxygen sensor heater voltage too high." />
+    <Enum Value="0x0037" Display="Cylinder 2 oxygen sensor heater voltage too low." />
+    <Enum Value="0x0038" Display="Cylinder 2 oxygen sensor heater voltage too high." />
+    <Enum Value="0x0061" Display="End of fault code transmission (or no DTC present)." />
+    <Enum Value="0x0107" Display="Intake air pressure sensor voltage too low." />
+    <Enum Value="0x0108" Display="Intake air pressure sensor voltage too high." />
+    <Enum Value="0x0112" Display="Intake air temperature sensor voltage too low." />
+    <Enum Value="0x0113" Display="Intake air temperature sensor voltage too high." />
+    <Enum Value="0x0117" Display="Engine temperature sensor voltage too low. The reason may be a lack of coolant." />
+    <Enum Value="0x0118" Display="Engine temperature sensor voltage too high." />
+    <Enum Value="0x0122" Display="Throttle position sensor voltage too low." />
+    <Enum Value="0x0123" Display="Throttle position sensor voltage too high." />
+    <Enum Value="0x0131" Display="Cylinder 1 oxygen sensor voltage too low." />
+    <Enum Value="0x0132" Display="Cylinder 1 oxygen sensor voltage too high." />
+    <Enum Value="0x0137" Display="Cylinder 2 oxygen sensor voltage too low." />
+    <Enum Value="0x0138" Display="Cylinder 2 oxygen sensor voltage too high." />
+    <Enum Value="0x0171" Display="Maximum adaption limit (Block Learn Maximum) exceeded several times." />
+    <Enum Value="0x0172" Display="Minimum adaption limit (Block Learn Minimum) exceeded several times." />
+    <Enum Value="0x0174" Display="Power Enrichment (PE) Lean fuel condition under heavy load." />
+    <Enum Value="0x0201" Display="Cylinder 1 injector malfunction." />
+    <Enum Value="0x0202" Display="Cylinder 2 injector malfunction." />
+    <Enum Value="0x0230" Display="Fuel pump / lock-out fault." />
+    <Enum Value="0x0231" Display="Fuel pump / lock-out voltage too low." />
+    <Enum Value="0x0232" Display="Fuel pump / lock-out voltage too high." />
+    <Enum Value="0x0261" Display="Injector 1 voltage too low." />
+    <Enum Value="0x0262" Display="Injector 1 voltage too high." />
+    <Enum Value="0x0264" Display="Injector 2 voltage too low." />
+    <Enum Value="0x0265" Display="Injector 2 voltage too high." />
+    <Enum Value="0x0336" Display="Crankshaft position sensor noisy signal (interference)." />
+    <Enum Value="0x0337" Display="Crankshaft position sensor no signal." />
+    <Enum Value="0x0351" Display="Cylinder 1 ignition coil malfunction." />
+    <Enum Value="0x0352" Display="Cylinder 2 ignition coil malfunction." />
+    <Enum Value="0x0444" Display="Carbon Canister Purge voltage too low." />
+    <Enum Value="0x0445" Display="Carbon Canister Purge voltage too high." />
+    <Enum Value="0x0458" Display="Carbon Canister Purge voltage too low." />
+    <Enum Value="0x0459" Display="Carbon Canister Purge voltage too high." />
+    <Enum Value="0x0500" Display="No signal from vehicle speed sensor." />
+    <Enum Value="0x0505" Display="Idle speed control error. This may happen if you drive down a hill with a gear in.
+                                  IMPORTANT: Read the appendix about IACV in the help file" />
+    <Enum Value="0x0562" Display="Battery (Ignition) voltage too low." />
+    <Enum Value="0x0563" Display="Battery (Ignition) voltage too high." />
+    <Enum Value="0x0601" Display="Flash memory checksum error." />
+    <Enum Value="0x0650" Display="Fault lamp (MIL) malfunction." />
+    <Enum Value="0x0850" Display="Neutral gear position sensor and clutch switch feedback missing for more than 20 times turning ignition on." />
+    <Enum Value="0x1500" Display="Rollover sensor triggered." />
+    <Enum Value="0x1693" Display="Tachometer voltage too low." />
+    <Enum Value="0x1694" Display="Tachometer voltage too high." />
+    <Enum Value="0x2300" Display="Ignition coil 1 voltage too low." />
+    <Enum Value="0x2301" Display="Ignition coil 1 voltage too high." />
+    <Enum Value="0x2303" Display="Ignition coil 2 voltage too low." />
+    <Enum Value="0x2304" Display="Ignition coil 2 voltage too high." />
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="AFFNLAFR"
+           DispName="Air-Fuel Ratio Measured"
+           Description="Input from the fuel trims, oxygen sensor etc.
+                        The ECU tries to match the Air-Fuel Ratio Target.
+                        This value should be near to Air-Fuel Ratio Target.
+                        The perfect stoichiometric air-fuel ratio (AFR) is 14.7:1" />
+    <Param UID="AFTAFR"
+           DispName="Air-Fuel Ratio Target"
+           Description="Pre programmed Air Fuel Ratio for the condition (Target AFR)
+                        The perfect stoichiometric air-fuel ratio (AFR) is 14.7:1" />
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="B_CATLOENB"
+           DispName="Cat Light Off Enable"
+           Description="Catalyst Light-off logic enabled" />
+    <Param UID="B_CYCSENBL"
+           DispName="MAP CID Enable"
+           Description="Manifold Absolute Pressure Sensor Cylinder Identificatin (CID) Enable.
+                        When the intake valve suddenly opens, the manifold pressure (MAP) sensor detects a sharp pressure drop (about 1 kPa).
+                        This allows to detect the position of the cylinder." />
+    <Param UID="B_DFCOCMET"
+           DispName="DFCO Met"
+           Description="Deceleration Fuel Cut Off Criteria Met" />
+    <Param UID="B_DFCOEENBL"
+           DispName="DFCO Exit"
+           Description="Deceleration Fuel Cut Off Exit" />
+    <Param UID="B_DFCOENBL"
+           DispName="DFCO Enter"
+           Description="Deceleration Fuel Cut Off Enter" />
+    <Param UID="B_DIAGSWTCH"
+           DispName="Diagnostic Mode"
+           Description="This shows the status of pin J1-16 of the ECU (low active) which enables Diagnostic Mode.
+                        The meaning of this pin is defined in the calibration 'J1-16 Input Usage'.
+                        Read the help file for more details." />
+    <Param UID="B_ENGSTATE3"
+           DispName="Engine Running"
+           Description="The engine is running" />
+    <Param UID="B_FCLCEN1"
+           DispName="C/L Enabled Cyl 1"
+           Description="Closed Loop correction enabled.
+                        The O2 sensor monitors the exhaust gas to regulate the air/fuel mixture delivered to the engine.
+                        When the engine is under high load, the Closed Loop must be deactivated to allow the air/fuel mixture to be rich." />
+    <Param UID="B_FCLCEN2"
+           DispName="C/L Enabled Cyl 2"
+           Description="Closed Loop correction enabled. O2 sensor monitors the exhaust gas to regulate the air/fuel mixture delivered to the engine.
+                        When the engine is under high load, the Closed Loop must be deactivated to allow the air/fuel mixture to be rich." />
+    <Param UID="B_FCLREST1"
+           DispName="C/L Reset Cyl 1"
+           Description="Closed Loop Adaption Reset. ECU resets short term trim to zero." />
+    <Param UID="B_FCLREST2"
+           DispName="C/L Reset Cyl 2"
+           Description="Closed Loop Adaption Reset. ECU resets short term trim to zero." />
+    <Param UID="B_FCOCRFLD"
+           DispName="Clear Flood Enable"
+           Description="" />
+    <Param UID="B_FCOHRPM"
+           DispName="Speed Limiter"
+           Description="Over speed fuel cut off" />
+    <Param UID="B_FO2REDY1"
+           DispName="O2 Sensor Ready Cyl 1"
+           Description="O2 sensor has reached operating temperature.
+                        (Closed loop is only possible once this has happened)" />
+    <Param UID="B_FO2REDY2"
+           DispName="O2 Sensor Ready Cyl 2"
+           Description="O2 sensor has reached operating temperature.
+                        (Closed loop is only possible once this has happened)" />
+    <Param UID="B_FO2STAT1"
+           DispName="O2 Sensor Rich Cyl 1"
+           Description="This is the digitalized value of the O2 sensor voltage.
+                        It is on if the O2 sensor voltage is above 500 mV and off if below 500 mV.
+                        Rich Engine: Little or no oxygen in exhaust, more fuel than there is oxygen to burn it.
+                        Lean Engine: Oxygen present in exhaust, excess oxygen left over after burning the fuel." />
+    <Param UID="B_FOSHTREN"
+           DispName="O2 Sensor Heater Enable"
+           Description="O2 sensor heating element enabled.
+                        This helps to bring the O2 sensor sensor up to operating temperature more quickly.
+                        The sensor must be at least 350 °C in order to function." />
+    <Param UID="B_FPEAFREN"
+           DispName="PE Protection Enable"
+           Description="Power Enrichment Air Fuel Ratio Protection Enabled.
+                        Makes sure that the air/fuel ratio never becomes too lean when the engine is under load which may cause damage." />
+    <Param UID="B_FPENABL"
+           DispName="Fuel Pump On"
+           Description="Gasoline engine: The fuel pump is running to create the pressure for the fuel injectors.
+                        Propane engine: The fuel lockout valve is enabled." />
+    <Param UID="B_FPESTAT"
+           DispName="Power Enrichment Enable"
+           Description="Applied when putting a continuous load on the engine (more fuel in the Air/Fuel mix)" />
+    <Param UID="B_FTRNSAEDCLOAD"
+           DispName="Acc Enrich Exit"
+           Description="Acceleration Enrichment state has been turned off for decreased load" />
+    <Param UID="B_FTRNSAES"
+           DispName="Acc Enrich Enter"
+           Description="Acceleration Enrichment (rich mixture) has started.
+                        Indicates that extra fuel is being injected because the throttle has been opened quickly.
+                        Helps to eliminate hesitation in the acceleration.
+                        When the throttle is opened acceleration enrichment should be on for a short time
+                        and then return to off and stay off while the throttle is not beeing moved." />
+    <Param UID="B_FTRNSDEINLOAD"
+           DispName="Dec Enlean Exit"
+           Description="Deceleration Enleanment state has been turned off for increased load" />
+    <Param UID="B_FTRNSDES"
+           DispName="Dec Enlean Enter"
+           Description="Deceleration Enleanment or fuel cut-off mode has started.
+                        This is enabled during periods of deceleration.
+                        In this mode, the ECU reduces injector pulse width or momentarily shuts the injector off
+                        in order to reduce high emissions and engine backfire." />
+    <Param UID="B_FUELCOFF"
+           DispName="Fuel Cut Off Enable"
+           Description="Fuel cut off means that the ECU stops injecting fuel for a short moment.
+                        This may happen because the throttle has been released (deceleration) or to limit the engine speed." />
+    <Param UID="B_IACMVIHB"
+           DispName="IACV Move Inhibit"
+           Description="Idle Air Control Valve (stepper motor) move inhibit.
+                        Indicates that the IAV is blocked." />
+    <Param UID="B_IACVMODE0"
+           DispName="IACV Correction on"
+           Description="Idle Air Control Valve (stepper motor) closed loop correction enabled" />
+    <Param UID="B_IAMTRLOST"
+           DispName="IACV Lost Step"
+           Description="Idle Air Control Valve (stepper motor) lost step.
+                        This may happen under low battery condition, resulting in step count loss." />
+    <Param UID="B_IDLCONM"
+           DispName="Idle Mode"
+           Description="Engine is idle. This means the engine is running and the throttle position is zero." />
+    <Param UID="B_MILSTATUS"
+           DispName="MIL Fault Light on"
+           Description="The Malfunction Indicator Light ('MIL') shows that a fault is present." />
+    <Param UID="B_NISTBLIDLE"
+           DispName="Stable Warm Idle"
+           Description="The ECU is satisfied that all factors have met their requirement for a stable effecient idle.
+                        One factor is the coolant temperature which needs to reach 60 to 70 °C." />
+    <Param UID="B_PNSWITCH"
+           DispName="Clutch / Neutral Switch"
+           Description="This shows the status of pin J1-18 of the ECU (low active).
+                        This pin is mostly switched to ground when the clutch is pulled or the neutral gear is active.
+                        It may also be used as reverse gear input on ATV's or for testing overspeed fuel cutoff.
+                        The meaning of this pin is defined in the calibration 'J1-18 Input Usage'.
+                        Study also the diagram of your vehicle to see to what pin 18 of the grey ECU plug is connected." />
+    <Param UID="B_PPDSEBL"
+           DispName="Prime Pulse Disable"
+           Description="The ECU injects a small amount of fuel when the ignition is turned on.
+                        No more fuel is injected until the engine is cranking.
+                        Prime pulse should be disabled when engine is running." />
+    <Param UID="B_SATITRIG"
+           DispName="Spark Tip-In Enable"
+           Description="Tip-In Spark Advance Retard Trigger.
+                        Tip-In = Throttle is opened quickly" />
+    <Param UID="B_VAFCMET"
+           DispName="Airflow Correction Met"
+           Description="Inlet Pressure Correction on.
+                        The ECU makes corrections between actual atmospheric pressure and the sea level atmospheric pressure (101 kPa) ??" />
+    <Param UID="B_VBAROCMET"
+           DispName="Baro Update Met"
+           Description="Atmospheric pressure updates enabled" />
+    <Param UID="B_VCSINSYN"
+           DispName="MAP CID Succeed"
+           Description="Manifold Absolute Pressure Sensor Cylinder Identificatin (CID) Success" />
+    <Param UID="B_VCSINSYNSPRK"
+           DispName="Seq. Spark Enable"
+           Description="Sequential Spark Mode. Opposite of wasted spark.
+                        Uses the MAP CID to know the correct moment when to create the spark.
+                        The advantage of sequential ignition is at idle and low speed.
+                        It will provide cleaner emissions and smoother idle.
+                        Over about 2500 RPM there is no advantage." />
+    <Param UID="B_VIGNS"
+           DispName="Ignition On"
+           Description="The ignition key is turned on" />
+    <Param UID="B_VRLVENBL"
+           DispName="Roll Over Enabled"
+           Description="This shows the status of pin J1-14 of the ECU (low active).
+                        On some motorbikes this is connected to the roll-over switch which switches this pin to ground
+                        when the motorbike has fallen down in an accident so the engine is turned off (Interlock Fuel Cut Off).
+                        The meaning of this pin is defined in the calibration 'J1-14 Input Usage'.
+                        Study also the diagram of your vehicle to see to what pin 14 of the grey ECU plug is connected." />
+    <Param UID="CALIBID"
+           DispName="Calibration ID"
+           Description="The ID of the calibration table area in the ECU flash memory" />
+    <Param UID="CALIBVER"
+           DispName="Calibration Version"
+           Description="The version number of the calibration table area in the ECU flash memory" />
+    <Param UID="EHTRAW"
+           DispName="EHT Sensor Voltage"
+           Description="Voltage from Engine Head Temperature sensor (between 0V and 5V)" />
+    <Param UID="ESTCO"
+           DispName="Exhaust Carbon Monoxide"
+           Description="The estimated carbon monoxide (CO) in the exhaust is calculated from the Air-Fuel Ratio.
+                        This should be zero when the closed loop is enabled." />
+    <Param UID="FBLMCOR1"
+           DispName="LTFT Corr Factor Cyl 1"
+           Description="Long Term Fuel Trim Correction Factor (BLM = Block Learn Multiplier)
+                        Ideal value is 1. Eg 1.1 = more fuel, 0.9 = less fuel.
+                        Documentation says this parameter should be in the range 0.75 to 1.15 for idle speed.
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0) the amount of fuel from the calibration values to get the optimal air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted and stored in the flash memory of the ECU.
+                        The BLM may compensate e.g. a worn fuel pump or a clogged fuel injector." />
+    <Param UID="FBLMCOR2"
+           DispName="LTFT Corr Factor Cyl 2"
+           Description="Long Term Fuel Trim Correction Factor (BLM = Block Learn Multiplier)
+                        Ideal value is 1. Eg 1.1 = more fuel, 0.9 = less fuel.
+                        Documentation says this parameter should be in the range 0.75 to 1.15 for idle speed.
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0) the amount of fuel to the calibration values to get the optimal air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted and stored in the flash memory of the ECU.
+                        The BLM may compensate e.g. a worn fuel pump or a clogged fuel injector." />
+    <Param UID="FBPWCORR1"
+           DispName="Fuel BPW Corrected"
+           Description="Fuel Base Pulse Width = BPW * BLM + CLC" />
+    <Param UID="FCATCYL1"
+           DispName="Charge Air Temp Cyl 1"
+           Description="Charge air temperature for cylinder 1.
+                        The estimated temperature of the air/fuel mix entering the cylinder.
+                        Calculated from Inlet Air Temperature and Engine (coolant) Temperature and other parameters." />
+    <Param UID="FCATCYL2"
+           DispName="Charge Air Temp Cyl 2"
+           Description="Charge air temperature for cylinder 2.
+                        The estimated temperature of the air/fuel mix entering the cylinder.
+                        Calculated from Inlet Air Temperature and Engine (coolant) Temperature and other parameters." />
+    <Param UID="FCLCINT1"
+           DispName="Short Term Corr Int Cyl 1"
+           Description="Short term adaption integral learned while in closed loop.
+                        Documentation says this parameter should be in the range -15 to +15 for idle speed.
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0) the amount of fuel to the calibration values to get the correct air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted and stored in the flash memory of the ECU.
+                        See https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCINT2"
+           DispName="Short Term Corr Int Cyl 2"
+           Description="Short term adaption integral learned while in closed loop.
+                        Documentation says this parameter should be in the range -15 to +15 for idle speed.
+                        Depending on the O2 sensor, the short term adaption increases (&gt;0) or decreases (&lt;0) the amount of fuel from the calibration values to get the correct air/fuel mix.
+                        If the short term adaption deviates too much, the long term adaption will be adapted and stored in the flash memory of the ECU.
+                        See https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCMUL1"
+           DispName="Short Term Corr Add Cyl 1"
+           Description="Closed loop fuel correction addition.
+                        The ECU may add fuel to (&gt;0) or subtract from (&lt;0) the default amount." />
+    <Param UID="FCLCMUL2"
+           DispName="Short Term Corr Add Cyl 2"
+           Description="Closed loop fuel correction addition.
+                        The ECU may add fuel to (&gt;0) or subtract from (&lt;0) the default amount." />
+    <Param UID="FCNO"
+           DispName="Long Term BLM Cell"
+           Description="BLM (Block Learn Multiplier) Cell (0-35): Long term fuel trim cell used in the stored table.
+                        The 'LTFT Corr Factor' is read from this cell in the BLM table.
+                        See help --&gt; appendix for more details" />
+    <Param UID="FIRMVER"
+           DispName="Firmware Version"
+           Description="The version number of the ECU firmware" />
+    <Param UID="FPPDC"
+           DispName="Fuel Pump Duty Cycle"
+           Description="Defines the speed with which the fuel pump motor is running." />
+    <Param UID="FPWVC1"
+           DispName="Injector Time Cyl 1"
+           Description="Length of time that fuel is injected in milliseconds (longer = more fuel)
+                        Documentation says this parameter should be in the range 1.5 ms to 2.6 ms for idle speed and up to 6 ms for higher speed." />
+    <Param UID="FPWVC2"
+           DispName="Injector Time Cyl 2"
+           Description="Length of time that fuel is injected in milliseconds (longer = more fuel)
+                        Documentation says this parameter should be in the range 1.5 ms to 2.6 ms for idle speed and up to 6 ms for higher speed." />
+    <Param UID="FVE1"
+           DispName="Volume Efficiency Cyl 1"
+           Description="Describes the amount of fuel/air in the cylinder in relation to regular atmospheric air.
+                        If the cylinder is filled with fuel/air at atmospheric pressure, then the engine is said to have 100% volumetric efficiency.
+                        Normally aspirated engines typically run anywhere between 80% and 100% VE.
+                        The value comes from the calibration tables in the ECU." />
+    <Param UID="FVE2"
+           DispName="Volume Efficiency Cyl 2"
+           Description="Describes the amount of fuel/air in the cylinder in relation to regular atmospheric air.
+                        If the cylinder is filled with fuel/air at atmospheric pressure, then the engine is said to have 100% volumetric efficiency.
+                        Normally aspirated engines typically run anywhere between 80% and 100% VE.
+                        The value comes from the calibration tables in the ECU." />
+    <Param UID="IACVDSMP"
+           DispName="IACV Position Target"
+           Description="Idle Air Control Valve (stepper motor) desired pintle position, controls the amount of air that enters the engine while the throttle is released.
+                        IMPORTANT: Any problem with cranking/idle speed: Read the appendix about the IACV in the help file." />
+    <Param UID="IAINTEGOFST"
+           DispName="IACV Integral"
+           Description="Airflow integral offset of Idle Air Control Valve, learned during IAC closed loop mode.
+                        See https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="IARDRPM"
+           DispName="Idle Speed Target"
+           Description="Pre-programed desired idle engine speed" />
+    <Param UID="IARPMERR"
+           DispName="Idle Speed Error"
+           Description="Speed deviation from Idle Speed Target" />
+    <Param UID="IATRAW"
+           DispName="IAT Sensor Voltage"
+           Description="Voltage from Intake Air Temperature sensor (between 0V and 5V)" />
+    <Param UID="IGNCOUNT"
+           DispName="Ignition Counter"
+           Description="Counts how often the ignition key has been turned on.
+                        To increment this counter the ignition key has to be turned off for at least 10 seconds before turning it on again." />
+    <Param UID="INSTFC1"
+           DispName="Fuel Consump. one Cyl"
+           Description="The current fuel consumption is calculated from Fuel Pulse Width and Engine Speed.
+                        This parameter calculates only the fuel consumption of cylinder 1.
+                        ATENTION: This parameter is only valid if your motor has 1 cylinder." />
+    <Param UID="INSTFC2"
+           DispName="Fuel Consump. two Cyl"
+           Description="The current fuel consumption is calculated from Fuel Pulse Width and Engine Speed.
+                        This parameter calculates the fuel consumption of cylinder 1 + cylinder 2.
+                        ATENTION: This parameter is only valid if your motor has 2 cylinders." />
+    <Param UID="MALFCURR"
+           DispName="Current Fault Code"
+           Description="Current malfunction code. It turns the EFI/MIL indicator on.
+                        A current DTC cannot be cleared as long as the fault is still present." />
+    <Param UID="MALFHIST"
+           DispName="Historic Fault Code"
+           Description="Old stored malfunction code from previous engine runs.
+                        A historic DTC stays until it is cleared or the fault did not appear anymore during multiple driving cycles.
+                        It does not turn on the EFI/MIL indicator." />
+    <Param UID="MAPRAW"
+           DispName="MAP Sensor Voltage"
+           Description="Voltage from Manifold Air Pressure sensor (between 0V and 5V)" />
+    <Param UID="MAXAIRTEMP"
+           DispName="Max Intake Air Temp"
+           Description="Maximum Intake Air Temperature" />
+    <Param UID="MAXBATT"
+           DispName="Max Battery Voltage"
+           Description="Maximum Ignition Voltage" />
+    <Param UID="MAXENGTEMP"
+           DispName="Max Engine Temp"
+           Description="Maximum Engine Temperature" />
+    <Param UID="MAXSPEED"
+           DispName="Max Engine Speed"
+           Description="Maximum Engine Speed" />
+    <Param UID="PRODUCT1"
+           DispName="Harware Part Number"
+           Description="Delphi part number (printed on the label on the ECU)" />
+    <Param UID="PRODUCT2"
+           DispName="Software Part Number"
+           Description="Delphi Software Number" />
+    <Param UID="PRUNTIME"
+           DispName="Previous Engine Runtime"
+           Description="The time which the motor was running the last time before turning the ignition off." />
+    <Param UID="RUNTIME"
+           DispName="Engine Runtime"
+           Description="The time which the motor is running" />
+    <Param UID="RUNTOTAL"
+           DispName="Engine Runtime (Total)"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="RUNTRIP"
+           DispName="Engine Runtime (Trip)"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="SAESTA"
+           DispName="Spark Adv Measured"
+           Description="The ECU tries to match the Spark Advance Target.
+                        Measured in Crank Angle = degrees Before Top Dead Center (BTDC)" />
+    <Param UID="SAGLOBAL1"
+           DispName="Spark Adv Target"
+           Description="Pre-programed spark advance for the condition (desired spark advance).
+                        Measured in Crank Angle = degrees Before Top Dead Center (BTDC)
+                        Positive values: Spark plugs are fired before the piston is at top dead center.
+                        Negative values: Spark plugs are fired after the piston has passed over top dead center.
+                        The spark angle varies considerably with engine speed, load and temperature.
+                        Typical values for idle speed are between 8 and 15 degrees." />
+    <Param UID="SAIDLDYN"
+           DispName="Dynam. Idle Spark Adv"
+           Description="Dynamically advance or retard the spark at idle speed to get a smooth operation." />
+    <Param UID="SERIALNUM"
+           DispName="Engine Serial Nº"
+           Description="The engine serial number" />
+    <Param UID="SLEW_FUELPUMP"
+           DispName="Test Pump (MT05.2 only)"
+           Description="This test turns on the fuel pump.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_IACV"
+           DispName="Test IACV (MT05.2 only)"
+           Description="This test moves the Idle Air Control Valve stepper motor to the minimum, maximum and parking position in an endless loop until you turn it off.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_INJECTOR"
+           DispName="Test Inject (MT05.2 only)"
+           Description="This test opens the fuel injectors.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_SPARK"
+           DispName="Test Spark (MT05.2 only)"
+           Description="This test creates a continuous spark in the spark plugs.
+                        The engine must not be running to execute this test." />
+    <Param UID="SPDWELL"
+           DispName="Spark Dwell Time"
+           Description="The time the spark coil is charged with energy (longer = stronger spark)
+                        The ECU calculates this based on battery voltage and speed." />
+    <Param UID="TERRCNT"
+           DispName="CKP Sensor Errors"
+           Description="The Crankshaft Position Error counter indicates how many times the crankshaft position could not be determined correctly
+                        since the engine has been started. This should remain zero otherwise backfire may be the consequence.
+                        The crankshaft sensor at the flywheel gives one pulse every 15 degree.
+                        There are 24 positions, but one tooth is missing, so there are 23 pulses per rotation.
+                        This way the ECU knows always the exact position of the crankshaft.
+                        When the number of teeth counted for one revolution of the crankshaft is not 23, this 'Loss of Sync Counter' is incremented by 1.
+                        When the number of lost sync counts gets high enough a failure code will be signaled.
+                        The reason may be an incorrect CKP sensor gap, a damaged cable shield
+                        or the spark pulses radiate into the CKP sensor signal due to wrong spark plugs or too close cables." />
+    <Param UID="TIMELOADHIGH"
+           DispName="Time at &gt; 60% Load"
+           Description="Time during which the throttle position was above high threshold.
+                        NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMELOADLOW"
+           DispName="Time at &lt; 10% Load"
+           Description="Time during which the throttle position was below low threshold.
+                        NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMELOADMID"
+           DispName="Time at 10%...60% Load"
+           Description="Time during which the throttle position was between low and high threshold.
+                        NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMESPEEDHIGH"
+           DispName="Time at &gt; 3500 rpm"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMESPEEDLOW"
+           DispName="Time at &lt; 1900 rpm"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMESPEEDMID1"
+           DispName="Time at 1900...2800 rpm"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="TIMESPEEDMID2"
+           DispName="Time at 2800...3500 rpm"
+           Description="NOTE: This time has a resolution of 3.75 minutes" />
+    <Param UID="VAFCCLNUM"
+           DispName="Airflow Correction Cell"
+           Description="This indicates which cell of the stored table is being used." />
+    <Param UID="VAFCMULT"
+           DispName="Airflow Correction Factor"
+           Description="Airflow Correction Factor" />
+    <Param UID="VAFRRAW1"
+           DispName="Vehicle Speed"
+           Description="This parameter may be used if a vehicle speed sensor exists." />
+    <Param UID="VAFRRAW2"
+           DispName="Carbon Canister Purge"
+           Description="Some motorbikes have an evaporative emission reduction system:
+                        A charcoal filled canister absorbs fuel vapor from the fuel tank and when the engine is running
+                        the fuel in the carbon canister is purged via a valve back into the engine intake manifold.
+                        The ECU regulates the flux of the ECP (Evaporative Canister Purge) by controlling the duty cycle of the valve's voltage.
+                        See Delphi MT05 manual page 51. In the Benelli TRK 251 logile you see this parameter in action." />
+    <Param UID="VBARO"
+           DispName="MAP Baro Pressure"
+           Description="Manifold Air Pressure / Temperature sensor:
+                        Atmosheric Pressure (Average sea-level pressure is 101 kPa)" />
+    <Param UID="VCLTS"
+           DispName="Coolant Temperature"
+           Description="Cylinder Temperature (from Engine Head Temperature (EHT) sensor)
+                        or Coolant Temperature (from Engine Coolant Temperature (ECT) sensor)" />
+    <Param UID="VCSFC"
+           DispName="MAP CID Fail Counter"
+           Description="Manifold Air Pressure / Temperature sensor Cylinder Identification (CID) failed.
+                        Cylinder Inlet Stroke not detected counter. This should remain at zero." />
+    <Param UID="VCSPC"
+           DispName="MAP CID Pass Counter"
+           Description="Manifold Air Pressure / Temperature sensor Cylinder Identification (CID) success.
+                        Cylinder Inlet Stroke successfully detected counter" />
+    <Param UID="VIAT"
+           DispName="Inlet Air Temperature"
+           Description="Manifold Air Pressure / Temperature sensor:
+                        Intake Air Temperature" />
+    <Param UID="VIGN"
+           DispName="Ignition Voltage"
+           Description="This is equivalent to the battery voltage but measured behind the ignition switch and the kill switch.
+                        The voltage should be between 12V and 12.8V when the motor is off.
+                        It should increase to 14V - 15V when the motor is running.
+                        Otherwise check the battery, generator and rectifier.
+                        The consumption of lights and ventilator decreases the voltage.
+                        If starting the motor (cranking) decreases the voltage to less than 8V the battery is empty or at end of life.
+                        The Delphi MT05 needs at least 6.3V to operate correctly." />
+    <Param UID="VMAP"
+           DispName="MAP Intake Pressure"
+           Description="Manifold Air Pressure / Temperature sensor:
+                        Intake pressure (partial vacuum e.g idle 40 kpa, full load near 100 kpa)
+                        This pressure is a measure of the load on the engine." />
+    <Param UID="VMAPALTC"
+           DispName="MAP Altitude Compens"
+           Description="Manifold Air Pressure / Temperature sensor: Altitude compensated MAP reading" />
+    <Param UID="VMAPEXP"
+           DispName="Expected Inlet Pressure"
+           Description="Expected manifold inlet air pressure calculated from MAP sensor values" />
+    <Param UID="VMAPRANG"
+           DispName="MAP Read Angle"
+           Description="The crankshaft angle at which the MAP sensor is read once per engine cycle.
+                        Measured in Crank Angle = degrees Before Top Dead Center (BTDC).
+                        To get a measurement representative of load.
+                        It must be measured at the minimum value associated with the propagating vacuum pulse." />
+    <Param UID="VO2"
+           DispName="O2 Sensor Voltage Cyl 1"
+           Description="The current voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be oscillating between 100 mV and 900 mV." />
+    <Param UID="VO2B"
+           DispName="O2 Sensor Voltage Cyl 2"
+           Description="The current voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be oscillating between 100 mV and 900 mV." />
+    <Param UID="VRPM"
+           DispName="Engine Speed"
+           Description="The current speed of the engine" />
+    <Param UID="VTHROT"
+           DispName="Throttle Position"
+           Description="The throttle position from 0% (fully released) to 100% (Wide Open Throttle) is calculated from the TPS sensor voltage.
+                        With the throttle self-learning the ECU learns which voltage corresponds to 0% and which voltage corresponds to 100%" />
+    <Param UID="VTHROTIA"
+           DispName="TPS Compens with IACV"
+           Description="Throttle Position Sensor value with Idle Air Control Valve Position compensation" />
+    <Param UID="VTHROTRAW"
+           DispName="TPS Sensor Voltage"
+           Description="Voltage from Throttle Position Sensor (between 0V and 5V)" />
+  </Parameters>
+</TranslateEcu>

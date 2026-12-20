@@ -1,0 +1,480 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Aire" />
+    <Group English="Electronic Throttle"
+           Translate="Acelerador Electrónico" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Main"
+           Translate="Principal" />
+    <Group English="O2 Sensors"
+           Translate="Sensores O2" />
+    <Group English="Steering Damper"
+           Translate="Amortigador de Manillar" />
+    <Group English="Unknown"
+           Translate="Desconocido" />
+    <Group English="Watercraft"
+           Translate="Motos Acuáticas" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="1-1" Display="Voltaje del sensor de presión de aire del colector (MAP) demasiado bajo" />
+    <Enum Value="1-2" Display="Voltaje del sensor de presión de aire del colector (MAP) demasiado alto" />
+    <Enum Value="2-1" Display="Problema de rendimiento del sensor de presión de aire del colector (MAP)" />
+    <Enum Value="6-1" Display="Voltaje del sensor barométrico demasiado bajo" />
+    <Enum Value="6-2" Display="Voltaje del sensor barométrico demasiado alto" />
+    <Enum Value="7-1" Display="Voltaje del sensor de temperatura del refrigerante del motor (ECT) demasiado bajo" />
+    <Enum Value="7-2" Display="Voltaje del sensor de temperatura del refrigerante del motor (ECT) demasiado alto" />
+    <Enum Value="8-1" Display="Voltaje del sensor de posición del acelerador (TP) demasiado bajo" />
+    <Enum Value="8-2" Display="Voltaje del sensor de posición del acelerador (TP) demasiado alto" />
+    <Enum Value="9-1" Display="Voltaje del sensor de temperatura del aire de admisión (IAT) demasiado bajo" />
+    <Enum Value="9-2" Display="Voltaje del sensor de temperatura del aire de admisión (IAT) demasiado alto" />
+    <Enum Value="11-1" Display="Sensor de velocidad del vehículo (VS) sin señal" />
+    <Enum Value="12-1" Display="Mal funcionamiento del circuito del inyector de combustible primario 1" />
+    <Enum Value="13-1" Display="Mal funcionamiento del circuito del inyector de combustible primario 2" />
+    <Enum Value="14-1" Display="Mal funcionamiento del circuito del inyector de combustible primario 3" />
+    <Enum Value="15-1" Display="Mal funcionamiento del circuito del inyector de combustible primario 4" />
+    <Enum Value="16-1" Display="Mal funcionamiento del circuito del inyector de combustible secundario 1" />
+    <Enum Value="17-1" Display="Mal funcionamiento del circuito del inyector de combustible secundario 2" />
+    <Enum Value="18-1" Display="Sensor de posición del árbol de levas (CMP) sin señal" />
+    <Enum Value="19-1" Display="Sensor de posición del cigüeñal (CKP) sin señal" />
+    <Enum Value="21-1" Display="Voltaje del sensor de O2 1 demasiado bajo" />
+    <Enum Value="21-2" Display="Voltaje del sensor de O2 1 demasiado alto" />
+    <Enum Value="22-1" Display="Voltaje del sensor de O2 2 demasiado bajo" />
+    <Enum Value="22-2" Display="Voltaje del sensor de O2 2 demasiado alto" />
+    <Enum Value="23-1" Display="Mal funcionamiento del calentador del sensor de O2 1" />
+    <Enum Value="24-1" Display="Mal funcionamiento del calentador del sensor de O2 2" />
+    <Enum Value="25-2" Display="Mal funcionamiento del circuito del sensor de detonación" />
+    <Enum Value="25-3" Display="Mal funcionamiento del circuito del sensor de detonación" />
+    <Enum Value="29-1" Display="Mal funcionamiento del circuito de la válvula de control de aire en ralenti (IACV)" />
+    <Enum Value="33-2" Display="Mal funcionamiento de la EEPROM" />
+    <Enum Value="34-1" Display="Mal funcionamiento de bajo voltaje del ECV POT" />
+    <Enum Value="34-2" Display="Mal funcionamiento de alto voltaje del ECV POT" />
+    <Enum Value="35-1" Display="Mal funcionamiento del EGCA" />
+    <Enum Value="36-1" Display="Mal funcionamiento del sensor A/F" />
+    <Enum Value="38-1" Display="Mal funcionamiento del calentador del sensor A/F" />
+    <Enum Value="41-1" Display="Voltaje del sensor de ángulo del tambor de cambio demasiado bajo" />
+    <Enum Value="41-2" Display="Voltaje del sensor de ángulo del tambor de cambio demasiado alto" />
+    <Enum Value="48-1" Display="Mal funcionamiento del circuito del inyector de combustible secundario 3" />
+    <Enum Value="49-1" Display="Mal funcionamiento del circuito del inyector de combustible secundario 4" />
+    <Enum Value="51-1" Display="Mal funcionamiento del solenoide lineal HESD" />
+    <Enum Value="54-1" Display="Voltaje del sensor de inclinación del chasis (ángulo de inclinación) demasiado bajo" />
+    <Enum Value="54-2" Display="Voltaje del sensor de inclinación del chasis (ángulo de inclinación) demasiado alto" />
+    <Enum Value="56-1" Display="Mal funcionamiento del circuito integrado (IC) del sensor de detonación" />
+    <Enum Value="66-1" Display="Sensor de velocidad de la rueda trasera sin señal" />
+    <Enum Value="67-1" Display="Sensor de velocidad de la rueda delantera sin señal" />
+    <Enum Value="71-1" Display="Voltaje del sensor de posición del acelerador 1 demasiado bajo" />
+    <Enum Value="71-2" Display="Voltaje del sensor de posición del acelerador 1 demasiado alto" />
+    <Enum Value="72-1" Display="Voltaje del sensor de posición del acelerador 2 demasiado bajo" />
+    <Enum Value="72-2" Display="Voltaje del sensor de posición del acelerador 2 demasiado alto" />
+    <Enum Value="73-1" Display="Mal funcionamiento de la correlación de voltaje de los sensores de posición del acelerador 1 y 2" />
+    <Enum Value="73-2" Display="Aterrizado en los sensores de posición del acelerador 1 y 2" />
+    <Enum Value="74-1" Display="Voltaje de APS 1 (TCP) demasiado bajo" />
+    <Enum Value="74-2" Display="Voltaje de APS 1 (TCP) demasiado alto" />
+    <Enum Value="75-1" Display="Voltaje de APS 2 (TCP) demasiado bajo" />
+    <Enum Value="75-2" Display="Voltaje de APS 2 (TCP) demasiado alto" />
+    <Enum Value="76-1" Display="Mal funcionamiento de la correlación de voltaje APS 1 - 2 (TCP)" />
+    <Enum Value="77-1" Display="Mal funcionamiento del resorte de retorno TBW" />
+    <Enum Value="78-1" Display="Mal funcionamiento del motor TBW" />
+    <Enum Value="79-1" Display="Mal funcionamiento de la correlación de control del sistema TBW" />
+    <Enum Value="82-1" Display="Mal funcionamiento de la electroválvula de ralentí rápido (IACV)" />
+    <Enum Value="83-1" Display="Voltaje del sensor de presión de aceite del motor (EOP) demasiado bajo" />
+    <Enum Value="83-2" Display="Voltaje del sensor de presión de aceite del motor (EOP) demasiado alto" />
+    <Enum Value="84-1" Display="Mal funcionamiento de CPU en la ECU" />
+    <Enum Value="85-1" Display="Mal funcionamiento del relé TBW (lado ENCENDIDO)" />
+    <Enum Value="85-2" Display="Mal funcionamiento del relé TBW (lado APAGADO)" />
+    <Enum Value="86-1" Display="Mal funcionamiento de la comunicación del tablero (línea TxD/RxD)" />
+    <Enum Value="87-1" Display="Mal funcionamiento del sensor de presión de aceite del motor (EOP)" />
+    <Enum Value="88-1" Display="Mal funcionamiento de la electroválvula de control de purga EVAP" />
+    <Enum Value="89-1" Display="Mal funcionamiento de la electroválvula de inyección de aire de escape" />
+    <Enum Value="91-1" Display="Mal funcionamiento del circuito de la bobina de encendido 1" />
+    <Enum Value="92-1" Display="Mal funcionamiento del circuito de la bobina de encendido 2" />
+    <Enum Value="93-1" Display="Mal funcionamiento del circuito de la bobina de encendido 3" />
+    <Enum Value="94-1" Display="Mal funcionamiento del circuito de la bobina de encendido 4" />
+    <Enum Value="99-1" Display="Mal funcionamiento del circuito IMU" />
+    <Enum Value="103-1" Display="Mal funcionamiento de la comunicación CAN" />
+    <Enum Value="103-2" Display="Mal funcionamiento de la comunicación CAN" />
+    <Enum Value="103-3" Display="Mal funcionamiento de la comunicación CAN" />
+    <Enum Value="103-4" Display="Mal funcionamiento de la comunicación CAN" />
+    <Enum Value="107-1" Display="Voltaje del sensor de carrera de cambio demasiado bajo" />
+    <Enum Value="107-2" Display="Voltaje del sensor de carrera de cambio demasiado alto" />
+    <Enum Value="108-1" Display="Voltaje del interruptor del eje de cambio demasiado bajo" />
+    <Enum Value="108-2" Display="Voltaje del interruptor del eje de cambio demasiado alto" />
+    <Enum Value="113-1" Display="Voltaje del interruptor del embrague demasiado bajo" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="APS_POS1"
+           DispName="Posición 1 de manillar"
+           Description="La posición del sensor 1 (Accelerator Position Sensor, APS) en el manillar, también llamado TCP.
+                        La ECU calcula este parámetro desde el voltaje del sensor APS 1.
+                        Después de soltar el maniallar la position del APS es 0%" />
+    <Param UID="APS_POS2"
+           DispName="Posición 2 de manillar"
+           Description="La posición del sensor 2 (Accelerator Position Sensor, APS) en el manillar, también llamado TCP.
+                        La ECU calcula este parámetro desde el voltaje del sensor APS 2.
+                        Después de soltar el maniallar la position del APS es 0%" />
+    <Param UID="APS_VOLT1"
+           DispName="Voltaje sensor APS 1"
+           Description="El accelerador electrónico tiene dos sensores de posición (APS 1 and APS 2) en el manillar, también llamados TCP.
+                        Estos son potenciometros connectados a diferentes voltajes.
+                        La ECU valida la integridad de los dos voltajes redundantes.
+                        Ejemplo Africa Twin: APS 1 tiene que enviar el doble voltaje de APS 2, de otra manera se detecta una falla." />
+    <Param UID="APS_VOLT2"
+           DispName="Voltaje sensor APS 2"
+           Description="El accelerador electrónico tiene dos sensores de posición (APS 1 and APS 2) en el manillar, también llamados TCP.
+                        Estos son potenciometros connectados a diferentes voltajes.
+                        La ECU valida la integridad de los dos voltajes redundantes.
+                        Ejemplo Africa Twin: APS 1 tiene que enviar el doble voltaje de APS 2, de otra manera se detecta una falla." />
+    <Param UID="AUTODETECT_TABLE"
+           DispName="Tabla de datos de Honda"
+           Description="Honda es extremadamente inconsistente.
+                        Los diferentes modelos de ECU envían tablas diferentes con parámetros similares.
+                        Aquí ves qué tabla utiliza la ECU para enviar los parámetros.
+                        La mayoria de motos usa tabla 11.
+                        Motos con tabla 16 tienen un acelerador electrónico.
+                        Motos con tabla 17 no tienen IACV ni sensor MAP (scooters)." />
+    <Param UID="B_EMERGENCY"
+           DispName="Botón de emergencia"
+           Description="El botón de emergencia esta apretado." />
+    <Param UID="B_ENGINE_START"
+           DispName="Arrancar / Mover motor"
+           Description="Indica que se arranca el motor o la ECU mueve el cigüeñal.
+                        Algunos escooters con la funcionalidad de arranque / parada automatico no tienen un motor de arranque.
+                        En vez de eso la ECU injecta una corriente de 3 phases a las bobinas del alternator para arrancar el motor.
+                        Despues de girar el maniallar la ECU arranca el motor automáticamente y esa bandera está encendida.
+                        Tambien después de que la ECU paró el motor esa bandera se enciende por un momento corto cuando la ECU mueve la cigüeñal a la posición optima para el próximo arranque.
+                        Esta bandera se usa en la PCX 125 y Spacy 110" />
+    <Param UID="B_EOP_SWITCH"
+           DispName="Interupt. presión aceite"
+           Description="El interuptor EOP (Engine Oil Pressure) esta cerrado.
+                        Cuando el motor empieza a correr la presión de aceite sube y el interuptor se abre inmediatamente.
+                        Si ves esa bandera prendida mientras corre el motor, comprueba la bomba de aceite y verifica si hay una falta de aceite.
+                        Algunas motocicletas tienen un sensor de presión de aceite, otras tienen un interuptor de presión de aceite y otras ninguno de ellos.
+                        Esta bandera se usa en la CB 500 X." />
+    <Param UID="B_EVAP_VALVE"
+           DispName="Válvula EVAP"
+           Description="Esa bandera indica que la válvula EVAP (Evaporative Canister Purge Valve) esta abierta.
+                        La purga evaporativa del tanque evita que vapores de bencina llegan al ambiente.
+                        Un bote lleno de carbón absorbe el vapor de combustible del tanque de combustible y cuando el motor está funcionando
+                        el combustible en el cartucho de carbón se purga a través de una válvula de regreso al colector de admisión del motor.
+                        Esa bandera se usa en Africa Twin 1000 y CB 500 X." />
+    <Param UID="B_FAN_RUNS"
+           DispName="Ventilador corriendo"
+           Description="El ventilador enfría el motor." />
+    <Param UID="B_FUEL_PUMP"
+           DispName="Bomba combustible"
+           Description="La bomba de combustible está funcionando para crear presión para los inyectores de combustible." />
+    <Param UID="B_GEAR_ENGAGED"
+           DispName="Cambio enganchado"
+           Description="Un cambio esta enganchado." />
+    <Param UID="B_LANYARD"
+           DispName="Interruptor Lanyard"
+           Description="Este interruptor se usa en los 'Honda Personal Watercraft' (PWC) como jetski.
+                        Un cable espiral conecta el conductor con el interruptor de emergencia.
+                        Si el conductor se cae al agua el motor se apaga automáticamente." />
+    <Param UID="B_LIMIT_SWITCH"
+           DispName="Interruptor de Limite"
+           Description="Este interruptor se usa en los 'Honda Personal Watercraft' (PWC) como jetski.
+                        Cuando esta habilitatdo restinge la velocidad a aprox 35 mph para que conductores novatos pueden aprender la operación." />
+    <Param UID="B_MST_SWITCH"
+           DispName="Inrerruptor MST"
+           Description="Este interruptor se usa en los 'Honda Personal Watercraft' (PWC) como jetski.
+                        Cambia cuando la temperatura en el colector de escape es alta." />
+    <Param UID="B_NEUTRAL_CLUTCH"
+           DispName="Neutro / Embrague"
+           Description="Esto muestra el estado del pin de la ECU que se conecta con tierra
+                        cuando se aprieta el embrague o la marcha neutral está activa" />
+    <Param UID="B_OIL_PRESS_HIGH"
+           DispName="Presión de aceite alta"
+           Description="La presión de aceite es alta." />
+    <Param UID="B_OIL_PRESS_LOW"
+           DispName="Presión de aceite baja"
+           Description="La presión de aceite es baja." />
+    <Param UID="B_PAIR_VALVE"
+           DispName="Válvula PAIR"
+           Description="La válvula solenoide de inyección de aire al escape (Pulse Air Valve) permite que entre aire fresco al tubo de escape,
+                        lo que ayuda a calentar el catalizador más rápido, quemar gases no quemados, reducir las emisiones de monóxido de carbono,
+                        y evitar detonaciones al desacelerar. La ECU cierra la válvula a velocidades más altas del motor.
+                        Esa válvula NO afecta en absoluto el rendimiento del motor." />
+    <Param UID="B_SCS"
+           DispName="Modo de servicio"
+           Description="Cuando el pin SCS (Service Check Shortcut) del enchufe diagnóstico (Data Link Connector, DLC) esta conectado con tierra,
+                        el modo de diagnóstico está habilitado y la ECU muestra los códigos de falla actuales haciendo parpadear la lámpara MIL." />
+    <Param UID="B_SIDE_STAND"
+           DispName="Soporte lateral bajo"
+           Description="Esto muestra el estado del pin de la ECU que se conecta con tierra cuando el soporte lateral (pata de cabra) está hacia ARRIBA." />
+    <Param UID="B_START_SWITCH"
+           DispName="Botón de encendido"
+           Description="Indica que el botón de arranque del motor esta apretado.
+                        Esa bandera se usa en PCX 125 y Spacy 110" />
+    <Param UID="B_START_VALVE"
+           DispName="Válvula de inicio"
+           Description="Esta bandera está encendida durante aprox. 1 minuto después de arrancar el motor si el motor está frío.
+                        Aumenta la velocidad de ralentí en aproximadamente 600 RPM.
+                        Esta bandera es utilizada por Spacy 110" />
+    <Param UID="B_THROTTLE_CLOSED"
+           DispName="Acelerador cerrado"
+           Description="El acelerador está cerrado. Esto activa el sistema 'Off Throttle Steering' (OTS)
+                        que permite gobernar la moto de agua incluso con el acelerador liberado creando un pequeño empuje de agua." />
+    <Param UID="B_TILTED"
+           DispName="Caida detectada"
+           Description="La bandera de volcar se activa cuando el 'Bank Angle Sensor' detecta una inclinación extrema del chassis.
+                        Cuando la moto se cayó en un acidente la ECU apaga el motor." />
+    <Param UID="BARO_PRESS"
+           DispName="Baro presión"
+           Description="La presión ambiental (barométrica) del aire.
+                        Normalmente motocicletas no tienen este sensor." />
+    <Param UID="BARO_VOLT"
+           DispName="Baro sensor voltaje"
+           Description="El voltaje del sensor de la presión ambiental (barométrica) del aire. (0V to 5V)
+                        Normalmente motocicletas no tienen este sensor." />
+    <Param UID="BATT_VOLT"
+           DispName="Voltaje de batería"
+           Description="Esto es equivalente al voltaje de la batería, pero se mide detrás del interruptor de encendido y del interruptor de apagado.
+                        El voltaje debe estar entre 12V y 12,8V cuando el motor está apagado.
+                        Debería aumentar a 14 V - 15 V cuando el motor esté en marcha.
+                        De lo contrario revise la batería, el generador y el rectificador.
+                        El consumo de luces y ventilador disminuye el voltaje.
+                        Si al arrancar el motor (arranque) se reduce el voltaje a menos de 8 V, la batería está vacía o al final de su vida útil." />
+    <Param UID="CALIBRATION"
+           DispName="Versión de calibración"
+           Description="La versión de las tablas de calibración. Solo se muestra para models de ECU's más modernos." />
+    <Param UID="CATEGORY_CODE"
+           DispName="Categoría"
+           Description="Código de categoría interna de Honda para este modelo" />
+    <Param UID="ECT_TEMP"
+           DispName="Temperatura del motor"
+           Description="La temperatura del motor medida por el sensor de temperatura del refrigerante del motor (Engine Coolant Temperature, ECT) para motores enfriados por agua.
+                        o el sensor de temperatura de la culata (Cylinder Head Temperature, CHT) para motores enfriados por aire." />
+    <Param UID="ECT_VOLT"
+           DispName="Voltaje sensor ECT"
+           Description="El voltaje (0V a 5V) del sensor de temperatura del refrigerante del motor (Engine Coolant Temperature, ECT) para motores enfriados por agua
+                        o el sensor de temperatura de la culata (Cylinder Head Temperature, CHT) para motores enfriados por aire." />
+    <Param UID="ECU_ID"
+           DispName="ECU ID"
+           Description="Estos 5 bytes contienen el Código de categoría, modelo y tipo en formato hexadecimal." />
+    <Param UID="EGCV_LOAD"
+           DispName="EGCV carga"
+           Description="'Exhaust Gas Control Valve': Carga del motor servo.
+                        Cuando la valvula 'EGCV' se abre eso permite que entre aire fresco al tubo de escape,
+                        lo que ayuda a quemar gases no quemados y asi reducir las emisiones de monóxido de carbono.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="EGCV_SENSOR"
+           DispName="EGCV sensor"
+           Description="'Exhaust Gas Control Valve': Señal de posición actual (0V to 5V) de un potentiometro.
+                        Cuando la valvula 'EGCV' se abre eso permite que entre aire fresco al tubo de escape,
+                        lo que ayuda a quemar gases no quemados y asi reducir las emisiones de monóxido de carbono.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="EGCV_TARGET"
+           DispName="EGCV destino"
+           Description="'Exhaust Gas Control Valve': Posición destino (0V to 5V)
+                        Cuando la valvula 'EGCV' se abre eso permite que entre aire fresco al tubo de escape,
+                        lo que ayuda a quemar gases no quemados y asi reducir las emisiones de monóxido de carbono.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="ENG_SPEED"
+           DispName="Velocidad del motor"
+           Description="La velocidad actual del motor." />
+    <Param UID="EOP_SENSOR"
+           DispName="Sensor presión aceite"
+           Description="El sensor EOP (Engine Oil Pressure) mide la presión del aceite en el motor para detectar fallas en la bomba de aceite o falta de aceite.
+                        Algunas motocicletas tienen un sensor de presión de aceite, otras tienen un interuptor de presión de aceite y otras ninguno de ellos.
+                        Este parámetro lo utiliza Africa Twin 1000." />
+    <Param UID="FLASH_WKS"
+           DispName="Workshop Code"
+           Description="This number (0...255) is programmed when the flash memory is overwritten.
+                        The workshop can store an individual number in the EEPROM of the ECU.
+                        This is Honda's primitive way to store a calibration version number." />
+    <Param UID="GEAR"
+           DispName="Cambio seleccionado"
+           Description="El cambio que está enganchado (1,2,3,4,5,R,N)" />
+    <Param UID="HESD_CURRENT"
+           DispName="HESD corriente"
+           Description="La corriente actual a través de la válvula solenoide lineal que controla el flujo de aceite en el 'Honda Electronic Steering Damper'.
+                        El amortiguador se activa a velocidades superiores a 60 km/h y ayuda a reducir el movimiento excesivo del manillar.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="HESD_LOAD"
+           DispName="HESD carga"
+           Description="La carga de la válvula solenoide lineal que controla el flujo de aceite en el 'Honda Electronic Steering Damper'.
+                        El amortiguador se activa a velocidades superiores a 60 km/h y ayuda a reducir el movimiento excesivo del manillar.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="HESD_TARGET"
+           DispName="HESD destino"
+           Description="La corriente deseada a través de la válvula solenoide lineal que controla el flujo de aceite en el 'Honda Electronic Steering Damper'.
+                        El amortiguador se activa a velocidades superiores a 60 km/h y ayuda a reducir el movimiento excesivo del manillar.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="IACV_POS"
+           DispName="Posición IACV"
+           Description="La posición actual del motor paso a paso (0...255) de la válvula de control de aire en ralentí (Idle Air Control Valve, IACV).
+                        El IACV controla la cantidad de aire que ingresa al motor mientras se suelta el acelerador.
+                        Si el motor se apaga al soltar el acelerador, la causa puede ser un problema con el IACV.
+                        Si este parametro esta vacio, la moto no tiene un IACV." />
+    <Param UID="IAT_TEMP"
+           DispName="Temp. aire admisión"
+           Description="La temperatura del aire que entra al motor." />
+    <Param UID="IAT_VOLT"
+           DispName="Voltaje sensor IAT"
+           Description="El voltaje (0V a 5V) del sensor de temperatura del aire de admisión se convierte
+                        mediante una fórmula no lineal en la temperatura del aire de admisión." />
+    <Param UID="IDLE_FLOW"
+           DispName="Meta flujo aire ralentí"
+           Description="El mando de flujo de aire al motor cuando corre en ralentí.
+                        La mayoría de motos controla eso a travéz de la válvula de control de aire en ralentí (Idle Air Control Valve, IACV).
+                        Algunos escooter baratos no tienen esa valvula y no regulan el flujo de aire de forma electrónica.
+                        Las motociletas caras con acelerador electrónico (Throttle By Wire, TBW) controlan el flujo de aire con el motor del TBW." />
+    <Param UID="INJECT_CORR"
+           DispName="Tiempo inyección corr."
+           Description="Tiempo de inyección corregido
+                        El tiempo de inyección final calculado después de que se hayan aplicado las correcciones al tiempo de inyección sin procesar.
+                        (corte de combustible, temperatura, densidad, enriquecimiento, arranque, etc.)" />
+    <Param UID="INJECT_RAW"
+           DispName="Tiempo inyección crudo"
+           Description="El tiempo de inyección bruto obtenido de las tablas de calibración sin corrección.
+                        Cuando se utiliza la estrategia de densidad de velocidad, ésta se calcula a partir de MAP y RPM.
+                        Cuando se utiliza la estrategia Alpha N, esto se calcula a partir de la posición del acelerador y las RPM." />
+    <Param UID="MAP_FILTERED"
+           DispName="MAP filtrado"
+           Description="Presión de aire del colector durante el ciclo de admisión después del procesamiento del filtro
+                        (método de ventana, filtro de respuesta finita, etc.)
+                        Este parámetro es solamente valido si la motocileta tiene un sensor MAP." />
+    <Param UID="MAP_RAW"
+           DispName="MAP crudo"
+           Description="Presión de entrada medida por el sensor de presión de aire del múltiple (MAP).
+                        Vacío parcial en ralentí: aproximadamente 40 kpa. Carga completa cerca de 100 kpa.
+                        Esta presión es una medida de la carga sobre el motor." />
+    <Param UID="MAP_VOLT"
+           DispName="Voltaje sensor MAP"
+           Description="El voltaje (0V a 5V) del sensor de presión de aire del colector (MAP)." />
+    <Param UID="MODEL_CODE"
+           DispName="Código de modelo"
+           Description="Código interno Honda para la moto y modelo de ECU" />
+    <Param UID="MODEL_NAME"
+           DispName="Modelo"
+           Description="El modelo de motocicleta." />
+    <Param UID="MODEL_YEAR"
+           DispName="Año"
+           Description="Los años de fabricación de la moto y la ECU." />
+    <Param UID="OXY1_HEATER"
+           DispName="Calentador sensor 1 de O2"
+           Description="Calentador del sensor de O2 habilitado.
+                        Esto ayuda a que el sensor de O2 alcance la temperatura de funcionamiento más rápidamente.
+                        El sensor debe tener al menos 350 °C para funcionar." />
+    <Param UID="OXY1_STFT"
+           DispName="Ajuste corto 1 sensor O2"
+           Description="La adaptación del ajuste de combustible a corto plazo (Short Term Fuel Trim, STFT) se calcula a partir del voltaje del sensor de O2 mientras funciona en circuito cerrado.
+                        La adaptación aumenta (&gt;0) o disminuye (&lt;0) la cantidad de combustible a partir de los valores de calibración para obtener la mezcla óptima de aire/combustible." />
+    <Param UID="OXY1_VOLT"
+           DispName="Voltaje sensor 1 de O2"
+           Description="El voltaje del sensor de O2 (lambda). (alto = rico = sin oxígeno en el escape, bajo = pobre = oxígeno presente)
+                        Inicialmente alto mientras el sensor se calienta.
+                        Cuando el motor funciona correctamente en circuito cerrado, el voltaje de O2 siempre debe alternar entre 100 mV y 900 mV." />
+    <Param UID="OXY2_HEATER"
+           DispName="Calentador sensor 2 de O2"
+           Description="Calentador del sensor de O2 habilitado.
+                        Esto ayuda a que el sensor de O2 alcance la temperatura de funcionamiento más rápidamente.
+                        El sensor debe tener al menos 350 °C para funcionar." />
+    <Param UID="OXY2_STFT"
+           DispName="Ajuste corto 2 sensor O2"
+           Description="La adaptación del ajuste de combustible a corto plazo (Short Term Fuel Trim, STFT) se calcula a partir del voltaje del sensor de O2 mientras funciona en circuito cerrado.
+                        La adaptación aumenta (&gt;0) o disminuye (&lt;0) la cantidad de combustible a partir de los valores de calibración para obtener la mezcla óptima de aire/combustible." />
+    <Param UID="OXY2_VOLT"
+           DispName="Voltaje sensor 2 de O2"
+           Description="El voltaje del sensor de O2 (lambda). (alto = rico = sin oxígeno en el escape, bajo = pobre = oxígeno presente)
+                        Inicialmente alto mientras el sensor se calienta.
+                        Cuando el motor funciona correctamente en circuito cerrado, el voltaje de O2 siempre debe alternar entre 100 mV y 900 mV." />
+    <Param UID="REFLASH_ATTEMPT"
+           DispName="Intentos de actualización"
+           Description="El número de veces que se ha intentado actualizar la ECU.
+                        No todos los modelos de ECU envian este parámetro." />
+    <Param UID="REFLASH_COUNT"
+           DispName="Cantidad actualizaciones"
+           Description="El número de veces que se ha actualizado la ECU.
+                        No todos los modelos de ECU envian este parámetro." />
+    <Param UID="SPARK_ADVANCE"
+           DispName="Avance de chispa"
+           Description="El avance de la chispa se mide en Ángulo del cigüeñal = grados antes del punto muerto superior (Before Top Dead Center, BTDC)
+                        Valores positivos: Las bujías se disparan antes de que el pistón llegue al punto muerto superior.
+                        Valores negativos: Las bujías se encienden después de que el pistón haya pasado por encima del punto muerto superior.
+                        El ángulo de chispa varía considerablemente según la velocidad, la carga y la temperatura del motor." />
+    <Param UID="TBW_TARGET"
+           DispName="Destino del motor TBW"
+           Description="El acelerador electrónico (Throttle By Wire, TBW) tiene un motor que mueve las mariposas a la posición de destino.
+                        La posición deseada viene de los 2 sensores APS in el maniallar y la ECU verifica la posición actual con 2 sensores TPS en la caja de mariposas.
+                        Motos con acelerador electrónico no tienen una válvula de aire en ralentí (IACV). La ECU regula el flujo de aire en ralentí con el motor TBW." />
+    <Param UID="TILT_SENSOR"
+           DispName="Sensor de inclinación"
+           Description="Este parametro representa el voltaje del 'Bank Angle Sensor' en un rango de 0V hasta 5V.
+                        Este sensor mide la inclinacion del chassis y se usa para apagar el motor en caso de un accidente.
+                        Este parametro lo utilizan la Africa Twin 1000 y CB 500 X." />
+    <Param UID="TPS_POS"
+           DispName="Posición del acelerador"
+           Description="La posición actual de la mariposa desde 0% (cerrado) hasta 100% (abierto) se calcula del voltaje del sensor TPS.
+                        La ECU aprende automáticmente cual voltaje corresponde al manillar liberado.
+                        Este parametro se usa en motos con acelerador mecánico." />
+    <Param UID="TPS_POS1"
+           DispName="Posición 1 de mariposa"
+           Description="La posición 1 de las mariposas en la caja de mariposas.
+                        La ECU lo calcula del voltaje del sensor TPS 1.
+                        Cuando el manillar esta liberado la mariposa queda aprox 2% abierta para dejar pasar el aire en ralentí." />
+    <Param UID="TPS_POS2"
+           DispName="Posición 2 de mariposa"
+           Description="La posición 2 de las mariposas en la caja de mariposas.
+                        La ECU lo calcula del voltaje del sensor TPS 2.
+                        Cuando el manillar esta liberado la mariposa queda aprox 2% abierta para dejar pasar el aire en ralentí." />
+    <Param UID="TPS_VOLT"
+           DispName="Voltaje sensor TPS"
+           Description="Voltaje (0V a 5V) del sensor de posición del acelerador (Throttle Position Sensor, TPS).
+                        Este parámetro lo utilizan las motos que tienen acelerador mecánico." />
+    <Param UID="TPS_VOLT1"
+           DispName="Voltaje sensor TPS 1"
+           Description="El acelerador eletrónico usa dos sensores (Throttle Position Sensor, TPS 1 and TPS 2) en la caja de mariposas.
+                        Estos son potenciometros conectados a distintos voltajes.
+                        La ECU valida la integridad de los dos voltajes redundantes y calcula la posición actual de las mariposas." />
+    <Param UID="TPS_VOLT2"
+           DispName="Voltaje sensor TPS 2"
+           Description="El acelerador eletrónico usa dos sensores (Throttle Position Sensor, TPS 1 and TPS 2) en la caja de mariposas.
+                        Estos son potenciometros conectados a distintos voltajes.
+                        La ECU valida la integridad de los dos voltajes redundantes y calcula la posición actual de las mariposas." />
+    <Param UID="TYPE_CODE"
+           DispName="Código de tipo"
+           Description="Otro código interno de Honda que probablemente contenga información sobre el país para el que está calibrada la ECU." />
+    <Param UID="UNK_ALTI"
+           DispName="Unknown Alt Corr"
+           Description="Se desconoce el significado de este parámetro de tabla 17.
+                        El scantool chino dice 'Correción de Altura', pero eso no tiene sentido en una ECU que no tiene sensor MAP ni BARO." />
+    <Param UID="UNK_RISE"
+           DispName="Unknown Rise"
+           Description="Se desconoce el significado de este parámetro.
+                        Este parámetro lo utiliza Africa Twin 1000." />
+    <Param UID="UNK_SMALL"
+           DispName="Unknown Small"
+           Description="Se desconoce el significado de este parámetro.
+                        Este parámetro lo utiliza la CBR 600 RR." />
+    <Param UID="UNK_TABLE_15"
+           DispName="Unknown Table 15"
+           Description="The meaning of this parameter is unknown.
+                        This parameter is used by CB 250 F." />
+    <Param UID="VEH_SPEED"
+           DispName="Velocidad del vehículo"
+           Description="La velocidad actual del vehículo.
+                        Este parámetro sólo está disponible si la moto dispone de sensor de velocidad del vehículo.
+                        La mayoría de los scooters baratos no tienen sensor de velocidad del vehículo." />
+  </Parameters>
+</TranslateEcu>

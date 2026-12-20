@@ -1,0 +1,1028 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Autodetect (all OBD2 compliant ECU's)">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <CanBus>
+        <Settings Protocol="Auto" Baudrate="500000" Id29Bit="false" Tx8Byte="true" >
+            Protocol = "Iso15765" or "CanRaw".
+            Baudrate = most ECU's use 500000 or 250000 baud
+                       NOTE: The baudrate must be entered precisely with all digits, not rounded.
+            Id29Bit  = true: use 29 bit ID, false: use 11 bit ID
+            Tx8Byte  = true: CanRaw protocol: All packets sent by the adapter are padded to 8 bytes.
+                       NOTE: For Iso15765 protocol all packets are always padded to 8 bytes.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries ISO 15765 with 11 / 29 bit and 250 / 500 kbaud.
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Id11Bit CmdID="0x7E0" RespID="0x7E8" RespFilter="0x7E8" RespMask="0x7F8">
+            CmdID    = The ID on which the ECU listens for commands. (mostly 7E0 ... 7E7 for ISO 15765)
+            RespID   = The ID on which the ECU sends responses.      (mostly 7E8 ... 7EF for ISO 15765)
+
+            RespFilter and RespMask define the ID range on which HUD ECU Hacker receives the ECU response.
+                       To understand the filters read the Help file.
+                       NOTE: Filter and Mask are only used for CanRaw protocol.
+
+            Protocol = "Auto": The above settings are ignored and HUD ECU Hacker sends a request
+                       to the OBD2 broadcast ID: 7DF (functional ID).
+                       RespId is taken from the first response which is received by the adapter.
+                       CmdId  is RespID minus 8.
+        </Id11Bit>
+        <Id29Bit CmdID="0x18DA11F1" RespID="0x18DAF111"  RespFilter="0x18DAF100" RespMask="0x1FFFFF00">
+            CmdID    = The ID on which the ECU listens for commands. (mostly 18DAxxF1, for xx insert the ECU address!)
+            RespID   = The ID on which the ECU sends responses.      (mostly 18DAF1xx, for xx insert the ECU address!)
+                       NOTE: RespID is only used for Iso15765 protocol.
+
+            RespFilter and RespMask define the ID range on which HUD ECU Hacker receives the ECU response.
+                       To understand the filters read the Help file.
+                       NOTE: Filter and Mask are only used for CanRaw protocol.
+
+            Protocol = "Auto": The above settings are ignored and HUD ECU Hacker sends a request
+                       to the OBD2 broadcast ID: 18DB33F1 (functional ID).
+                       RespId is taken from the first response which is received on CAN bus.
+                       CmdId  is RespID where xx and F1 are swapped.
+        </Id29Bit>
+    </CanBus>
+    <KLine>
+        <Settings Protocol="Auto" BusInit="Fast" Baudrate="10400">
+            Protocol = "Iso9141", "Iso14230", "Kw1281" or "Honda".
+            Baudrate = most ECUs use 10400 or 9600 baud.
+            BusInit  = "None", "Fast", "FiveBaud" or "Honda" for the type of bus initialization.
+                       For a K-Line (VAG) adapter you can additionally chose between FastInit mode 1 and 2 in window 'Configure Adapter'.
+                       Some USB-RS232 adapter chips only work with mode 1 or mode 2. The timing with FastInit mode 2 is more precise.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries multiple combinations of ISO protocols, bus init modes, baudrates
+                       and physical / functional addresses until the ECU responds. (See Trace for details)
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Address ECU="0x11" Tester="0xF1" FiveBaud="0x33">
+            ECU      = This is the physical address on which the ECU listens. It is mostly between 0x10 and 0x17 for engine controllers.
+                       Set ECU address 0x33 to use functional addressing.
+                       The ECU address is not used with the ISO 9141, Kw1281 and Honda protocol.
+            Tester   = This is the address of the tester (HUD ECU Hacker)
+                       The tester address is not used with the Kw1281 and Honda protocol.
+            FiveBaud = This address is sent with 5 baud to the ECU if BusInit = "FiveBaud" is selected.
+                       The 5-Baud address is ignored by chinese ELM327 fake clones.
+        </Address>
+        <TimingHUD DelayP3="30" DelayP4="5">
+            DelayP3 instructs HUD ECU Hacker to make a pause after receiving an ECU response, before sending the next command.
+                    This is only needed for slow ECU's if you see multiple Timeout errors. (ISO 9141 and ISO 14239 recommend 50 ms)
+            DelayP4 instructs HUD ECU Hacker to make a pause after EACH byte that is sent to the ECU !
+                    This makes data transfer very slow. But some ECU's (e.g. Bosch) require it. (ISO 9141 and ISO 14239 recommend 5 ms)
+            You can test if your ECU needs these delays by settings a value to zero and checking if errors appear in the trace pane.
+        </TimingHUD>
+    </KLine>
+    <Main>
+        <VerifyParams>
+            <!--
+                The ISO protocols do not define a unique rule how the ECU responds a command.
+                The first data byte (service) of the command is always OR-ed with 0x40 and sent back in the response.
+                But how many of the following data bytes of the command are sent back in the response depends on the command.
+                Example: Command = 21 01, Response = 61 01 XX YY, so HUD ECU Hacker must verify one additional data byte after the service byte 21.
+                The service byte and the additional verified bytes are removed from the response.
+                If a command is missing in this section HUD ECU Hacker will only verify the service byte. (Default is Verify="1")
+            -->
+            <Command Service="01" Verify="2">OBD2 Service 01: Show current data</Command>
+            <Command Service="02" Verify="3">OBD2 Service 02: Show freeze frame data</Command>
+            <Command Service="05" Verify="3">OBD2 Service 05: Test results, oxygen sensor monitoring</Command>
+            <Command Service="09" Verify="2">OBD2 Service 09: Request vehicle information</Command>
+        </VerifyParams>
+        <!-- These enumerations are used in <RxParam Type="Enum"> -->
+        <Enums>
+            <!-- See https://en.wikipedia.org/wiki/OBD-II_PIDs#Service_01_PID_1C -->
+            <Enum Name="ObdCompliance">
+                <Item Value="1"  Display="CARB"                Comment="OBD-II as defined by the CARB" />
+                <Item Value="2"  Display="EPA"                 Comment="OBD as defined by the EPA" />
+                <Item Value="3"  Display="OBD + OBD 2"         Comment="OBD and OBD-II" />
+                <Item Value="4"  Display="OBD 1"               Comment="OBD-I" />
+                <Item Value="5"  Display="Not Compliant"       Comment="Not OBD compliant" />
+                <Item Value="6"  Display="EOBD"                Comment="EOBD (Europe)" />
+                <Item Value="7"  Display="EOBD + OBD 2"        Comment="EOBD (Europe) and OBD-II" />
+                <Item Value="8"  Display="EOBD + OBD"          Comment="EOBD (Europe) and OBD" />
+                <Item Value="9"  Display="EOBD + OBD + OBD 2"  Comment="EOBD (Europe), OBD and OBD II" />
+                <Item Value="10" Display="JOBD"                Comment="JOBD (Japan)" />
+                <Item Value="11" Display="JOBD + OBD 2"        Comment="JOBD (Japan) and OBD II" />
+                <Item Value="12" Display="JOBD + EOBD"         Comment="JOBD (Japan) and EOBD (Europe)" />
+                <Item Value="13" Display="JOBD + EOBD + OBD 2" Comment="JOBD (Japan), EOBD (Europe), and OBD II" />
+                <Item Value="17" Display="EMD"                 Comment="Engine Manufacturer Diagnostics (EMD)" />
+                <Item Value="18" Display="EMD enhanced"        Comment="Engine Manufacturer Diagnostics Enhanced (EMD+)" />
+                <Item Value="19" Display="HD OBD C"            Comment="Heavy Duty On-Board Diagnostics (Child/Partial) (HD OBD-C)" />
+                <Item Value="20" Display="HD OBD"              Comment="Heavy Duty On-Board Diagnostics (HD OBD)" />
+                <Item Value="21" Display="WWH OBD"             Comment="World Wide Harmonized OBD (WWH OBD)" />
+                <Item Value="23" Display="HD EOBD 1"           Comment="Heavy Duty Euro OBD Stage I without NOx control (HD EOBD-I)" />
+                <Item Value="24" Display="HD EOBD 1 N"         Comment="Heavy Duty Euro OBD Stage I with NOx control (HD EOBD-I N)" />
+                <Item Value="25" Display="HD EOBD 2"           Comment="Heavy Duty Euro OBD Stage II without NOx control (HD EOBD-II)" />
+                <Item Value="26" Display="HD EOBD 2 N"         Comment="Heavy Duty Euro OBD Stage II with NOx control (HD EOBD-II N)" />
+                <Item Value="28" Display="OBD Brasil 1"        Comment="Brazil OBD Phase 1 (OBDBr-1)" />
+                <Item Value="29" Display="OBD Brasil 2"        Comment="Brazil OBD Phase 2 (OBDBr-2)" />
+                <Item Value="30" Display="KOBD"                Comment="Korean OBD (KOBD)" />
+                <Item Value="31" Display="India OBD 1"         Comment="India OBD I (IOBD I)" />
+                <Item Value="32" Display="India OBD 2"         Comment="India OBD II (IOBD II)" />
+                <Item Value="33" Display="HD EOBD 4"           Comment="Heavy Duty Euro OBD Stage VI (HD EOBD-IV)" />
+            </Enum>
+            <Enum Name="EmissionReq">
+                <Item Value="0x0E" Display="EURO IV (B1)" />
+                <Item Value="0x0F" Display="EURO V (B2)" />
+                <Item Value="0x10" Display="EURO EEV (C)" />
+            </Enum>
+            <Enum Name="FuelSystemStatus">
+                <Item Value="0"  Display="Unavailable" />
+                <Item Value="1"  Display="Open (not ready)" />
+                <Item Value="2"  Display="Closed (OK)" />
+                <Item Value="4"  Display="Open (conditions)" />
+                <Item Value="8"  Display="Open (failure)" />
+                <Item Value="16" Display="Closed (with fault)" />
+            </Enum>
+            <Enum Name="AirStatus">
+                <Item Value="0"  Display="Invalid" />
+                <Item Value="1"  Display="Upstream Catalyt" />
+                <Item Value="2"  Display="Downstream Catalyt" />
+                <Item Value="4"  Display="Atmosph / off" />
+                <Item Value="8"  Display="Pump commanded" />
+            </Enum>
+            <Enum Name="FuelType">
+                <Item Value="0"  Display="Unavailable" />
+                <Item Value="1"  Display="Gasoline" />
+                <Item Value="2"  Display="Methanol" />
+                <Item Value="3"  Display="Ethanol" />
+                <Item Value="4"  Display="Diesel" />
+                <Item Value="5"  Display="LPG" />
+                <Item Value="6"  Display="CNG" />
+                <Item Value="7"  Display="Propane" />
+                <Item Value="8"  Display="Electric" />
+                <Item Value="9"  Display="Bifuel Gasoline" />
+                <Item Value="10" Display="Bifuel Methanol" />
+                <Item Value="11" Display="Bifuel Ethanol" />
+                <Item Value="12" Display="Bifuel LPG" />
+                <Item Value="13" Display="Bifuel CNG" />
+                <Item Value="14" Display="Bifuel Propane" />
+                <Item Value="15" Display="Bifuel Electric" />
+                <Item Value="16" Display="Bifuel Elec + Combustion" />
+                <Item Value="17" Display="Hybrid Gasoline" />
+                <Item Value="18" Display="Hybrid Ethanol" />
+                <Item Value="19" Display="Hybrid Diesel" />
+                <Item Value="20" Display="Hybrid Electric" />
+                <Item Value="21" Display="Hybrid Elec + Combustion" />
+                <Item Value="22" Display="Hybrid Regenerative" />
+                <Item Value="23" Display="Bifuel Diesel" />
+            </Enum>
+            <!-- FaultCodes see Translation\English.xml -->
+        </Enums>
+        <Lookups>
+            <!-- These are used for non-linear relations where a formula does not exist -->
+        </Lookups>
+        <Vendor>
+            <!-- Read the vehicle voltage measured by an Elm327, ObdLink or J2534 adapter. -->
+            <Command Read="AdaptVolt">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" V" UID="ADAPT_VOLT" Formula="$Val/2048" Digits="2" />
+            </Command>
+        </Vendor>
+        <OBD2>
+            <!-- Command 01 00 is executed by HUD ECU Hacker internally -->
+            <Command TxBytes="01 01" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitFlags" UID="DTC_STATUS">
+                    <Bit7 UID="MILSTATUS" />
+                </RxParam>
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" UID="DTC_COUNT" Formula="and($Val, 0x7F)" >
+                    Bits 0...6 of the first byte contain the count of confirmed DTCs
+                    Bit  7     of the first byte is the status of the MIL lamp
+                    Some ECUs respond this command only with 1 byte, others send 4 bytes.
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 02" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="FaultFrez" UID="FREEZE_DTC" />
+            </Command>
+            <Command TxBytes="01 03" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum">
+                    <Enum UID="FUEL_STATUS1" Name="FuelSystemStatus" />
+                </RxParam>
+                <RxParam ByteOffset="1" ByteCount="1" Type="Enum">
+                    <Enum UID="FUEL_STATUS2" Name="FuelSystemStatus" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 04" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="LOAD_PCT" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 05" RxPacketSize="1">
+              <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Formula="$Val-40" Unit=" °C" UID="COOL_TEMP" />
+            </Command>
+            <Command TxBytes="01 06" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT_BANK1" Formula="$Val/1.28 - 100" Digits="1" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT_BANK3" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 07" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT_BANK1" Formula="$Val/1.28 - 100" Digits="1" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT_BANK3" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 08" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT_BANK2" Formula="$Val/1.28 - 100" Digits="1" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT_BANK4" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 09" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT_BANK2" Formula="$Val/1.28 - 100" Digits="1" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT_BANK4" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 0A" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" kPa" UID="FUEL_PRESS_A" Formula="$Val * 3" />
+            </Command>
+            <Command TxBytes="01 0B" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" kPa" UID="MAP" Formula="$Val * $F_MAP" />
+            </Command>
+            <Command TxBytes="01 0C" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" rpm" UID="RPM" Formula="$Val/4" />
+            </Command>
+            <Command TxBytes="01 0D" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" km/h" UID="SPEED" />
+            </Command>
+            <Command TxBytes="01 0E" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" °CA" UID="SPARK_ADV" Formula="$Val/2 - 64" Digits="1" />
+            </Command>
+            <Command TxBytes="01 0F" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" °C" UID="IAT" Formula="$Val - 40" />
+            </Command>
+            <Command TxBytes="01 10" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" g/s" UID="MAF" Formula="$Val/100" Digits="2" />
+            </Command>
+            <Command TxBytes="01 11" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_ABS" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 12" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum">
+                    <Enum UID="AIR_STATUS" Name="AirStatus" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 13" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitChars"  UID="O2_AVAIL_13"  Chars="1,2,3,4,5,6,7,8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_11" Enable="O2_V_1,O2_V_2,O2_V_3,O2_V_4,O2_V_5,O2_V_6,O2_V_7,O2_V_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_12" Enable="O2_S_1,O2_S_2,O2_S_3,O2_S_4,O2_S_5,O2_S_6,O2_S_7,O2_S_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_13" Enable="O2A_L_1,O2A_L_2,O2A_L_3,O2A_L_4,O2A_L_5,O2A_L_6,O2A_L_7,O2A_L_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_14" Enable="O2A_V_1,O2A_V_2,O2A_V_3,O2A_V_4,O2A_V_5,O2A_V_6,O2A_V_7,O2A_V_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_15" Enable="O2B_L_1,O2B_L_2,O2B_L_3,O2B_L_4,O2B_L_5,O2B_L_6,O2B_L_7,O2B_L_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_16" Enable="O2B_C_1,O2B_C_2,O2B_C_3,O2B_C_4,O2B_C_5,O2B_C_6,O2B_C_7,O2B_C_8" />
+            </Command>
+            <Command TxBytes="01 14" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_1" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_1" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 15" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_2" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_2" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 16" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_3" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_3" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 17" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_4" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_4" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 18" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_5" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_5" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 19" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_6" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_6" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 1A" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_7" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_7" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 1B" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" mV" UID="O2_V_8" Formula="$Val*5" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %"  UID="O2_S_8" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <Command TxBytes="01 1C" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum">
+                    <Enum UID="OBD_STD" Name="ObdCompliance" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 1D" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitChars"  UID="O2_AVAIL_1D"  Chars="1,2,3,4,5,6,7,8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_21" Enable="O2_V_1,O2_V_2,O2_V_3,O2_V_4,O2_V_5,O2_V_6,O2_V_7,O2_V_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_22" Enable="O2_S_1,O2_S_2,O2_S_3,O2_S_4,O2_S_5,O2_S_6,O2_S_7,O2_S_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_23" Enable="O2A_L_1,O2A_L_2,O2A_L_3,O2A_L_4,O2A_L_5,O2A_L_6,O2A_L_7,O2A_L_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_24" Enable="O2A_V_1,O2A_V_2,O2A_V_3,O2A_V_4,O2A_V_5,O2A_V_6,O2A_V_7,O2A_V_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_25" Enable="O2B_L_1,O2B_L_2,O2B_L_3,O2B_L_4,O2B_L_5,O2B_L_6,O2B_L_7,O2B_L_8" />
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="O2_ENABLE_26" Enable="O2B_C_1,O2B_C_2,O2B_C_3,O2B_C_4,O2B_C_5,O2B_C_6,O2B_C_7,O2B_C_8" />
+            </Command>
+            <Command TxBytes="01 1E" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitFlags" UID="AUX_INPUT">
+                    <Bit0 UID="PTOSTATUS" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 1F" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Time" UID="RUN_TIME" />
+            </Command>
+            <!-- Command 01 20 is executed by HUD ECU Hacker internally -->
+            <Command TxBytes="01 21" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" km" UID="MIL_DIST" />
+            </Command>
+            <Command TxBytes="01 22" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" kPa" UID="FUEL_PRESS_R" Digits="2" Formula="$Val * 0.079" />
+            </Command>
+            <Command TxBytes="01 23" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" kPa" UID="FUEL_PRESS_H1" Formula="$Val * 10" />
+            </Command>
+            <Command TxBytes="01 24" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_1" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_1" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 25" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_2" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_2" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 26" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_3" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_3" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 27" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_4" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_4" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 28" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_5" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_5" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 29" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_6" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_6" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 2A" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_7" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_7" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 2B" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""   UID="O2A_L_8" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" V" UID="O2A_V_8" Digits="3" Formula="$Val *$F_VOLT /8192" />
+            </Command>
+            <Command TxBytes="01 2C" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="EGR_CMD" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 2D" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="EGR_ERR" Digits="1" Formula="$Val/1.28 - 100" />
+            </Command>
+            <Command TxBytes="01 2E" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="EVAP_CMD" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 2F" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="FUEL_LEVEL" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 30" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" UID="CLR_WARM_UPS" />
+            </Command>
+            <Command TxBytes="01 31" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" km" UID="CLR_DIST" />
+            </Command>
+            <Command TxBytes="01 32" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Signed" Unit=" Pa" UID="EVAP_PRESS_LO" Digits="2" Formula="$Val/4" />
+            </Command>
+            <Command TxBytes="01 33" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" kPa" UID="BARO" />
+                <RxParam Type="Calculated" UID="ALTITUDE" Formula ="CalcAltitude($BARO, $IAT)" Unit=" m" >
+                    HUD ECU Hacker calculates the altitude above sea level from the atmospheric air pressure and the intake air temperature
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 34" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_1" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_1" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 35" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_2" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_2" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 36" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_3" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_3" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 37" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_4" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_4" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 38" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_5" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_5" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 39" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_6" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_6" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 3A" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_7" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_7" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 3B" RxPacketSize="4">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=""    UID="O2B_L_8" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+                <RxParam ByteOffset="2" ByteCount="2" Type="Unsigned" Unit=" mA" UID="O2B_C_8" Digits="2" Formula="($Val/256 -128) *$F_CURR" />
+            </Command>
+            <Command TxBytes="01 3C" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" °C" UID="CAT_11" Digits="1" Formula="$Val/10 - 40" />
+            </Command>
+            <Command TxBytes="01 3D" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" °C" UID="CAT_21" Digits="1" Formula="$Val/10 - 40" />
+            </Command>
+            <Command TxBytes="01 3E" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" °C" UID="CAT_12" Digits="1" Formula="$Val/10 - 40" />
+            </Command>
+            <Command TxBytes="01 3F" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" °C" UID="CAT_22" Digits="1" Formula="$Val/10 - 40" />
+            </Command>
+            <!-- Command 01 40 is executed by HUD ECU Hacker internally -->
+            <!-- Command 01 41 (Emission Monitoring) omitted -->
+            <Command TxBytes="01 42" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" V" UID="VPWR" Digits="3" Formula="$Val/1000" />
+            </Command>
+            <Command TxBytes="01 43" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" %" UID="LOAD_ABS" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 44" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" UID="AFR" Digits="3" Formula="$Val *$F_LAMBDA /32768" />
+            </Command>
+            <Command TxBytes="01 45" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_REL" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 46" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" °C" UID="AAT" Formula="$Val - 40" />
+            </Command>
+            <Command TxBytes="01 47" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_B" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 48" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_C" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 49" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_D" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 4A" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_E" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 4B" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="THROT_F" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 4C" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="TAC" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 4D" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Time" UID="MIL_TIME" Formula="$Val*60" />
+            </Command>
+            <Command TxBytes="01 4E" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Time" UID="CLR_TIME" Formula="$Val*60"/>
+            </Command>
+            <Command TxBytes="01 4F" RxPacketSize="Varying" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Variable" UID="F_LAMBDA" Default="1.0" Formula="($Val == 0) ? 1 : $Val/2" >
+                     The Lambda (of PID 24.., 34.., 44) has normally a range from 0 to 2.
+                     Scaling of $Val = 1 / bit
+                     $Val = 4 results in $F_LAMBDA = 2 which results in a range from 0 to 4.
+                </RxParam>
+                <RxParam ByteOffset="1" ByteCount="1" Type="Variable" UID="F_VOLT" Default="1.0" Formula="($Val == 0) ? 1 : $Val/8">
+                     The Wide O2 Sensor Voltage (of PID 24..) has normally a range from 0V to 8V.
+                     Scaling of $Val = 1 Volt / bit
+                     $Val = 16 results in $F_VOLT = 2 which results in a range from 0V to 16V.
+                </RxParam>
+                <RxParam ByteOffset="2" ByteCount="1" Type="Variable" UID="F_CURR" Default="1.0" Formula="($Val == 0) ? 1 : $Val/128">
+                     The Wide O2 Sensor Current (of PID 34..) has normally a range from -128 mA to +128 mA.
+                     Scaling of $Val = 1 mA / bit
+                     $Val = 64 results in $F_CURR = 0.5 which results in a range from -64 mA to +64 mA.
+                </RxParam>
+                <RxParam ByteOffset="3" ByteCount="1" Type="Variable" UID="F_MAP" Default="1.0" Formula="($Val == 0) ? 1 : $Val/25.5">
+                     The MAP (of PID 0B) has normally a range from 0 kPa to 255 kPa
+                     Scaling of $Val = 10 kPa / bit
+                     $Val = 77 results in $F_MAP = 3.0196 which results in a range from 0 kPa to 770 kPa.
+                </RxParam>
+            </Command>
+            <!-- Command 01 50 (Test Equipment) omitted -->
+            <Command TxBytes="01 51" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum">
+                    <Enum UID="FUEL_TYPE" Name="FuelType" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="01 52" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="ALC_PCT" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 53" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" kPa" UID="EVAP_PRESS_ABS" Digits="3" Formula="$Val/200" />
+            </Command>
+            <Command TxBytes="01 54" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Signed" Unit=" Pa" UID="EVAP_PRESS_HI" />
+            </Command>
+            <Command TxBytes="01 55" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT2_BANK1" Digits="1" Formula="$Val/1.28 - 100" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT2_BANK3" Digits="1" Formula="$Val/1.28 - 100" />
+            </Command>
+            <Command TxBytes="01 56" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT2_BANK1" Digits="1" Formula="$Val/1.28 - 100" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT2_BANK3" Digits="1" Formula="$Val/1.28 - 100" />
+            </Command>
+            <Command TxBytes="01 57" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT2_BANK2" Digits="1" Formula="$Val/1.28 - 100" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="STFT2_BANK4" Digits="1" Formula="$Val/1.28 - 100" />
+            </Command>
+            <Command TxBytes="01 58" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT2_BANK2" Digits="1" Formula="$Val/1.28 - 100" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Unit=" %" UID="LTFT2_BANK4" Digits="1" Formula="$Val/1.28 - 100" />
+            </Command>
+            <Command TxBytes="01 59" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" kPa" UID="FUEL_PRESS_H2" Formula="$Val * 10" />
+            </Command>
+            <Command TxBytes="01 5A" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="ACCEL" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 5B" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" %" UID="BATT_REMAIN" Digits="1" Formula="$Val/2.55" />
+            </Command>
+            <Command TxBytes="01 5C" RxPacketSize="1">
+              <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" °C" UID="OIL_TEMP" Formula="$Val-40" />
+            </Command>
+            <Command TxBytes="01 5D" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" °CA" UID="INJ_TIME" Formula="$Val/128 - 210" Digits="2" />
+            </Command>
+            <Command TxBytes="01 5E" RxPacketSize="2">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" L/h" UID="FUEL_CONSUM" Formula="$Val/20" Digits="2" />
+            </Command>
+            <Command TxBytes="01 5F" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum">
+                    <Enum UID="EMIS_REQ" Name="EmissionReq" />
+                </RxParam>
+            </Command>
+            <!-- Command 01 60 is executed by HUD ECU Hacker internally -->
+            <Command TxBytes="01 61" RxPacketSize="1">
+              <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_DEM" />
+            </Command>
+            <Command TxBytes="01 62" RxPacketSize="1">
+              <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_ACT" />
+            </Command>
+            <Command TxBytes="01 63" RxPacketSize="2" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" Unit=" Nm" UID="TORQ_REF" />
+            </Command>
+            <Command TxBytes="01 64" RxPacketSize="Varying" Read="Once">
+              <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_MAX1" />
+              <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_MAX2" />
+              <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_MAX3" />
+              <RxParam ByteOffset="3" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_MAX4" />
+              <RxParam ByteOffset="4" ByteCount="1" Type="Unsigned" Formula="$Val-125" Unit=" %" UID="TORQ_MAX5" />
+            </Command>
+            <Command TxBytes="01 65" RxPacketSize="Varying">
+                <RxParam ByteOffset="1" ByteCount="1" Type="BitChars" UID="AUX_STATUS" Chars="P,A,M,G" />
+            </Command>
+            <Command TxBytes="01 66" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="MAF_ENABLE" Enable="MAF_A,MAF_B" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned"  UID="MAF_A" Formula="$Val/32" Unit=" g/s" Digits="2" />
+                <RxParam ByteOffset="3" ByteCount="2" Type="Unsigned"  UID="MAF_B" Formula="$Val/32" Unit=" g/s" Digits="2" />
+            </Command>
+            <Command TxBytes="01 67" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="ECT_ENABLE" Enable="ECT_1,ECT_2" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned"  UID="ECT_1" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned"  UID="ECT_2" Formula="$Val-40" Unit=" °C" />
+            </Command>
+            <Command TxBytes="01 68" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="IAT_ENABLE" Enable="IAT_11,IAT_12,IAT_13,IAT_21,IAT_22,IAT_23" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned"  UID="IAT_11" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned"  UID="IAT_12" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="3" ByteCount="1" Type="Unsigned"  UID="IAT_13" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="4" ByteCount="1" Type="Unsigned"  UID="IAT_21" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="5" ByteCount="1" Type="Unsigned"  UID="IAT_22" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="6" ByteCount="1" Type="Unsigned"  UID="IAT_23" Formula="$Val-40" Unit=" °C" />
+            </Command>
+            <Command TxBytes="01 69" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="EGR_ENABLE" Enable="EGR_T1,EGR_A1,EGR_E1,EGR_T2,EGR_A2,EGR_E2" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned"  UID="EGR_T1" Unit=" %" Formula="$Val/2.55"       Digits="1" />
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned"  UID="EGR_A1" Unit=" %" Formula="$Val/2.55"       Digits="1" />
+                <RxParam ByteOffset="3" ByteCount="1" Type="Unsigned"  UID="EGR_E1" Unit=" %" Formula="$Val/1.28 - 100" Digits="1" />
+                <RxParam ByteOffset="4" ByteCount="1" Type="Unsigned"  UID="EGR_T2" Unit=" %" Formula="$Val/2.55"       Digits="1" />
+                <RxParam ByteOffset="5" ByteCount="1" Type="Unsigned"  UID="EGR_A2" Unit=" %" Formula="$Val/2.55"       Digits="1" />
+                <RxParam ByteOffset="6" ByteCount="1" Type="Unsigned"  UID="EGR_E2" Unit=" %" Formula="$Val/1.28 - 100" Digits="1" />
+            </Command>
+            <!-- Command 01 6A (Diesel) omitted -->
+            <Command TxBytes="01 6B" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="EGT_ENABLE" Enable="EGT_11,EGT_12,EGT_21,EGT_22" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned"  UID="EGT_11" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned"  UID="EGT_12" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="3" ByteCount="1" Type="Unsigned"  UID="EGT_21" Formula="$Val-40" Unit=" °C" />
+                <RxParam ByteOffset="4" ByteCount="1" Type="Unsigned"  UID="EGT_22" Formula="$Val-40" Unit=" °C" />
+            </Command>
+            <Command TxBytes="01 6C" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="TAC_ENABLE" Enable="TAC_T1,TAC_R1,TAC_T2,TAC_R2" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="Unsigned"  UID="TAC_T1" Unit=" %" Formula="$Val/2.55" Digits="1" />
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned"  UID="TAC_R1" Unit=" %" Formula="$Val/2.55" Digits="1" />
+                <RxParam ByteOffset="3" ByteCount="1" Type="Unsigned"  UID="TAC_T2" Unit=" %" Formula="$Val/2.55" Digits="1" />
+                <RxParam ByteOffset="4" ByteCount="1" Type="Unsigned"  UID="TAC_R2" Unit=" %" Formula="$Val/2.55" Digits="1" />
+            </Command>
+            <Command TxBytes="01 6D" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="RAIL_ENABLE" Enable="RAIL_C1,RAIL_A1,RAIL_T1,RAIL_C2,RAIL_A2,RAIL_T2" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="RAIL_C1" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="RAIL_A1" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="5"  ByteCount="1" Type="Unsigned"  UID="RAIL_T1" Unit=" °C"  Formula="$Val-40" />
+                <RxParam ByteOffset="6"  ByteCount="2" Type="Unsigned"  UID="RAIL_C2" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned"  UID="RAIL_A2" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="10" ByteCount="1" Type="Unsigned"  UID="RAIL_T2" Unit=" °C"  Formula="$Val-40" />
+            </Command>
+            <Command TxBytes="01 6E" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="INJ_ENABLE" Enable="INJ_C1,INJ_A1,INJ_C2,INJ_A2" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="INJ_C1" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="INJ_A1" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned"  UID="INJ_C2" Unit=" kPa" Formula="$Val*10" />
+                <RxParam ByteOffset="7"  ByteCount="2" Type="Unsigned"  UID="INJ_A2" Unit=" kPa" Formula="$Val*10" />
+            </Command>
+            <!-- Command 01 6F (Turbocharger Pressure) omitted -->
+            <!-- Command 01 70 (Turbocharger / Supercharger Boost) omitted -->
+            <!-- Command 01 71 (Variable Geometry Turbocharger) omitted -->
+            <!-- Command 01 72 (Wastegate) omitted -->
+            <Command TxBytes="01 73" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="XPRES_ENABLE" Enable="XPRES_1,XPRES_2" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="XPRES_1" Unit=" kPa" Formula="$Val/100" Digits="1" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="XPRES_2" Unit=" kPa" Formula="$Val/100" Digits="1" />
+            </Command>
+            <!-- Command 01 74 (Turbocharger RPM) omitted -->
+            <!-- Command 01 75 (Turbocharger A Temperature) omitted -->
+            <!-- Command 01 76 (Turbocharger B Temperature) omitted -->
+            <!-- Command 01 77 (Charge Air Cooler) omitted -->
+            <Command TxBytes="01 78" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="XTEMP_ENABLE1" Enable="XTEMP_11,XTEMP_12,XTEMP_13,XTEMP_14" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="XTEMP_11" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="XTEMP_12" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned"  UID="XTEMP_13" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="7"  ByteCount="2" Type="Unsigned"  UID="XTEMP_14" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+            </Command>
+            <Command TxBytes="01 79" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="XTEMP_ENABLE2" Enable="XTEMP_21,XTEMP_22,XTEMP_23,XTEMP_24" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="XTEMP_21" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="XTEMP_22" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="5"  ByteCount="2" Type="Unsigned"  UID="XTEMP_23" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+                <RxParam ByteOffset="7"  ByteCount="2" Type="Unsigned"  UID="XTEMP_24" Unit=" °C" Digits="1" Formula="$Val/10 -40" />
+            </Command>
+            <!-- Command 01 7A (Diesel Particle Filter) omitted -->
+            <!-- Command 01 7B (Diesel Particle Filter) omitted -->
+            <!-- Command 01 7C (Diesel Particle Filter) omitted -->
+            <!-- Command 01 7D (NOx Control) omitted -->
+            <!-- Command 01 7E (PM NTE) omitted -->
+            <Command TxBytes="01 7F" RxPacketSize="Varying" ScanInterval="10000">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="TOT_ENABLE" Enable="TOT_RUN,TOT_IDLE,TOT_PTO" />
+                <RxParam ByteOffset="1"  ByteCount="4" Type="Time" UID="TOT_RUN" />
+                <RxParam ByteOffset="5"  ByteCount="4" Type="Time" UID="TOT_IDLE" />
+                <RxParam ByteOffset="9"  ByteCount="4" Type="Time" UID="TOT_PTO" />
+            </Command>
+            <!-- Command 01 80 is executed by HUD ECU Hacker internally -->
+            <!-- Command 01 81 (Emission Increasing Auxiliary Emission Control Device) omitted -->
+            <!-- Command 01 82 (Emission Increasing Auxiliary Emission Control Device) omitted -->
+            <Command TxBytes="01 83" RxPacketSize="Varying">
+                <RxParam ByteOffset="0"  ByteCount="1" Type="BitEnable" UID="NOX_ENABLE" Enable="NOX_1,NOX_2" />
+                <RxParam ByteOffset="1"  ByteCount="2" Type="Unsigned"  UID="NOX_1" Unit=" ppm" />
+                <RxParam ByteOffset="3"  ByteCount="2" Type="Unsigned"  UID="NOX_2" Unit=" ppm" />
+            </Command>
+            <Command TxBytes="01 84" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" Unit=" °C" UID="MAF_FACE" Formula="$Val - 40" />
+            </Command>
+            <!-- Command 01 85 (NOx control system) omitted -->
+            <!-- Command 01 86 (Particulate Matter (PM) sensor) omitted -->
+            <Command TxBytes="01 87" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitEnable" UID="MAP_ENABLE" Enable="MAP_A,MAP_B" />
+                <RxParam ByteOffset="1" ByteCount="2" Type="Unsigned"  UID="MAP_A" Formula="$Val/32" Unit=" kPa" Digits="2" />
+                <RxParam ByteOffset="3" ByteCount="2" Type="Unsigned"  UID="MAP_B" Formula="$Val/32" Unit=" kPa" Digits="2" />
+            </Command>
+            <!-- Command 01 A0 is executed by HUD ECU Hacker internally -->
+            <!-- Command 01 C0 is executed by HUD ECU Hacker internally -->
+            <!-- Command 01 E0 is executed by HUD ECU Hacker internally -->
+            <!-- ====================================================== -->
+            <Command TxBytes="03" RxPacketSize="MultiResp" ScanInterval="1000">
+                <RxParam Type="DtcCodes" UID="DTC_STORED">
+                    The OBD2 command for reading stored DTC codes.
+                </RxParam>
+            </Command>
+            <Command TxBytes="07" RxPacketSize="MultiResp" ScanInterval="1000">
+                <RxParam Type="DtcCodes" UID="DTC_PENDING">
+                    The OBD2 command for reading pending DTC codes.
+                </RxParam>
+            </Command>
+            <Command TxBytes="09 02" RxPacketSize="MultiCount" Read="Once">
+                <RxParam Type="MultiAscii" UID="VIN" />
+            </Command>
+            <Command TxBytes="09 04" RxPacketSize="MultiCount" Read="Once">
+                <RxParam Type="MultiAscii" UID="CAL_ID" StrFormat="$Str.TrimStart('0')" />
+            </Command>
+            <Command TxBytes="09 06" RxPacketSize="MultiCount" Read="Once">
+                <RxParam Type="MultiHex" UID="CVN" StrFormat="$Str.TrimStart('0')" />
+            </Command>
+            <Command TxBytes="09 0A" RxPacketSize="MultiCount" Read="Once">
+                <RxParam Type="MultiAscii" UID="ECU_NAME" />
+            </Command>
+        </OBD2>
+    </Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Closed Loop" Left="815" Top="5" Witdh="Small">
+            <Param UID="FUEL_STATUS1" />
+            <Param UID="FUEL_STATUS2" />
+            <Param UID="STFT_BANK1" />
+            <Param UID="STFT_BANK2" />
+            <Param UID="STFT_BANK3" />
+            <Param UID="STFT_BANK4" />
+            <Param UID="LTFT_BANK1" />
+            <Param UID="LTFT_BANK2" />
+            <Param UID="LTFT_BANK3" />
+            <Param UID="LTFT_BANK4" />
+            <Param UID="STFT2_BANK1" />
+            <Param UID="STFT2_BANK2" />
+            <Param UID="STFT2_BANK3" />
+            <Param UID="STFT2_BANK4" />
+            <Param UID="LTFT2_BANK1" />
+            <Param UID="LTFT2_BANK2" />
+            <Param UID="LTFT2_BANK3" />
+            <Param UID="LTFT2_BANK4" />
+        </Group>
+        <Group Title="Data Type" Left="5" Top="5" Witdh="Small">
+            <Param UID="FREEZE_FRAME" />
+        </Group>
+        <Group Title="Emissions" Left="1355" Top="5" Witdh="Small">
+            <Param UID="EGR_CMD" />
+            <Param UID="EGR_ERR" />
+            <Param UID="EGR_T1" />
+            <Param UID="EGR_A1" />
+            <Param UID="EGR_E1" />
+            <Param UID="EGR_T2" />
+            <Param UID="EGR_A2" />
+            <Param UID="EGR_E2" />
+            <Param UID="EGT_11" />
+            <Param UID="EGT_12" />
+            <Param UID="EGT_21" />
+            <Param UID="EGT_22" />
+            <Param UID="EVAP_CMD" />
+            <Param UID="EVAP_PRESS_ABS" />
+            <Param UID="EVAP_PRESS_HI" />
+            <Param UID="EVAP_PRESS_LO" />
+        </Group>
+        <Group Title="Engine" Left="275" Top="5" Witdh="Small">
+            <Param UID="RPM" />
+            <Param UID="RUN_TIME" />
+            <Param UID="LOAD_PCT" />
+            <Param UID="LOAD_ABS" />
+            <Param UID="TORQ_DEM" />
+            <Param UID="TORQ_ACT" />
+            <Param UID="SPARK_ADV" />
+            <Param UID="AFR" />
+            <Param UID="AIR_STATUS" />
+        </Group>
+        <Group Title="Fault Codes" Left="5" Top="48" Witdh="Small">
+            <Param UID="DTC_MUXER" />
+            <Param UID="DTC_COUNT" />
+            <Param UID="MILSTATUS" Color="Red" />
+            <Param UID="FREEZE_DTC" />
+            <Param UID="MIL_TIME" />
+            <Param UID="MIL_DIST" />
+            <Param UID="CLR_TIME" />
+            <Param UID="CLR_DIST" />
+            <Param UID="CLR_WARM_UPS" />
+        </Group>
+        <Group Title="Fuel" Left="275" Top="413" Witdh="Small">
+            <Param UID="FUEL_PRESS_A" />
+            <Param UID="FUEL_PRESS_R" />
+            <Param UID="FUEL_PRESS_H1" />
+            <Param UID="FUEL_PRESS_H2" />
+            <Param UID="RAIL_C1" />
+            <Param UID="RAIL_A1" />
+            <Param UID="RAIL_T1" />
+            <Param UID="RAIL_C2" />
+            <Param UID="RAIL_A2" />
+            <Param UID="RAIL_T2" />
+            <Param UID="INJ_TIME" />
+            <Param UID="INJ_C1" />
+            <Param UID="INJ_A1" />
+            <Param UID="INJ_C2" />
+            <Param UID="INJ_A2" />
+        </Group>
+        <Group Title="Information" Left="5" Top="393" Witdh="Small">
+            <Param UID="OBD_STD" />
+            <Param UID="EMIS_REQ" />
+            <Param UID="ECU_NAME" />
+            <Param UID="CAL_ID" />
+            <Param UID="CVN" />
+            <Param UID="VIN" />
+            <Param UID="TOT_RUN" />
+            <Param UID="TOT_IDLE" />
+            <Param UID="TOT_PTO" />
+            <Param UID="TORQ_REF" />
+            <Param UID="TORQ_MAX1" />
+            <Param UID="TORQ_MAX2" />
+            <Param UID="TORQ_MAX3" />
+            <Param UID="TORQ_MAX4" />
+            <Param UID="TORQ_MAX5" />
+        </Group>
+        <Group Title="O2 Sensors" Left="815" Top="323" Witdh="Small">
+            <Param UID="O2_AVAIL_13" />
+            <Param UID="O2_AVAIL_1D" />
+            <Param UID="O2_V_1" />
+            <Param UID="O2_V_2" />
+            <Param UID="O2_V_3" />
+            <Param UID="O2_V_4" />
+            <Param UID="O2_V_5" />
+            <Param UID="O2_V_6" />
+            <Param UID="O2_V_7" />
+            <Param UID="O2_V_8" />
+            <Param UID="O2_S_1" />
+            <Param UID="O2_S_2" />
+            <Param UID="O2_S_3" />
+            <Param UID="O2_S_4" />
+            <Param UID="O2_S_5" />
+            <Param UID="O2_S_6" />
+            <Param UID="O2_S_7" />
+            <Param UID="O2_S_8" />
+        </Group>
+        <Group Title="Sensors" Left="545" Top="5" Witdh="Small">
+            <Param UID="VPWR" />
+            <Param UID="COOL_TEMP" />
+            <Param UID="OIL_TEMP" />
+            <Param UID="ECT_1" />
+            <Param UID="ECT_2" />
+            <Param UID="MAP" />
+            <Param UID="MAP_A" />
+            <Param UID="MAP_B" />
+            <Param UID="AAT" />
+            <Param UID="IAT" />
+            <Param UID="IAT_11" />
+            <Param UID="IAT_12" />
+            <Param UID="IAT_13" />
+            <Param UID="IAT_21" />
+            <Param UID="IAT_22" />
+            <Param UID="IAT_23" />
+            <Param UID="BARO" />
+            <Param UID="ALTITUDE" />
+            <Param UID="MAF" />
+            <Param UID="MAF_A" />
+            <Param UID="MAF_B" />
+            <Param UID="MAF_FACE" />
+            <Param UID="FUEL_LEVEL" />
+            <Param UID="ALC_PCT" />
+            <Param UID="XPRES_1" />
+            <Param UID="XPRES_2" />
+            <Param UID="XTEMP_11" />
+            <Param UID="XTEMP_12" />
+            <Param UID="XTEMP_13" />
+            <Param UID="XTEMP_14" />
+            <Param UID="XTEMP_21" />
+            <Param UID="XTEMP_22" />
+            <Param UID="XTEMP_23" />
+            <Param UID="XTEMP_24" />
+            <Param UID="CAT_11" />
+            <Param UID="CAT_12" />
+            <Param UID="CAT_21" />
+            <Param UID="CAT_22" />
+            <Param UID="NOX_1" />
+            <Param UID="NOX_2" />
+        </Group>
+        <Group Title="Throttle" Left="275" Top="178" Witdh="Small">
+            <Param UID="THROT_ABS" />
+            <Param UID="THROT_REL" />
+            <Param UID="THROT_B" />
+            <Param UID="THROT_C" />
+            <Param UID="TAC" />
+            <Param UID="TAC_T1" />
+            <Param UID="TAC_R1" />
+            <Param UID="TAC_T2" />
+            <Param UID="TAC_R2" />
+            <Param UID="ACCEL" />
+            <Param UID="THROT_D" />
+            <Param UID="THROT_E" />
+            <Param UID="THROT_F" />
+        </Group>
+        <Unused Left="815" Top="638" />
+        <Group Title="Vehicle" Left="5" Top="223" Witdh="Small">
+            <Param UID="ADAPT_VOLT" Color="Yellow" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Param UID="BATT_REMAIN" />
+            <Param UID="SPEED" />
+            <Param UID="FUEL_TYPE" />
+            <Param UID="FUEL_CONSUM" />
+            <Param UID="PTOSTATUS" Color="Blue" />
+            <Param UID="AUX_STATUS" />
+        </Group>
+        <Group Title="Wide Range O2 Sensors A" Left="1085" Top="5" Witdh="Small">
+            <Param UID="O2A_V_1" />
+            <Param UID="O2A_V_2" />
+            <Param UID="O2A_V_3" />
+            <Param UID="O2A_V_4" />
+            <Param UID="O2A_V_5" />
+            <Param UID="O2A_V_6" />
+            <Param UID="O2A_V_7" />
+            <Param UID="O2A_V_8" />
+            <Param UID="O2A_L_1" />
+            <Param UID="O2A_L_2" />
+            <Param UID="O2A_L_3" />
+            <Param UID="O2A_L_4" />
+            <Param UID="O2A_L_5" />
+            <Param UID="O2A_L_6" />
+            <Param UID="O2A_L_7" />
+            <Param UID="O2A_L_8" />
+        </Group>
+        <Group Title="Wide Range O2 Sensors B" Left="1085" Top="293" Witdh="Small">
+            <Param UID="O2B_C_1" />
+            <Param UID="O2B_C_2" />
+            <Param UID="O2B_C_3" />
+            <Param UID="O2B_C_4" />
+            <Param UID="O2B_C_5" />
+            <Param UID="O2B_C_6" />
+            <Param UID="O2B_C_7" />
+            <Param UID="O2B_C_8" />
+            <Param UID="O2B_L_1" />
+            <Param UID="O2B_L_2" />
+            <Param UID="O2B_L_3" />
+            <Param UID="O2B_L_4" />
+            <Param UID="O2B_L_5" />
+            <Param UID="O2B_L_6" />
+            <Param UID="O2B_L_7" />
+            <Param UID="O2B_L_8" />
+        </Group>
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+        <Preset Name="Main Parameters" Selected="THROT_ABS,THROT_REL,RPM,SPEED,LOAD_PCT,MAF,MAP,BARO,SPARK_ADV,O2_V_1,O2_V_2,IAT,COOL_TEMP,ADAPT_VOLT" />
+    </Graph>
+</Xml>

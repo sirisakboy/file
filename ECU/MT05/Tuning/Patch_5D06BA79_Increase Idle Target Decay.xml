@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" SourceFile="Regal Raptor 350 (2 cylinder).bin" SourceCRC="0xD345BA32" Locked="False" Calibration="HUDDECAY">
+  <Table Addr="0x61FC" Shift="1" Head="0" Data="2">gAI=</Table>
+</Xml>

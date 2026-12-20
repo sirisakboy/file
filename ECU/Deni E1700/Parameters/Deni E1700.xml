@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Deni E1700">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <CanBus>
+        <Settings Protocol="CanRaw" Baudrate="250000" Id29Bit="false" Tx8Byte="true" >
+            Protocol = "Iso15765" or "CanRaw".
+            Baudrate = most ECU's use 500000 or 250000 baud
+                       NOTE: The baudrate must be entered precisely with all digits, not rounded.
+            Id29Bit  = true: use 29 bit ID, false: use 11 bit ID
+            Tx8Byte  = true: CanRaw protocol: All packets sent by the adapter are padded to 8 bytes.
+                       NOTE: For Iso15765 protocol all packets are always padded to 8 bytes.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries ISO 15765 with 11 / 29 bit and 250 / 500 kbaud.
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Id11Bit CmdID="0x101" RespID="0x102" RespFilter="0x100" RespMask="0x7E0">
+            CmdID    = The ID on which the ECU listens for commands. (mostly 7E0 ... 7E7 for ISO 15765)
+            RespID   = The ID on which the ECU sends responses.      (mostly 7E8 ... 7EF for ISO 15765)
+
+            RespFilter and RespMask define the ID range on which HUD ECU Hacker receives the ECU response.
+                       To understand the filters read the Help file.
+                       NOTE: Filter and Mask are only used for CanRaw protocol.
+
+            Protocol = "Auto": The above settings are ignored and HUD ECU Hacker sends a request
+                       to the OBD2 broadcast ID: 7DF (functional ID).
+                       RespId is taken from the first response which is received by the adapter.
+                       CmdId  is RespID minus 8.
+        </Id11Bit>
+    </CanBus>
+    <Main Encrypted="true" ShowUnknown="false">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</Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Air" Left="545" Top="5" Witdh="Small">
+            <Param UID="AFR" />
+            <Param UID="IAT" />
+            <Param UID="IAT_VOLT" />
+            <Param UID="BARO" />
+            <Param UID="MAP" />
+            <Param UID="REAL_PRESS" />
+            <Param UID="ALTITUDE" />
+            <Separator />
+            <Param UID="IACV_POS" />
+            <Param UID="IACV_FOLL_STEP" />
+            <Param UID="IACV_LEARN_ALLOW" />
+            <Param UID="IACV_LEARN" />
+        </Group>
+        <Group Title="Closed Loop" Left="275" Top="225" Witdh="Small">
+            <Param UID="BIT_CL_ALLOW" Color="Blue" />
+            <Param UID="BIT_CL_ENABLE" Color="Blue" />
+            <Param UID="IDLE_CL_CORR" />
+            <Param UID="DRIVE_CL_CORR" />
+            <Param UID="O2_VOLT" Color="Cyan" Flags="7" MinValue="0.000" MaxValue="1025.000" />
+            <Param UID="BIT_LEARN_ALLOW" Color="Blue" />
+            <Param UID="FUEL_LEARN_IDLE" />
+            <Param UID="FUEL_LEARN_DRIVE" />
+            <Separator />
+            <Param UID="LOAD_ENR_FACT" />
+            <Param UID="BIT_JUDGE_CYL" Color="Blue" />
+            <Param UID="BIT_NUM_TEETH" Color="Blue" />
+        </Group>
+        <Group Title="Engine" Left="275" Top="5" Witdh="Small">
+            <Param UID="WORK_COND" />
+            <Param UID="BIT_ENG_IDLE" Color="Blue" />
+            <Param UID="BIT_ENG_DRIVING" Color="Blue" />
+            <Param UID="RPM" Color="Magenta" Flags="5" MaxValue="12000.000" />
+            <Param UID="BIT_ACCEL" Color="Blue" />
+            <Param UID="BIT_DECEL" Color="Blue" />
+            <Param UID="COOL_TEMP" Color="Yellow" Flags="31" MinValue="0.000" MaxValue="100.000" AlarmBelow="0.000" AlarmAbove="90.000" />
+            <Param UID="COOL_TEMP_VOLT" />
+        </Group>
+        <Group Title="Fuel" Left="545" Top="225" Witdh="Small">
+            <Param UID="FPULSEW" Color="Orange" Flags="5" MaxValue="30.000" />
+            <Param UID="BIT_ASYNC_INJ" Color="Blue" />
+            <Param UID="FPULSE_ASYNC" />
+            <Param UID="ACCEL_ASYNC_FUEL" />
+            <Param UID="ACCEL_SYNC_FUEL" />
+            <Param UID="DECEL_SYNC_FUEL" />
+            <Param UID="DECEL_FUEL_CUT" />
+            <Param UID="WARM_ENR_FACT" />
+            <Param UID="BIT_PRE_INJ" Color="Blue" />
+        </Group>
+        <Group Title="Main" Left="5" Top="5" Witdh="Small">
+            <Param UID="BIT_MIL" Color="Red" />
+            <Param UID="DTC_MUXER" />
+            <Separator />
+            <Param UID="VBAT" Color="Blue" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Separator />
+            <Param UID="TPS" Color="Blue" Flags="5" MaxValue="100.000" />
+            <Param UID="TPS_VOLT" />
+            <Param UID="THROT_OPEN_CHANGE" />
+            <Param UID="BIT_THROT_HIGH" Color="Blue" />
+            <Separator />
+            <Param UID="NEUTRAL_SW" Color="Blue" />
+            <Param UID="ROLL" />
+            <Separator />
+            <Param UID="CAT_PROT_FACT" />
+            <Param UID="CAT_DELAY" />
+            <Separator />
+            <Param UID="ECU_MODEL" />
+            <Param UID="MANU_DATE" />
+            <Param UID="HARD_VER" />
+            <Param UID="SOFT_VER" />
+            <Param UID="CAL_VER" />
+            <Param UID="SERIAL" />
+        </Group>
+        <Group Title="Spark" Left="545" Top="425" Witdh="Small">
+            <Param UID="SPDWELL" />
+            <Param UID="SPRKADV" />
+        </Group>
+        <Group Title="Unknown" Left="815" Top="5" Witdh="Small">
+            <Param UID="TPS_UNK_2" />
+            <Param UID="TPS_UNK_3" />
+            <Param UID="BIT_UNKNOWN_1" Color="Blue" />
+            <Param UID="BIT_UNKNOWN_5" Color="Blue" />
+            <Param UID="BIT_UNKNOWN_6" Color="Blue" />
+            <Param UID="BIT_UNKNOWN_7" Color="Blue" />
+            <Param UID="BIT_UNKNOWN_8" Color="Blue" />
+        </Group>
+        <Unused Left="815" Top="155" />
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+        <Preset Name="Main" Selected="TPS,THROT_OPEN_CHANGE,BIT_ACCEL,BIT_DECEL,RPM,IACV_POS,COOL_TEMP,DTC_MUXER" />
+    </Graph>
+</Xml>

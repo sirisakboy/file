@@ -1,0 +1,602 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Aria" />
+    <Group English="Closed Loop"
+           Translate="Ciclo Chiuso" />
+    <Group English="Cylinder 1"
+           Translate="Cilindro 1" />
+    <Group English="Cylinder 2"
+           Translate="Cilindro 2" />
+    <Group English="ECU Info"
+           Translate="Informazioni ECU" />
+    <Group English="Fuel"
+           Translate="Carburante" />
+    <Group English="Main"
+           Translate="Principale" />
+    <Group English="OBD 2"
+           Translate="" />
+    <Group English="Sensors"
+           Translate="Sensori" />
+    <Group English="Spark"
+           Translate="Scintilla" />
+    <Group English="Statistic"
+           Translate="Statistiche" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="Tensione riscaldatore sensore O2 (lambda) cilindro 1 troppo bassa." />
+    <Enum Value="0x0032" Display="Tensione riscaldatore sensore O2 (lambda) cilindro 1 troppo alta." />
+    <Enum Value="0x0037" Display="Tensione riscaldatore sensore O2 (lambda) cilindro 2 troppo bassa." />
+    <Enum Value="0x0038" Display="Tensione riscaldatore sensore O2 (lambda) cilindro 2 troppo alta." />
+    <Enum Value="0x0061" Display="Fine della trasmissione del codice di guasto (o nessun DTC presente)." />
+    <Enum Value="0x0107" Display="Tensione sensore pressione/temperatura aria collettore (MAP) troppo bassa." />
+    <Enum Value="0x0108" Display="Tensione sensore pressione/temperatura aria collettore (MAP) troppo alta." />
+    <Enum Value="0x0112" Display="Tensione sensore pressione/temperatura aria collettore (MAP) troppo bassa." />
+    <Enum Value="0x0113" Display="Tensione sensore pressione/temperatura aria collettore (MAP) troppo alta." />
+    <Enum Value="0x0117" Display="Tensione sensore temperatura liquido di raffreddamento/olio troppo bassa. Il motivo potrebbe essere una mancanza di liquido di raffreddamento." />
+    <Enum Value="0x0118" Display="Tensione sensore temperatura liquido di raffreddamento/olio troppo alta." />
+    <Enum Value="0x0122" Display="Tensione sensore posizione valvola a farfalla (TPS) troppo bassa." />
+    <Enum Value="0x0123" Display="Tensione sensore posizione valvola a farfalla (TPS) troppo alta." />
+    <Enum Value="0x0131" Display="Tensione sensore O2 (lambda) cilindro 1 troppo bassa." />
+    <Enum Value="0x0132" Display="Tensione sensore O2 (lambda) cilindro 1 troppo alta." />
+    <Enum Value="0x0137" Display="Tensione sensore O2 (lambda) cilindro 2 troppo bassa." />
+    <Enum Value="0x0138" Display="Tensione sensore O2 (lambda) cilindro 2 troppo alta." />
+    <Enum Value="0x0171" Display="Limite massimo di adattamento (Blocco apprendimento massimo) superato più volte." />
+    <Enum Value="0x0172" Display="Limite minimo di adattamento (Blocco apprendimento minimo) superato più volte." />
+    <Enum Value="0x0174" Display="Arricchimento di potenza (PE) Condizioni di carburazione magra sotto carico pesante." />
+    <Enum Value="0x0201" Display="Guasto iniettore cilindro 1." />
+    <Enum Value="0x0202" Display="Guasto iniettore cilindro 2." />
+    <Enum Value="0x0230" Display="Pompa carburante/blocco per sottotensione." />
+    <Enum Value="0x0231" Display="Pompa carburante/blocco per sottotensione." />
+    <Enum Value="0x0232" Display="Pompa carburante/blocco per sovratensione ." />
+    <Enum Value="0x0261" Display="Tensione iniettore 1 troppo bassa." />
+    <Enum Value="0x0262" Display="Tensione iniettore 1 troppo alta." />
+    <Enum Value="0x0264" Display="Tensione iniettore 2 troppo bassa." />
+    <Enum Value="0x0265" Display="Tensione iniettore 2 troppo alta." />
+    <Enum Value="0x0336" Display="Segnale del sensore di posizione dell'albero motore (CKP) disturbato (interferenza)." />
+    <Enum Value="0x0337" Display="Sensore di posizione dell'albero motore (CKP) nessun segnale." />
+    <Enum Value="0x0351" Display="Disfunzione bobina di accensione cilindro 1." />
+    <Enum Value="0x0352" Display="Disfunzione bobina di accensione cilindro 2." />
+    <Enum Value="0x0444" Display="Tensione valvola di spurgo canister ai carboni troppo bassa." />
+    <Enum Value="0x0445" Display="Tensione valvola di spurgo canister ai carboni troppo alta." />
+    <Enum Value="0x0458" Display="Tensione valvola di spurgo canister ai carboni troppo bassa." />
+    <Enum Value="0x0459" Display="Tensione svalvola di spurgo canister ai carboni troppo alta." />
+    <Enum Value="0x0500" Display="Nessun segnale dal sensore di velocità del veicolo." />
+    <Enum Value="0x0505" Display="Errore controllo del minimo. Questo può accadere se guidi in discesa con una marcia inserita." />
+    <Enum Value="0x0562" Display="Tensione della batteria (accensione) troppo bassa." />
+    <Enum Value="0x0563" Display="Tensione della batteria (accensione) troppo alta." />
+    <Enum Value="0x0601" Display="Errore checksum memoria flash." />
+    <Enum Value="0x0650" Display="Guasto spia malfunzionamento (EFI/MIL)." />
+    <Enum Value="0x0850" Display="Feedback dal sensore di posizione della marcia neutra e dall'interruttore della frizione mancanti per più di 20 volte all'accensione." />
+    <Enum Value="0x1500" Display="Sensore di ribaltamento attivato." />
+    <Enum Value="0x1693" Display="Tensione tachimetro troppo bassa." />
+    <Enum Value="0x1694" Display="Tensione tachimetro troppo alta." />
+    <Enum Value="0x2300" Display="Tensione bobina di accensione 1 troppo bassa." />
+    <Enum Value="0x2301" Display="Tensione bobina di accensione 1 troppo alta." />
+    <Enum Value="0x2303" Display="Tensione bobina di accensione 2 troppo bassa." />
+    <Enum Value="0x2304" Display="Tensione bobina di accensione 2 troppo alta." />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="AFFNLAFR"
+           DispName="Rapp aria-carb misurato"
+           Description="Input dai trim del carburante, sensore di ossigeno ecc.
+                        L'ECU cerca di farlo corrispondere all'obbiettivo del rapporto aria-carburante (AFR).
+                        Questo valore dovrebbe essere vicino all'obbiettivo del rapporto aria-carburante (AFR).
+                        Il perfetto rapporto stechiometrico aria-carburante (AFR) è 14,7:1" />
+    <Param UID="AFTAFR"
+           DispName="Obbiettivo rapp aria-carb"
+           Description="Rapporto aria-carburante (AFR) preimpostato per la condizione (Target AFR)
+                        Il rapporto stechiometrico aria-carburante (AFR) perfetto è 14,7:1" />
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="B_CATLOENB"
+           DispName="Spegnimento spia cat."
+           Description="Abilitazione logica catalizzatore spia-off" />
+    <Param UID="B_CYCSENBL"
+           DispName="Abilita CID MAP"
+           Description="Abilita l'identificazione del cilindro (CID) attraverso il sensore pressione/temperatura aria collettore (MAP).
+                        Quando la valvola di aspirazione si apre improvvisamente, il sensore pressione/temperatura aria collettore (MAP) rileva una forte caduta di pressione (circa 1 kPa).
+                        Questo consente di rilevare la posizione del cilindro (CID)." />
+    <Param UID="B_DFCOCMET"
+           DispName="DFCO raggiunto"
+           Description="Criteri di interruzione del carburante per la decelerazione soddisfatti" />
+    <Param UID="B_DFCOEENBL"
+           DispName="Disabilita DFCO"
+           Description="Taglio del carburante in decelerazione disabilitato" />
+    <Param UID="B_DFCOENBL"
+           DispName="DFCO abilitato"
+           Description="Taglio del carburante in decelerazione abilitato" />
+    <Param UID="B_DIAGSWTCH"
+           DispName="Modalità diagnostica"
+           Description="Questo mostra lo stato del pin J1-16 dell'ECU (low active) che abilita la modalità diagnostica.
+                        Leggi il file della guida per maggiori dettagli." />
+    <Param UID="B_ENGSTATE3"
+           DispName="Motore in funzione"
+           Description="Il motore è in funzione" />
+    <Param UID="B_FCLCEN1"
+           DispName="C/L abilitato Cil 1"
+           Description="Correzione a ciclo chiuso abilitata.
+                        Il sensore O2 (lambda) monitora il gas di scarico per regolare la miscela aria/carburante fornita al motore.
+                        Quando il motore è sotto carico elevato, il ciclo chiuso deve essere disattivato per consentire alla miscela aria/carburante di essere ricca." />
+    <Param UID="B_FCLCEN2"
+           DispName="C/L abilitato Cil 2"
+           Description="Correzione a ciclo chiuso abilitata. Il sensore O2 (lambda) monitora il gas di scarico per regolare la miscela aria/carburante fornita al motore.
+                        Quando il motore è sotto carico elevato, il ciclo chiuso deve essere disattivato per consentire alla miscela aria/carburante di essere ricca." />
+    <Param UID="B_FCLREST1"
+           DispName="C/L reset Cil 1"
+           Description="Reset dell'adattamento a ciclo chiuso. La ECU azzera l'assetto a lungo e breve termine." />
+    <Param UID="B_FCLREST2"
+           DispName="C/L reset Cil 2"
+           Description="Ripristino adattamento a ciclo chiuso" />
+    <Param UID="B_FCOCRFLD"
+           DispName="Cancella abilit allagam"
+           Description="" />
+    <Param UID="B_FCOHRPM"
+           DispName="Limitatore di velocità"
+           Description="Taglio carburante oltre il limite di velocità" />
+    <Param UID="B_FO2REDY1"
+           DispName="Sonda lambda pronta Cil 1"
+           Description="Il sensore O2 (lambda) ha raggiunto la temperatura di esercizio.
+                        (Il ciclo chiuso è possibile solo dopo che ciò è avvenuto)" />
+    <Param UID="B_FO2REDY2"
+           DispName="Sonda lambda pronta cil 2"
+           Description="Il sensore O2 (lambda) ha raggiunto la temperatura di esercizio.
+                        (Il ciclo chiuso è possibile solo dopo che ciò è avvenuto)" />
+    <Param UID="B_FO2STAT1"
+           DispName="Sensore O2 Cil 1 ricco"
+           Description="Questo è il valore digitalizzato della tensione del sensore O2 (lambda).
+                        È acceso se la tensione del sensore O2 (lambda) è superiore a 500 mV e spento se inferiore a 500 mV.
+                        Motore ricco: poco o nessun ossigeno nello scarico, carburante in eccesso rimasto dopo aver bruciato tutto l'ossigeno.
+                        Motore magro: ossigeno presente nei gas di scarico, ossigeno in eccesso rimasto dopo aver bruciato utto il carburante." />
+    <Param UID="B_FOSHTREN"
+           DispName="Abilita risc sonda lambda"
+           Description="Elemento riscaldante sensore O2 (lambda) abilitato.
+                        Questo aiuta a portare la sonda LAMBDA alla temperatura di esercizio più rapidamente.
+                        Il sensore deve essere almeno a 350 °C per funzionare." />
+    <Param UID="B_FPEAFREN"
+           DispName="Abilita protezione PE"
+           Description="Protezione rapporto aria/carburante (PE) abilitata.
+                        Fa in modo che il rapporto aria/carburante non diventi mai troppo magro quando il motore è sotto carico, il che potrebbe causare danni." />
+    <Param UID="B_FPENABL"
+           DispName="Pompa carburante accesa"
+           Description="Motore a benzina: la pompa del carburante sta pompando carburante nei cilindri.
+                        Motore a propano: la valvola di blocco del carburante è abilitata." />
+    <Param UID="B_FPESTAT"
+           DispName="Usa arricchim potenz (PE)"
+           Description="Applicato quando si mette un carico continuo sul motore" />
+    <Param UID="B_FTRNSAEDCLOAD"
+           DispName="Uscita arricchim acceler"
+           Description="Lo stato di arricchimento dell'accelerazione è stato disattivato per carico ridotto" />
+    <Param UID="B_FTRNSAES"
+           DispName="Inizio arricchim acceler"
+           Description="L'arricchimento dell'accelerazione (miscela ricca) è iniziato.
+                        Indica che viene iniettato carburante extra perché l'acceleratore è stato aperto rapidamente.
+                        Aiuta ad eliminare l'esitazione nell'accelerazione.
+                        Quando l'acceleratore è aperto l'arricchimento dell'accelerazione dovrebbe essere attivo per un breve tempo
+                        e poi torna e rimane su off fino a quando l'acceleratore non viene nuovamente mosso." />
+    <Param UID="B_FTRNSDEINLOAD"
+           DispName="Uscita ottimiz deceler"
+           Description="L'ottimizzazione della decelerazione è stata disattivata per un aumento del carico" />
+    <Param UID="B_FTRNSDES"
+           DispName="Inizio ottimiz deceler"
+           Description="Il ottimizzazione della decelerazione o modalità di interruzione del carburante è iniziata.
+                        Viene abilitato durante i periodi di decelerazione.
+                        In questa modalità, l'ECU riduce la durata dell'impulso dell'iniettore o lo spegne momentaneamente
+                        per ridurre le emissioni elevate e il ritorno di fiamma del motore." />
+    <Param UID="B_FUELCOFF"
+           DispName="Abilita taglio carburante"
+           Description="Fuel cut off means that the ECU stops injecting fuel for a short moment.
+                        This may happen because the throttle has been released (deceleration) or to limit the engine speed." />
+    <Param UID="B_IACMVIHB"
+           DispName="Inibiz spostamento IACV"
+           Description="Inibizione movimento valvola di controllo del minimo (motore passo-passo).
+                        Indica che l'IAV è bloccato." />
+    <Param UID="B_IACVMODE0"
+           DispName="Correzione IACV attivata"
+           Description="Correzione a ciclo chiuso della valvola di controllo del minimo (motore passo-passo) abilitata" />
+    <Param UID="B_IAMTRLOST"
+           DispName="Passo perso IACV"
+           Description="Valvola di controllo del minimo (motore passo-passo) passo perso.
+                        Non c'è feedback dall'IAC all'ECU per dire che il movimento è stato eseguito.
+                        Ciò può accadere in condizioni di batteria scarica, con conseguente perdita del conteggio dei passi." />
+    <Param UID="B_IDLCONM"
+           DispName="Abilita minimo"
+           Description="Il motore è al minimo. Ciò significa che il motore è in funzione e la posizione dell'acceleratore è zero." />
+    <Param UID="B_MILSTATUS"
+           DispName="Spia EFI/MIL accesa"
+           Description="La spia di guasto (spia &quot;EFI&quot; o &quot;MIL&quot;) è accesa. Ciò indica un guasto." />
+    <Param UID="B_NISTBLIDLE"
+           DispName="Minimo stabile a caldo"
+           Description="L'ECU è convinta che tutti i fattori soddisfano i requisiti per un minimo efficiente e stabile.
+                        Uno dei fattori è la temperatura del liquido di raffreddamento che deve raggiungere i 60-70 °C." />
+    <Param UID="B_PNSWITCH"
+           DispName="Interrut frizione/folle"
+           Description="Questo mostra lo stato del pin J1-18 della ECU (low active).
+                        Questo pin è per lo più collegato a massa quando si preme la frizione o il cambio si trova in folle.
+                        Il significato di questo pin può variare per ciascun produttore e modello.
+                        Studia lo schema della tua moto per vedere a quale pin 18 della spina grigia della ECU è collegato." />
+    <Param UID="B_PPDSEBL"
+           DispName="Disabilita primo impulso"
+           Description="L'ECU inietta una piccola quantità di carburante quando si avvia l'accensione.
+                        Non viene più iniettato carburante finché il motore non si avvia nuovamente.
+                        Il primo impulso deve essere disattivato quando il motore è in funzione." />
+    <Param UID="B_SATITRIG"
+           DispName="Tip-In scintilla attivo"
+           Description="Innesco del ritardo dell'anticipo di accensione tip-in" />
+    <Param UID="B_VAFCMET"
+           DispName="Correz flusso aria attiva"
+           Description="Correzione della pressione di ingresso attivata.
+                        L'ECU esegue correzioni tra la pressione atmosferica effettiva e la pressione atmosferica a livello del mare (101325 Pa)" />
+    <Param UID="B_VBAROCMET"
+           DispName="Aggiorn baro abilitato"
+           Description="Aggiornamento della pressione atmosferica abilitato" />
+    <Param UID="B_VCSINSYN"
+           DispName="MAP CID riuscito"
+           Description="Identificazione Cilindro (CID) tramite sensore pressione/temperatura aria collettore (MAP) riuscita" />
+    <Param UID="B_VCSINSYNSPRK"
+           DispName="Scintilla seq. abilitata"
+           Description="Modalità scintilla sequenziale. l'opposto della scintilla persa.
+                        Utilizza il MAP CID per conoscere il momento corretto in cui creare la scintilla.
+                        Il vantaggio dell'accensione sequenziale è al minimo e alla bassa velocità.
+                        Fornirà emissioni più pulite e un minimo più fluido .
+                        A più di 2500 giri/min non c'è alcun vantaggio." />
+    <Param UID="B_VIGNS"
+           DispName="Accensione attivata"
+           Description="La chiave di accensione è su on" />
+    <Param UID="B_VRLVENBL"
+           DispName="Sistema sicurezza attivo"
+           Description="Questo mostra lo stato del pin J1-14 della ECU (low active).
+                        Su alcune moto questo è collegato all'interruttore di ribaltamento che commuta questo pin a massa
+                        quando la moto è caduta in modo che il motore si spenga (Interlock Fuel Cut Off).
+                        Il significato di questo pin può variare a seconda del produttore e del modello.
+                        Studia lo schema della tua moto per vedere a quale pin 14 della spina grigia della ECU è collegato." />
+    <Param UID="CALIBID"
+           DispName="ID calibrazione"
+           Description="L'ID dell'area della tabella di calibrazione nella memoria flash della ECU" />
+    <Param UID="CALIBVER"
+           DispName="Versione calibrazione"
+           Description="Il numero di versione dell'area della tabella di calibrazione nella memoria flash della ECU" />
+    <Param UID="EHTRAW"
+           DispName="Tensione sensore EHT"
+           Description="Tensione dal sensore di temperatura della testata del motore (EHT) (tra 0V e 5V)" />
+    <Param UID="ESTCO"
+           DispName="Monossido allo scarico"
+           Description="Il monossido di carbonio (CO) stimato allo scarico è calcolato dal rapporto aria-carburante (AFR).
+                        Questo dovrebbe essere zero quando il ciclo chiuso è abilitato." />
+    <Param UID="FBLMCOR1"
+           DispName="LTFT fattore correz cil 1"
+           Description="Fattore di correzione trim di carburante a lungo termine (LTFT) (BLM = Block Learn Multiplier)
+                        Il valore ideale è 1. Ad esempio 1.1 = più carburante, 0,9 = meno carburante.
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra 0,75 e 1,15 per il regime minimo.
+                        A seconda del sensore O2 (lambda), l'adattamento a breve termine aumenta (&gt;0) o diminuisce (&lt;0) la quantità di carburante ai valori di calibrazione per ottenere la miscela aria/carburante corretta.
+                        Se l'adattamento a breve termine si discosta troppo , l'adattamento a lungo termine verrà adattato e archiviato nella memoria flash dell'ECU.
+                        Il BLM può compensare ad esempio una pompa del carburante usurata o un sensore MAF sporco." />
+    <Param UID="FBLMCOR2"
+           DispName="LTFT fattore correz cil 2"
+           Description="Fattore di correzione trim di carburante a lungo termine (LTFT) (BLM = Block Learn Multiplier)
+                        Il valore ideale è 1. Ad esempio 1.1 = più carburante, 0,9 = meno carburante.
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra 0,75 e 1,15 per il regime minimo.
+                        A seconda del sensore O2 (lambda), l'adattamento a breve termine aumenta (&gt;0) o diminuisce (&lt;0) la quantità di carburante ai valori di calibrazione per ottenere la miscela aria/carburante corretta.
+                        Se l'adattamento a breve termine si discosta troppo , l'adattamento a lungo termine verrà adattato e archiviato nella memoria flash dell'ECU.
+                        Il BLM può compensare ad esempio una pompa del carburante usurata o un sensore MAF sporco." />
+    <Param UID="FBPWCORR1"
+           DispName="BPW carburante corretto"
+           Description="Larghezza dell'impulso di base del carburante = BPW * BLM + CLC" />
+    <Param UID="FCATCYL1"
+           DispName="Temp. aria ingresso Cil 1"
+           Description="Temperatura aria aspirata per cilindro 1.
+                        The estimated temperature of the air/fuel mix entering the cylinder.
+                        Calculated from Inlet Air Temperature and Engine (coolant) Temperature and other parameters." />
+    <Param UID="FCATCYL2"
+           DispName="Temp. aria ingresso Cil 2"
+           Description="Temperatura aria aspirata per cilindro 2.
+                        The estimated temperature of the air/fuel mix entering the cylinder.
+                        Calculated from Inlet Air Temperature and Engine (coolant) Temperature and other parameters." />
+    <Param UID="FCLCINT1"
+           DispName="Corr breve term Cil int 1"
+           Description="Integrale di adattamento a breve termine appreso mentre si è in ciclo chiuso.
+                        Conteggio assetto carburante a breve termine ciclo chiuso.
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra -15 e +15 per il regime minimo.
+                        A seconda del sensore O2 (lambda), l'adattamento a breve termine aumenta (&gt;0) o diminuisce (&lt;0) la quantità di carburante ai valori di calibrazione per ottenere la corretta miscela aria/carburante.
+                        Se l'adattamento a breve termine si discosta troppo, l'adattamento a lungo termine verrà adattato e memorizzato nella memoria flash della ECU.
+                        Vedere https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCINT2"
+           DispName="Corr breve term Cil int 2"
+           Description="Integrale di adattamento a breve termine appreso mentre si è in ciclo chiuso.
+                        Conteggio assetto carburante a breve termine ciclo chiuso.
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra -15 e +15 per il regime minimo.
+                        A seconda del sensore O2 (lambda), l'adattamento a breve termine aumenta (&gt;0) o diminuisce (&lt;0) la quantità di carburante ai valori di calibrazione per ottenere la corretta miscela aria/carburante.
+                        Se l'adattamento a breve termine si discosta troppo, l'adattamento a lungo termine verrà adattato e memorizzato nella memoria flash della ECU.
+                        Vedere https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCMUL1"
+           DispName="Corr breve term agg cil 1"
+           Description="Correzione aggiunta carburante a ciclo chiuso.
+                        L'ECU può aggiungere carburante a (&gt;0) o sottrarre da (&lt;0) la quantità predefinita." />
+    <Param UID="FCLCMUL2"
+           DispName="Corr breve term agg cil 2"
+           Description="Correzione aggiunta carburante a ciclo chiuso.
+                        L'ECU può aggiungere carburante a (&gt;0) o sottrarre da (&lt;0) la quantità predefinita." />
+    <Param UID="FCNO"
+           DispName="Cella BLM a lungo termine"
+           Description="Cella BLM (Block Learn Multiplier) (0-35): Cella di assetto a lungo termine utilizzata nella tabella memorizzata.
+                        Il 'Fattore correzzione LTFT' viene letto da questa cella nella tabella BLM." />
+    <Param UID="FIRMVER"
+           DispName="Versione firmware"
+           Description="Il numero di versione del firmware della ECU" />
+    <Param UID="FPPDC"
+           DispName="Ciclo lavoro pompa carb"
+           Description="Definisce la velocità con cui funziona il motore della pompa del carburante." />
+    <Param UID="FPWVC1"
+           DispName="Tempo iniettore Cil 1"
+           Description="Tempo di iniezione del carburante in millisecondi (più lungo = più carburante)
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra 1,5 ms e 2,6 ms per la velocità al minimo e fino a 6 ms per la velocità più alta." />
+    <Param UID="FPWVC2"
+           DispName="Tempo iniettore Cil 2"
+           Description="Tempo di iniezione del carburante in millisecondi (più lungo = più carburante)
+                        La documentazione dice che questo parametro dovrebbe essere compreso tra 1,5 ms e 2,6 ms per la velocità al minimo e fino a 6 ms per la velocità più alta." />
+    <Param UID="FVE1"
+           DispName="Efficienza volume Cil 1"
+           Description="Descrive la quantità di carburante/aria nel cilindro in relazione alla normale aria atmosferica.
+                        Se il cilindro viene riempito con carburante/aria a pressione atmosferica, si dice che il motore ha un'efficienza volumetrica del 100%.
+                        I motori aspirati in genere funzionano tra l'80% e il 100% di VE.
+                        Il valore deriva dalle tabelle di calibrazione nell'ECU." />
+    <Param UID="FVE2"
+           DispName="Efficienza volume Cil 2"
+           Description="Descrive la quantità di carburante/aria nel cilindro in relazione alla normale aria atmosferica.
+                        Se il cilindro viene riempito con carburante/aria a pressione atmosferica, si dice che il motore ha un'efficienza volumetrica del 100%.
+                        I motori aspirati in genere funzionano tra l'80% e il 100% di VE.
+                        Il valore deriva dalle tabelle di calibrazione nell'ECU." />
+    <Param UID="IACVDSMP"
+           DispName="Obbiet di posizione IACV"
+           Description="Valvola di controllo del minimo (motore passo-passo)
+                        La posizione del perno desiderata è regolata in modo variabile dall'ECU per adattarsi a un'istanza particolare
+                        basata su informazioni pre-programmate e feedback in tempo reale dai sensori. (più alto = più aria)" />
+    <Param UID="IAINTEGOFST"
+           DispName="IACV integrale"
+           Description="Offset integrale del flusso d'aria della valvola di controllo del minimo (IACV), appreso durante la modalità a ciclo chiuso IAC.
+                        Vedi https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="IARDRPM"
+           DispName="Obbiet velocità minimo"
+           Description="Regime minimo desiderato preimpostato" />
+    <Param UID="IARPMERR"
+           DispName="Errore velocità minimo"
+           Description="Deviazione dall'obbiettivo di velocità al minimo" />
+    <Param UID="IATRAW"
+           DispName="Tensione sensore IAT"
+           Description="Tensione dal sensore di temperatura dell'aria aspirata (tra 0V e 5V)" />
+    <Param UID="IGNCOUNT"
+           DispName="Contatore di accensione"
+           Description="Conta la frequenza con cui la chiave di accensione è stata ruotata su on.
+                        Per incrementare questo contatore la chiave di accensione deve essere girata su off per almeno 10 secondi prima di riportarla su on." />
+    <Param UID="INSTFC1"
+           DispName="Consumo carb monocil"
+           Description="L'attuale consumo di carburante è calcolato dalla larghezza dell'impulso carburante e dalla velocità del motore.
+                        Questo parametro calcola solo il consumo di carburante di un cilindro.
+                        ATTENZIONE: questo parametro è valido solo se il tuo motore ha 1 cilindro." />
+    <Param UID="INSTFC2"
+           DispName="Consumo carb bicil"
+           Description="Il consumo di carburante attuale è calcolato dalla larghezza dell'impulso carburante e dalla velocità del motore.
+                        Questo parametro calcola il consumo di carburante del cilindro 1 + cilindro 2.
+                        ATTENZIONE: questo parametro è valido solo se il tuo motore ha 2 cilindri." />
+    <Param UID="MALFCURR"
+           DispName="Codice di errore attuale"
+           Description="Codice di malfunzionamento attuale.
+                        Se presente, l'indicatore EFI/MIL è acceso.
+                        Questo DTC non può essere cancellato finché il guasto è ancora presente." />
+    <Param UID="MALFHIST"
+           DispName="Codice errore storico"
+           Description="Vecchio codice di malfunzionamento memorizzato nei precedenti utilizzi del motore.
+                        Questo DTC rimane finché non viene cancellato o si verifica un altro guasto.
+                        Non accende l'indicatore EFI/MIL." />
+    <Param UID="MAPRAW"
+           DispName="Tensione sensore MAP"
+           Description="Tensione del sensore pressione/temperatura aria collettore (MAP) (tra 0V e 5V)" />
+    <Param UID="MAXAIRTEMP"
+           DispName="Temp max aria aspirata"
+           Description="Temperatura massima dell'aria aspirata" />
+    <Param UID="MAXBATT"
+           DispName="Tensione max batteria"
+           Description="Tensione massima di accensione" />
+    <Param UID="MAXENGTEMP"
+           DispName="Temperatura max motore"
+           Description="Temperatura massima del motore" />
+    <Param UID="MAXSPEED"
+           DispName="Velocità max motore"
+           Description="Velocità massima del motore" />
+    <Param UID="PRODUCT1"
+           DispName="Numero parte hardware"
+           Description="Il numero parte Delphi (stampato nell'etichetta sulla ECU)" />
+    <Param UID="PRODUCT2"
+           DispName="Numero parte software"
+           Description="Numero software Delphi" />
+    <Param UID="PRUNTIME"
+           DispName="Tempo ultimo uso motore"
+           Description="Il tempo in cui il motore ha funzionato l'ultima volta prima di spegnere l'accensione." />
+    <Param UID="RUNTIME"
+           DispName="Tempo uso motore"
+           Description="Il tempo di funzionamento del motore" />
+    <Param UID="RUNTOTAL"
+           DispName="Tempo uso (totale)"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="RUNTRIP"
+           DispName="Tempo uso (movim)"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="SAESTA"
+           DispName="Antic scintilla misurato"
+           Description="L'ECU cerca di farlo corrispondere all'obbiettivo di anticipo scintilla.
+                        Misurato in angolo di pedivella = gradi prima del punto morto superiore (BTDC)" />
+    <Param UID="SAGLOBAL1"
+           DispName="Antic scintilla obbiet"
+           Description="Anticipo preimpostato per la condizione (anticipo desiderato).
+                        Misurato in angolo di pedivella = gradi prima del punto morto superiore (BTDC)
+                        Valori positivi: le candele vengono accese prima che il pistone si trovi al punto morto superiore.
+                        Valori negativi: Le candele vengono accese dopo che il pistone ha superato il punto morto superiore.
+                        L'angolo di accensione varia considerevolmente con la velocità del motore, il carico e la temperatura.
+                        I valori tipici per il regime minimo sono compresi tra 8 e 15 gradi." />
+    <Param UID="SAIDLDYN"
+           DispName="Antic scintilla din a min"
+           Description="Fa anticipare o ritardare dinamicamente la scintilla al minimo per ottenere un funzionamento regolare." />
+    <Param UID="SERIALNUM"
+           DispName="N° di serie del motore"
+           Description="Il numero di serie del motore" />
+    <Param UID="SLEW_FUELPUMP"
+           DispName="Test Pump (MT05.2 only)"
+           Description="This test turns on the fuel pump.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_IACV"
+           DispName="Test IACV (MT05.2 only)"
+           Description="This test moves the Idle Air Control Valve stepper motor to the minimum, maximum and parking position in an endless loop until you turn it off.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_INJECTOR"
+           DispName="Test Inject (MT05.2 only)"
+           Description="This test opens the fuel injectors.
+                        The engine must not be running to execute this test." />
+    <Param UID="SLEW_SPARK"
+           DispName="Test Spark (MT05.2 only)"
+           Description="This test creates a continuous spark in the spark plugs.
+                        The engine must not be running to execute this test." />
+    <Param UID="SPDWELL"
+           DispName="Tempo carica scintilla"
+           Description="Il tempo in cui la bobina della candela viene caricata con energia (più lungo = scintilla più forte)
+                        L'ECU calcola questo in base alla tensione della batteria e alla velocità." />
+    <Param UID="TERRCNT"
+           DispName="N° errori posiz albero"
+           Description="Il contatore errori di posizione dell'albero a motore indica quante volte non è stato possibile determinare correttamente la posizione dello stesso
+                        s dall'avvio del motore. Questo dovrebbe rimanere a zero altrimenti potrebbero verificarsi ritorni di fiamma.
+                        Il sensore di posizione dell'albero motore (CKP) sul volano emette un impulso ogni 15 gradi.
+                        Ci sono 24 posizioni, ma manca un dente, quindi ci sono 23 impulsi per rotazione.
+                        In questo modo l'ECU conosce sempre la posizione esatta dell'albero motore.
+                        Quando il numero di denti contati per un giro dell'albero motore non è 23, questo 'Contatore di perdita di sincronizzazione' viene incrementato di 1.
+                        Quando il numero di conteggi di sincronizzazione persi diventa sufficientemente alto, verrà segnalato un codice di errore.
+                        Il motivo potrebbe essere una distanza del sensore CKP non corretta oppure una schermatura del cavo danneggiata
+                        che può causare disturbi a causa degli impulsi di scintilla che si irradiano nel segnale del sensore CKP (candele sbagliate o cavi troppo vicini)." />
+    <Param UID="TIMELOADHIGH"
+           DispName="Tempo carico &gt; 60%"
+           Description="Tempo durante il quale la posizione della valvola a farfalla era al di sopra della soglia alta(&gt; 60%).
+                        NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMELOADLOW"
+           DispName="Tempo carico &lt; 10%"
+           Description="Tempo durante il quale la posizione della valvola a farfalla era al di sotto della soglia bassa(&lt; 10%).
+                        NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMELOADMID"
+           DispName="Tempo carico 10%..60%"
+           Description="Tempo durante il quale la posizione della valvola a farfalla era tra la soglia bassa (&lt; 10%) e quella alta (&gt; 60%).
+                        NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMESPEEDHIGH"
+           DispName="Tempo &gt; 3500 rpm"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMESPEEDLOW"
+           DispName="Tempo &lt; 1900 rpm"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMESPEEDMID1"
+           DispName="Tempo 1900..2800 rpm"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="TIMESPEEDMID2"
+           DispName="Tempo 2800..3500 rpm"
+           Description="NOTA: questa misurazione ha una risoluzione di 3,75 minuti" />
+    <Param UID="VAFCCLNUM"
+           DispName="Cella correz flusso aria"
+           Description="Questo indica quale cella della tabella memorizzata viene utilizzata." />
+    <Param UID="VAFCMULT"
+           DispName="Fatt correz flusso aria"
+           Description="Fattore di correzione del flusso d'aria" />
+    <Param UID="VAFRRAW1"
+           DispName="Velocità del veicolo"
+           Description="Questo parametro può essere utilizzato solo se è installato un sensore di velocità del veicolo." />
+    <Param UID="VAFRRAW2"
+           DispName="Spurgo canister a carboni"
+           Description="Alcuni veicoli hanno un sistema di riduzione delle emissioni evaporative:
+                        Un contenitore pieno di carboni assorbe i vapori dal serbatoio del carburante e quando il motore è in funzione
+                        il carburante nel contenitore ai carboni viene spurgato attraverso una valvola nel collettore di aspirazione del motore.
+                        L'ECU regola il flusso dell'ECP (Evaporative Canister Purge) controllando il ciclo di lavoro della tensione della valvola.
+                        Vedere il manuale Delphi MT05 a pagina 51. Nel logfile Benelli TRK 251 si vede questo parametro in azione." />
+    <Param UID="VBARO"
+           DispName="Pressione barometrica MAP"
+           Description="Sensore pressione/temperatura aria collettore (MAP):
+                        Pressione atmosferica (la pressione media al livello del mare è 101325 Pa)" />
+    <Param UID="VCLTS"
+           DispName="Temperat testata o refrig"
+           Description="Temperatura del cilindro (sensore di temperatura della testata del motore (EHT)) o temperatura del liquido di raffreddamento" />
+    <Param UID="VCSFC"
+           DispName="Contatore errori CID MAP"
+           Description="Identificazione cilindro (CID) tramite sensore pressione/temperatura aria collettore (MAP) non riuscita.
+                        Contatore errori rilevazione caduta di pressione cilindro. Dovrebbe rimanere a zero." />
+    <Param UID="VCSPC"
+           DispName="Contat successo CID MAP"
+           Description="Identificazione cilindro (CID) tramite sensore pressione/temperatura aria collettore (MAP) riuscita.
+                        Contatore rilevazione caduta di pressione cilindro rilevata con successo" />
+    <Param UID="VIAT"
+           DispName="Temperat aria in ingresso"
+           Description="Sensore pressione/temperatura aria collettore (MAP):
+                        Temperatura aria aspirata" />
+    <Param UID="VIGN"
+           DispName="Tensione batteria"
+           Description="Questo valore è equivalente alla tensione della batteria ma misurata dopo la pressione dell'interruttore di accensione o l'interruttore di spegnimento.
+                        La tensione dovrebbe essere compresa tra 12V e 12,8V quando il motore è spento.
+                        Dovrebbe aumentare a 14V - 15V quando il motore è in funzione a alti regimi.
+                        In caso contrario controllare batteria, generatore e raddrizzatore.
+                        L'assorbimento di luci e ventola diminuiscono la tensione.
+                        Se avviando il motore la tensione diminuisce a meno di 8V la batteria è scarica o a fine vita.
+                        La Delphi MT05 ha bisogno di almeno 6,3V per funzionare correttamente." />
+    <Param UID="VMAP"
+           DispName="Pressione aspirazione MAP"
+           Description="Sensore pressione/temperatura aria collettore (MAP):
+                        Pressione di aspirazione (vuoto parziale ad es. minimo 40 kpa, pieno carico vicino a 100 kpa)
+                        Questa pressione è una misura del carico sul motore." />
+    <Param UID="VMAPALTC"
+           DispName="Compensaz altitudine MAP"
+           Description="Sensore pressione/temperatura aria collettore (MAP): lettura MAP con compensazione dell'altitudine" />
+    <Param UID="VMAPEXP"
+           DispName="Pres in ingresso prevista"
+           Description="Pressione aria in ingresso dal collettore prevista calcolata dai valori del sensore MAP" />
+    <Param UID="VMAPRANG"
+           DispName="Angolo di lettura MAP"
+           Description="L'angolo dell'albero motore al quale il sensore MAP viene letto una volta per ciclo motore.
+                        Misurato in angolo di manovella = gradi prima del punto morto superiore (BTDC).
+                        Per ottenere una misurazione rappresentativa del carico.
+                        Deve essere misurato al minimo valore associato all'andatura dell'impulso del vuoto che si va creando in aspirazione." />
+    <Param UID="VO2"
+           DispName="Tens sonda lambda Cil 1"
+           Description="La tensione attuale dal sensore O2 (lambda). (alto = ricco = assenza di ossigeno nello scarico, basso = magro = presenza di ossigeno)
+                        Inizialmente alto mentre il sensore si sta riscaldando.
+                        Quando il motore funziona correttamente in ciclo chiuso , la tensione di O2 dovrebbe sempre essere alternata tra 100 mV e 900 mV." />
+    <Param UID="VO2B"
+           DispName="Tens sonda lambda Cil 2"
+           Description="La tensione attuale dal sensore O2 (lambda). (alto = ricco = assenza di ossigeno nello scarico, basso = magro = presenza di ossigeno)
+                        Inizialmente alto mentre il sensore si sta riscaldando.
+                        Quando il motore funziona correttamente in ciclo chiuso , la tensione di O2 dovrebbe essere sempre alternata tra 100 mV e 900 mV." />
+    <Param UID="VRPM"
+           DispName="Velocità motore"
+           Description="La velocità attuale del motore" />
+    <Param UID="VTHROT"
+           DispName="Posizione acceleratore"
+           Description="Segnalato dal sensore posizione valvola a farfalla (TPS)
+                        La documentazione dice che il valore dovrebbe essere compreso tra 0% (chiuso) e 100% (aperto) quando si gira la manopola dell'acceleratore.
+                        Dopo aver sostituito il sensore posizione valvola a farfalla (TPS) o l'ECU è necessario eseguire la procedura di apprendimento TPS." />
+    <Param UID="VTHROTIA"
+           DispName="TPS Compensated with IACV"
+           Description="Throttle Position Sensor value with Idle Air Control Valve Position compensation" />
+    <Param UID="VTHROTRAW"
+           DispName="Tensione sensore TPS"
+           Description="Tensione dal sensore posizione valvola a farfalla (TPS) (tra 0V e 5V)" />
+  </Parameters>
+</TranslateEcu>

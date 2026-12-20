@@ -1,0 +1,659 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint EcuModel="Motion SE08, Motion DE08" Dashboard="You can also scan the Motion ECU switching to ECU Model 'Delphi MT05.2' which will show other parameters." />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Hava" />
+    <Group English="Catalyst"
+           Translate="" />
+    <Group English="Cylinder 1"
+           Translate="Silindir 1" />
+    <Group English="Cylinder 2"
+           Translate="Silindir 2" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Fuel"
+           Translate="Yakıt" />
+    <Group English="ICMD"
+           Translate="" />
+    <Group English="Main"
+           Translate="Menu" />
+    <Group English="Spark"
+           Translate="Kıvılcım" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="0x0031" Display="Silindir 1 oksijen sensörü ısıtıcı voltajı çok düşük." />
+    <Enum Value="0x0032" Display="Silindir 1 oksijen sensörü ısıtıcı voltajı çok yüksek." />
+    <Enum Value="0x0037" Display="Silindir 2 oksijen sensörü ısıtıcı voltajı çok düşük." />
+    <Enum Value="0x0038" Display="Silindir 2 oksijen sensörü ısıtıcı voltajı çok yüksek." />
+    <Enum Value="0x0061" Display="Arıza kodu iletiminin sonu (veya DTC mevcut değil)." />
+    <Enum Value="0x00D1" Display="Oksijen sensörü 1 ısıtıcı düşük akımı." />
+    <Enum Value="0x00D2" Display="Oksijen sensörü 2 ısıtıcı düşük akımı." />
+    <Enum Value="0x0105" Display="Emme havası basınç sensörü arızası." />
+    <Enum Value="0x0107" Display="Emme havası basınç sensörü voltajı çok düşük." />
+    <Enum Value="0x0108" Display="Emme havası basınç sensörü voltajı çok yüksek." />
+    <Enum Value="0x0109" Display="Emme havası basınç sensörü sinyali aralıklı." />
+    <Enum Value="0x0111" Display="Emme havası sıcaklık sensörü sinyali sıkışmış." />
+    <Enum Value="0x0112" Display="Emme havası sıcaklık sensörü voltajı çok düşük." />
+    <Enum Value="0x0113" Display="Emme havası sıcaklık sensörü voltajı çok yüksek." />
+    <Enum Value="0x0114" Display="Emme havası sıcaklık sensörü sinyali aralıklı." />
+    <Enum Value="0x0116" Display="Sabit motor sıcaklığı." />
+    <Enum Value="0x0117" Display="Motor sıcaklık sensörü voltajı çok düşük. Sebebi soğutma sıvısı eksikliği olabilir." />
+    <Enum Value="0x0118" Display="Motor sıcaklık sensörü voltajı çok yüksek." />
+    <Enum Value="0x0122" Display="Gaz kelebeği konum sensörü voltajı çok düşük." />
+    <Enum Value="0x0123" Display="Gaz kelebeği konum sensörü voltajı çok yüksek." />
+    <Enum Value="0x0131" Display="Silindir 1 oksijen sensörü voltajı çok düşük." />
+    <Enum Value="0x0132" Display="Silindir 1 oksijen sensörü voltajı çok yüksek." />
+    <Enum Value="0x0137" Display="Silindir 2 oksijen sensörü voltajı çok düşük." />
+    <Enum Value="0x0138" Display="Silindir 2 oksijen sensörü voltajı çok yüksek." />
+    <Enum Value="0x014C" Display="Oksijen sensörü 1'in zenginden fakire yavaş tepkisi." />
+    <Enum Value="0x014D" Display="Oksijen sensörü 1'in fakirden zengine yavaş tepkisi." />
+    <Enum Value="0x014E" Display="Oksijen sensörü 2'nin zenginden fakire yavaş tepkisi." />
+    <Enum Value="0x014F" Display="Oksijen sensörü 2'nin zayıftan zengine yavaş tepkisi." />
+    <Enum Value="0x0171" Display="Maksimum uyarlama sınırı (Maksimum Blok Öğrenme) birkaç kez aşıldı." />
+    <Enum Value="0x0172" Display="Minimum adaption limit (Block Learn Minimum) exceeded several times." />
+    <Enum Value="0x0174" Display="Güç Zenginleştirme (PE) Ağır yük altında fakir yakıt durumu." />
+    <Enum Value="0x0201" Display="Silindir 1 enjektör arızası." />
+    <Enum Value="0x0202" Display="Silindir 2 enjektör arızası." />
+    <Enum Value="0x0230" Display="Yakıt pompası arızası." />
+    <Enum Value="0x0231" Display="Yakıt pompası voltajı çok düşük." />
+    <Enum Value="0x0232" Display="Yakıt pompası voltajı çok yüksek." />
+    <Enum Value="0x0261" Display="Enjektör 1 voltajı çok düşük." />
+    <Enum Value="0x0262" Display="Enjektör 1 voltajı çok yüksek." />
+    <Enum Value="0x0264" Display="Enjektör 2 voltajı çok düşük." />
+    <Enum Value="0x0265" Display="Enjektör 2 voltajı çok yüksek." />
+    <Enum Value="0x0301" Display="Silindir 1 çalışmıyor (tekleme)." />
+    <Enum Value="0x0302" Display="Silindir 2 çalışmıyor (tekleme)." />
+    <Enum Value="0x0335" Display="Krank mili konum sensörü arızası." />
+    <Enum Value="0x0336" Display="Krank mili konum sensöründen gürültülü sinyal (parazit)." />
+    <Enum Value="0x0337" Display="Krank mili konum sensöründe sinyal yok." />
+    <Enum Value="0x0351" Display="Silindir 1 ateşleme bobini arızası." />
+    <Enum Value="0x0352" Display="Silindir 2 ateşleme bobini arızası." />
+    <Enum Value="0x0444" Display="Karbon Bidonu Boşaltma voltajı çok düşük." />
+    <Enum Value="0x0445" Display="Karbon Bidonu Boşaltma voltajı çok yüksek." />
+    <Enum Value="0x0458" Display="Karbon Bidonu Boşaltma voltajı çok düşük." />
+    <Enum Value="0x0459" Display="Karbon Bidonu Boşaltma voltajı çok yüksek." />
+    <Enum Value="0x0500" Display="Araç hız sensöründen sinyal gelmiyor." />
+    <Enum Value="0x0505" Display="Rölanti hızı kontrol hatası. Vites takılıyken bir yokuş aşağı sürerseniz bu durum meydana gelebilir..
+                                  ÖNEMLİ: Yardım dosyasındaki IACV ile ilgili eki okuyun" />
+    <Enum Value="0x0562" Display="Akü (Kontak) voltajı çok düşük." />
+    <Enum Value="0x0563" Display="Akü (Kontak) voltajı çok yüksek." />
+    <Enum Value="0x0601" Display="Flash bellek sağlama toplamı hatası." />
+    <Enum Value="0x0650" Display="Arıza lambası (MIL) arızası." />
+    <Enum Value="0x0850" Display="Kontak açıldığında 20 defadan fazla boş vites konum sensörü ve debriyaj anahtarı geri bildirimi eksik." />
+    <Enum Value="0x1116" Display="Motor sıcaklığı çok yüksek." />
+    <Enum Value="0x1500" Display="Devrilme sensörü tetiklendi." />
+    <Enum Value="0x1693" Display="Takometre voltajı çok düşük." />
+    <Enum Value="0x1694" Display="Takometre voltajı çok yüksek." />
+    <Enum Value="0x2195" Display="Silindir 1 oksijen sensörü çok zayıf." />
+    <Enum Value="0x2196" Display="Yakıt kesintisi sırasında silindir 1 oksijen sensörü çok zengin." />
+    <Enum Value="0x2197" Display="Silindir 2 oksijen sensörü çok zayıf." />
+    <Enum Value="0x2198" Display="Yakıt kesintisi sırasında silindir 2 oksijen sensörü çok zengin." />
+    <Enum Value="0x2257" Display="İkincil hava enjeksiyon valfi voltajı çok düşük." />
+    <Enum Value="0x2258" Display="İkincil hava enjeksiyon valfi voltajı çok yüksek." />
+    <Enum Value="0x2300" Display="Ateşleme bobini 1 voltajı çok düşük." />
+    <Enum Value="0x2301" Display="Ateşleme bobini 1 voltajı çok yüksek." />
+    <Enum Value="0x2303" Display="Ateşleme bobini 2 voltajı çok düşük." />
+    <Enum Value="0x2304" Display="Ateşleme bobini 2 voltajı çok yüksek." />
+    <Enum Value="0x2A00" Display="Oksijen sensörü 1 sinyali etkinleştirme hatası." />
+    <Enum Value="0x2A01" Display="Oksijen sensörü 2 sinyali etkinleştirme hatası." />
+    <Enum Value="0x3106" Display="Emme hava basıncı sürekli düşük." />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="AFFNLAFR"
+           DispName="Nihai  AFR"
+           Description="Hava/yakıt oranı. Yakıt trimlerinden, oksijen sensöründen vb. gelen girdiler.
+                        ECU, Hava-Yakıt Oranı Hedefini yakalamaya çalışır.
+                        Mükemmel stokiyometrik hava-yakıt oranı (AFR) 14,7:1'dir" />
+    <Param UID="AFINTA1"
+           DispName="Birikmiş Hava Kütlesi 1"
+           Description="Motor çalıştırıldığından beri silindir 1'e giren havanın toplam ağırlığı." />
+    <Param UID="AFINTA2"
+           DispName="Birikmiş Hava Kütlesi 2"
+           Description="Motor çalıştırıldığından beri silindir 2'ye giren havanın toplam ağırlığı." />
+    <Param UID="AFINTF1"
+           DispName="Birikmiş Yakıt Kütlesi 1"
+           Description="Motor çalıştırıldığından beri silindir 1'e enjekte edilen yakıtın toplam ağırlığı." />
+    <Param UID="AFINTF2"
+           DispName="Birikmiş Yakıt Kütlesi 2"
+           Description="Motor çalıştırıldığından beri silindir 2'ye enjekte edilen yakıtın toplam ağırlığı." />
+    <Param UID="AFTAFR"
+           DispName="Hedef AFR"
+           Description="Durum için önceden programlanmış Hava Yakıt Oranı (Hedef AFR)
+                        Mükemmel stokiyometrik hava-yakıt oranı (AFR) 14,7:1" />
+    <Param UID="AIRFLOW1"
+           DispName="Air Flow Cyl 1"
+           Description="" />
+    <Param UID="AIRFLOW2"
+           DispName="Air Flow Cyl 2"
+           Description="" />
+    <Param UID="B_ACCEL_ENRICH"
+           DispName="Accel. Enrichment Enable"
+           Description="Acceleration Enrichment (rich mixture) is enabled.
+                        Indicates that extra fuel is being injected because the throttle has been opened quickly.
+                        Helps to eliminate hesitation in the acceleration.
+                        When the throttle is opened acceleration enrichment should be on for a short time
+                        and then return to off and stay off while the throttle is not beeing moved." />
+    <Param UID="B_ACCEL_ENRICH_DECR_LOAD"
+           DispName="Accel. Enrichment Exit"
+           Description="Acceleration Enrichment is terminated because the throttle has been released." />
+    <Param UID="B_AFLCLEANING"
+           DispName="Hava Akışı Öğrenimi"
+           Description="Hava Akışı Düzeltme Öğrenme (MAP Öğrenme) etkinleştirildi" />
+    <Param UID="B_BARO_READ"
+           DispName="Baro Read"
+           Description="Atmospheric pressure has been updated" />
+    <Param UID="B_BLM_LEARN_ALLOW"
+           DispName="BLM Öğrenm.İzni"
+           Description="ECU, istenen hava/yakıt karışımını elde etmek için ne kadar yakıtın enjekte edilmesi gerektiğini oksijen sensörlerinin geri                         bildirimlerinden öğrenir.
+                        Çoklu motor devri / gaz kelebeği konumu kombinasyonları için bir faktör hesaplanır ve flash bellekteki BLM tablosunda saklanır.
+                        Bu bayrak, belirli koşullar altında meydana gelen BLM'nin (Blok Öğrenme Çarpanları) öğreniminin devre dışı olup olmadığını gösterir.." />
+    <Param UID="B_CAT_DIAG_COND_MET"
+           DispName="CAT Diag. Cond. Met"
+           Description="Catalyst Diagnostic Condtions Met ???" />
+    <Param UID="B_CAT_LIGHTOFF"
+           DispName="CAT Light Off Enable"
+           Description="Catalyst Light-off logic enabled" />
+    <Param UID="B_CAT_STAGE1"
+           DispName="CAT Stage 1 Complete"
+           Description="Catalyst Stage 1 completed." />
+    <Param UID="B_CL_RESET1"
+           DispName="Kapalı Döngü Sıfırlama 1"
+           Description="Kapalı Döngü Uyarlama Sıfırlaması. ECU kısa vadeli trimi sıfıra sıfırlar." />
+    <Param UID="B_CL_RESET2"
+           DispName="Kapalı Döngü Sıfırlama 2"
+           Description="Kapalı Döngü Uyarlama Sıfırlaması. ECU kısa vadeli trimi sıfıra sıfırlar." />
+    <Param UID="B_CLEAR_FLOOD"
+           DispName="Clear Flood Enable"
+           Description="" />
+    <Param UID="B_CLOSED_LOOP1"
+           DispName="Kapalı Döngü Etkin 1"
+           Description="Silindir 1 için Kapalı Döngü düzeltmesi etkinleştirildi.
+                        O2 sensörü, motora verilen hava/yakıt karışımını düzenlemek için egzoz gazını izler.
+                        Motor yüksek yük altındayken, hava/yakıt karışımının zengin olmasını sağlamak için Kapalı Döngü devre dışı bırakılmalıdır.." />
+    <Param UID="B_CLOSED_LOOP2"
+           DispName="Kapalı Döngü Etkin 2"
+           Description="Silindir 2 için Kapalı Döngü düzeltmesi etkinleştirildi.
+                        O2 sensörü, motora verilen hava/yakıt karışımını düzenlemek için egzoz gazını izler.
+                        Motor yüksek yük altındayken, hava/yakıt karışımının zengin olmasını sağlamak için Kapalı Döngü devre dışı bırakılmalıdır.." />
+    <Param UID="B_COOL_FAN"
+           DispName="Soğutma Fanı Açık"
+           Description="ECU, motor çok ısındığında soğutma fanını çalıştırır." />
+    <Param UID="B_CYL_ID_COND_MET"
+           DispName="Sil.ID Koşulu Karşılandı"
+           Description="Manifold Mutlak Basınç Sensörü Silindir Tanımlama (CID) Başarısı" />
+    <Param UID="B_CYL_ID_COND_SUCC"
+           DispName="MAP CID Succeed"
+           Description="Manifold Absolute Pressure Sensor Cylinder Identificatin (CID) Success" />
+    <Param UID="B_DECEL_ENLEAN"
+           DispName="Decel. Enleanment Enable"
+           Description="Deceleration Enleanment is enabled.
+                        This is enabled during periods of deceleration.
+                        In this mode, the ECU reduces injector pulse width to inject less fuel
+                        in order to reduce high emissions and engine backfire." />
+    <Param UID="B_DECEL_ENLEAN_INCR_LOAD"
+           DispName="Decel. Enleanment Exit"
+           Description="Deceleration Enleanment is terminated because the throttle has been opened." />
+    <Param UID="B_DECEL_FUELCUT_ENBL"
+           DispName="Yavaşlama Yakıt Kesimi"
+           Description="Yavaşlama yakıt kesme modu etkinleştirildi.
+                        Bu, yavaşlama periyotları sırasında etkinleştirilir.
+                        Bu modda ECU, yakıt enjeksiyonunu durdurmak için enjektörü anlık olarak kapatır.
+                        yüksek emisyonları ve motorun geri tepmesini azaltmak için." />
+    <Param UID="B_DECEL_FUELCUT_EXIT"
+           DispName="DFCO Exit"
+           Description="Deceleration Fuel Cut Off Exit" />
+    <Param UID="B_DECEL_FUELCUT_MET"
+           DispName="DFCO Met"
+           Description="Deceleration Fuel Cut Off Criteria Met" />
+    <Param UID="B_ENGINE_RUN"
+           DispName="Çalışan motor"
+           Description="Mevcut motor durumu: Çalışıyor" />
+    <Param UID="B_FUEL_CUTOFF"
+           DispName="Fuel Cutoff"
+           Description="The ECU stops injection fuel.
+                        There are multiples criterias why this may happen, for example deceleration, speed limiter,..." />
+    <Param UID="B_FUEL_PUMP"
+           DispName="Yakıt Pompası Çalışıyor"
+           Description="Yakıt pompası, yakıt enjektörleri için basınç oluşturmak üzere çalışıyor." />
+    <Param UID="B_HEAD_LAMP"
+           DispName="Far Açık"
+           Description="ECU, motor çalışır çalışmaz farları açar.
+                        Bu Euro 5 normuna uygun bir yasadır." />
+    <Param UID="B_HIGH_OSC_BANK1"
+           DispName="Hight Osc Detected Cyl 1"
+           Description="High oscillation of oxygen sensor voltage dected ???" />
+    <Param UID="B_HIGH_RPM_CUTOFF"
+           DispName="Hız sınırlayıcı"
+           Description="Aşırı hızda yakıt kesme (OSFCO), motoru çok yüksek motor devrinden kaynaklanan hasarlara karşı korumak için etkinleştirilir." />
+    <Param UID="B_IAC_CLOSED_LOOP"
+           DispName="IACV Kapalı Döngü Modu"
+           Description="Rölanti Hava Kontrol Vanası (kademeli motor) kapalı döngü düzeltmesi etkin" />
+    <Param UID="B_IAC_MOVE_INHIBIT"
+           DispName="IACV Move Inhibit"
+           Description="Idle Air Control Valve (stepper motor) move inhibit.
+                        Indicates that the IAV is blocked." />
+    <Param UID="B_IAC_STEP_LOST"
+           DispName="IACV Kayıp Adım"
+           Description="Rölanti Hava Kontrol Valfi (kademeli motor) kayıp adımı.
+                        Bu, düşük pil durumunda meydana gelebilir ve adım sayısında kayıpla sonuçlanabilir." />
+    <Param UID="B_IDLE_MODE"
+           DispName="Bekleme modu"
+           Description="Motor rölantide çalışıyor, bu da gaz kelebeğinin serbest bırakıldığı anlamına geliyor." />
+    <Param UID="B_IGNITION_ON"
+           DispName="Kontak Açık"
+           Description="Kontak anahtarı açıldı." />
+    <Param UID="B_LOW_POWER_MODE"
+           DispName="Düşük Güç Modu"
+           Description="ECU düşük güç tüketimi modunda." />
+    <Param UID="B_MILSTATUS"
+           DispName="MIL Fault Light on"
+           Description="The Malfunction Indicator Light ('MIL') shows that a fault is present." />
+    <Param UID="B_MISFIRE_CAT_DAMAGE"
+           DispName="CAT Damaging Misfire"
+           Description="A catalyst damaging misfire was detecetd." />
+    <Param UID="B_MISFIRE_COND_MET"
+           DispName="Misfire Cond. Met"
+           Description="The conditions for misfire detection are met.
+                        There are several critria why the ECU turns off misfire detection." />
+    <Param UID="B_NVRAM_FAILURE"
+           DispName="NVRAM Arızası"
+           Description="Kendi kendine öğrenme verilerini ve DTC kodlarını saklayan kalıcı bellek bozulmuş.
+                        Normalde ECU bir sonraki sürüş çevriminden sonra NVRAM verilerinin üzerine yazmalı ve hata ortadan kalkmalıdır." />
+    <Param UID="B_O2_HEATER1_ON"
+           DispName="O2 Isıtıcı Açık 1"
+           Description="O2 sensörü ısıtma elemanı etkin.
+                        Bu, O2 sensörü sensörünün çalışma sıcaklığına daha hızlı getirilmesine yardımcı olur.
+                        Sensörün çalışabilmesi için sıcaklığın en az 350 °C olması gerekir." />
+    <Param UID="B_O2_READY1"
+           DispName="O2 Sensörü Hazır 1"
+           Description="O2 sensörü 1 çalışma sıcaklığına ulaştı.
+                        (Kapalı döngü ancak bu gerçekleştikten sonra mümkündür)" />
+    <Param UID="B_O2_READY2"
+           DispName="O2 Sensörü Hazır 2"
+           Description="O2 sensörü 2 çalışma sıcaklığına ulaştı.
+                        (Kapalı döngü ancak bu gerçekleştikten sonra mümkündür)" />
+    <Param UID="B_O2_RESP_COND_MET1"
+           DispName="O2 Response Cond. Met 1"
+           Description="O2 Sensor 1 Condition Met" />
+    <Param UID="B_O2_RESP_COND_MET2"
+           DispName="O2 Response Cond. Met 2"
+           Description="O2 Sensor 2 Condition Met" />
+    <Param UID="B_O2_RICH1"
+           DispName="O2 Sensörü Zengin 1"
+           Description="Bu, O2 sensörü voltajının dijitalleştirilmiş değeridir.
+                        O2 sensörü voltajı 550 mV'nin üzerindeyse yanar, 550 mV'nin altındaysa kapalıdır.
+                        Zengin Motor: Egzozda çok az oksijen var veya yok, onu yakacak oksijenden daha fazla yakıt var.
+                        Yalın Motor: Egzozda bulunan oksijen, yakıtın yakılmasından sonra kalan fazla oksijen." />
+    <Param UID="B_PN_SWITCH"
+           DispName="Debriyaj / Nötr Anahtarı"
+           Description="Bu, ECU pin J1-18'in (düşük aktif) durumunu gösterir.
+                        Bu pin çoğunlukla debriyaja basıldığında veya boş vites aktif olduğunda şasiye geçer.
+                        ATV'lerde geri vites girişi olarak da kullanılabilir.
+                        Bu pinin anlamı 'J1-18 Giriş Kullanımı' kalibrasyonunda tanımlanmıştır.
+                        Ayrıca gri ECU fişinin 18 numaralı piminin hangi pime bağlı olduğunu görmek için aracınızın şemasını da inceleyin.." />
+    <Param UID="B_POS_GAIN1"
+           DispName="Positive Gain 1"
+           Description="" />
+    <Param UID="B_POS_GAIN2"
+           DispName="Positive Gain 2"
+           Description="" />
+    <Param UID="B_POWER_ENRICH"
+           DispName="Güç Zenginleştirme"
+           Description="Motora sürekli yük bindirildiğinde uygulanır (Hava/Yakıt karışımında daha fazla yakıt)" />
+    <Param UID="B_POWER_ENRICH_EXT"
+           DispName="Genişl.Güç Zenginleştirme"
+           Description="Genişletilmiş Güç Zenginleştirme" />
+    <Param UID="B_PRIME_PULSE_DISABLE"
+           DispName="Darbe Devredışı Bırakma"
+           Description="Kontak açıldığında ECU az miktarda yakıt enjekte ediyor.
+                        Motor marş yapana kadar daha fazla yakıt enjekte edilmez.
+                        Motor çalışırken birincil darbe devre dışı bırakılmalıdır." />
+    <Param UID="B_ROLL_OVER"
+           DispName="Devrilme Sensörü"
+           Description="Bu, ECU pin J1-14'ün durumunu gösterir (düşük aktif).
+                        Bazı motosikletlerde bu, bu pimi toprağa çeviren devrilme anahtarına bağlanır
+                        Bir kazada motosiklet düştüğünde motor kapatılır (Kilit Yakıtkesme).
+                        Bu pinin anlamı 'J1-14 Giriş Kullanımı' kalibrasyonunda tanımlanmıştır.'.
+                        Gri ECU fişinin 14 numaralı piminin hangi pinine bağlı olduğunu görmek için aracınızın şemasını da inceleyin.." />
+    <Param UID="B_ROUGH_ROAD"
+           DispName="Rough Road Detected"
+           Description="A rough road was detected.
+                        The ECU disables misfire detection on rough roads to avoid false positive results." />
+    <Param UID="B_SECOND_AIR_INJECT"
+           DispName="İkincil Hava Enjeksiyonu"
+           Description="İsteğe bağlı ikincil hava enjeksiyon sistemi, egzoz borusuna temiz hava girmesini sağlar
+                        yanmamış yakıtın yakılmasına ve karbon monoksit emisyonlarının azaltılmasına yardımcı olur." />
+    <Param UID="B_SEQ_SPARK"
+           DispName="Sıralı Kıvılcım Modu"
+           Description="Boşa harcanan kıvılcımın karşısında.
+                        Kıvılcımın oluşturulacağı doğru anı bilmek için MAP CID'yi kullanır.
+                        Sıralı ateşlemenin avantajı rölantide ve düşük hızdadır.
+                        Daha temiz emisyonlar ve daha sorunsuz rölanti sağlayacak.
+                        Yaklaşık 2500 RPM'nin üzerinde hiçbir avantaj yoktur." />
+    <Param UID="B_SIDE_STAND"
+           DispName="Yan Sehpa Müşiri"
+           Description="Bu, ECU pin J1-16'nın durumunu gösterir (düşük aktif).
+                        Bu pin yan ayak anahtarı için kullanılacak şekilde yapılandırılmışsa, yan ayak aşağıdayken motor devri sınırlanır.
+                        Bu pimin neye bağlı olduğunu görmek için aracınızın şemasını inceleyin." />
+    <Param UID="B_TIP_IN_RETARD"
+           DispName="Spark Tip-In Retard"
+           Description="Tip-In Spark Advance Retard.
+                        Tip-In = Throttle is opened quickly" />
+    <Param UID="B_WARM_IDLE_MET"
+           DispName="Stable Warm Idle"
+           Description="The ECU is satisfied that all factors have met their requirement for a stable effecient idle.
+                        One factor is the coolant temperature which needs to reach 60 to 70 °C." />
+    <Param UID="CATTEST"
+           DispName="Estimated CAT Temp."
+           Description="Estimated catalyst temperature" />
+    <Param UID="CCPDC"
+           DispName="Karbon Kanister Temizleme"
+           Description="Bazı motosikletlerde buharlaşmalı emisyon azaltma sistemi bulunur:
+                        Kömürle doldurulmuş bir teneke kutu, motor çalışırken yakıt deposundan yakıt buharını emer.
+                        Karbon kutusundaki yakıt bir valf vasıtasıyla motor emme manifolduna geri boşaltılır.
+                        ECU, valf voltajının görev döngüsünü kontrol ederek ECP'nin (Buharlaştırıcı Kutu Temizleme) akışını düzenler.
+                        Bkz. Delphi MT05 kılavuzu sayfa 51. SWM SixDays günlüklerinde bu parametreyi çalışırken görürsünüz." />
+    <Param UID="FBLMCOR1"
+           DispName="LTFT Düz Faktörü 1"
+           Description="Uzun Vadeli Yakıt Trimleme Düzeltme Faktörü (BLM = Blok Öğrenme Çarpanı)
+                        İdeal değer 1'dir. Örneğin 1,1 = daha fazla yakıt, 0,9 = daha az yakıt.
+                        Belgeler, bu parametrenin rölanti hızı için 0,75 ila 1,15 aralığında olması gerektiğini söylüyor.
+                        O2 sensörüne bağlı olarak kısa süreli adaptasyon miktarı artırır (&gt;0) veya azaltır (&lt;0)
+                        Doğru hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerine göre ayarlayın.
+                        Kısa vadeli adaptasyon çok fazla saparsa, uzun vadeli adaptasyon uyarlanacak ve ECU'nun flash belleğinde saklanacaktır.
+                        BLM, örneğin; aşınmış bir yakıt pompası veya kirli bir MAF sensörü." />
+    <Param UID="FBLMCOR2"
+           DispName="LTFT Düz Faktörü 2"
+           Description="Uzun Vadeli Yakıt Trimleme Düzeltme Faktörü (BLM = Blok Öğrenme Çarpanı)
+                        İdeal değer 1'dir. Örneğin 1,1 = daha fazla yakıt, 0,9 = daha az yakıt.
+                        Belgeler, bu parametrenin rölanti hızı için 0,75 ila 1,15 aralığında olması gerektiğini söylüyor.
+                        O2 sensörüne bağlı olarak kısa süreli adaptasyon miktarı artırır (&gt;0) veya azaltır (&lt;0)
+                        Doğru hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerine göre ayarlayın.
+                        Kısa vadeli adaptasyon çok fazla saparsa, uzun vadeli adaptasyon uyarlanacak ve ECU'nun flash belleğinde saklanacaktır.
+                        BLM, örneğin; aşınmış bir yakıt pompası veya kirli bir MAF sensörü." />
+    <Param UID="FCATCYL1"
+           DispName="Yük Hava Sıcaklığı 1"
+           Description="Silindir 1 için yük havası sıcaklığı.
+                        Silindire giren hava/yakıt karışımının tahmini sıcaklığı.
+                        Giriş Havası Sıcaklığı ve Motor (soğutma sıvısı) Sıcaklığı ve diğer parametrelerden hesaplanır." />
+    <Param UID="FCATCYL2"
+           DispName="Yük Hava Sıcaklığı 2"
+           Description="Silindir 2 için yük havası sıcaklığı.
+                        Silindire giren hava/yakıt karışımının tahmini sıcaklığı.
+                        Giriş Havası Sıcaklığı ve Motor (soğutma sıvısı) Sıcaklığı ve diğer parametrelerden hesaplanır." />
+    <Param UID="FCLCINT1"
+           DispName="Kısa Süreli Adaptasyon 1"
+           Description="Kısa vadeli adaptasyon integrali kapalı döngüde öğrenildi.
+                        Belgeler, bu parametrenin rölanti hızı için -15 ila +15 aralığında olması gerektiğini söylüyor.
+                        O2 sensörüne bağlı olarak kısa süreli adaptasyon miktarı artırır (&gt;0) veya azaltır (&gt;0)
+                        Doğru hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerine göre ayarlayın.
+                        Kısa vadeli adaptasyon çok fazla saparsa, uzun vadeli adaptasyon uyarlanacak ve ECU'nun flash belleğinde saklanacaktır.
+                        Bkz. https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLCINT2"
+           DispName="Kısa Süreli Adaptasyon 2"
+           Description="Kısa vadeli adaptasyon integrali kapalı döngüde öğrenildi.
+                        Belgeler, bu parametrenin rölanti hızı için -15 ila +15 aralığında olması gerektiğini söylüyor.
+                        O2 sensörüne bağlı olarak kısa süreli adaptasyon miktarı artırır (&gt;0) veya azaltır (&gt;0)
+                        Doğru hava/yakıt karışımını elde etmek için yakıt miktarını kalibrasyon değerlerine göre ayarlayın.
+                        Kısa vadeli adaptasyon çok fazla saparsa, uzun vadeli adaptasyon uyarlanacak ve ECU'nun flash belleğinde saklanacaktır.
+                        Bkz. https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="FCLMULT1"
+           DispName="Closed Loop Factor 1"
+           Description="Closed Loop Multiplier Cylinder 1" />
+    <Param UID="FCLMULT2"
+           DispName="Closed Loop Factor 2"
+           Description="Closed Loop Multiplier Cylinder 2" />
+    <Param UID="FCNO"
+           DispName="Uzun Vadeli BLM Hücresi"
+           Description="BLM (Blok Öğrenme Çarpanı) Hücresi (0-35): Saklanan tabloda kullanılan uzun vadeli yakıt trim hücresi.
+                        'LTFT Düzeltme Faktörü' BLM tablosundaki bu hücreden okunur.
+                        Yardıma bakın --&gt; daha fazla ayrıntı için ek" />
+    <Param UID="FLVLSPCT"
+           DispName="Fuel Tank Level"
+           Description="The amount of fuel in the tank." />
+    <Param UID="FPWVC1"
+           DispName="Son Taban Darbe Gen. 1"
+           Description="Yakıt Tabanı Darbe Genişliği = yakıt enjektörünün açıldığı ve yakıtın silindire girdiği zaman aralığı 1" />
+    <Param UID="FPWVC2"
+           DispName="Son Taban Darbe Gen. 2"
+           Description="Yakıt Tabanı Darbe Genişliği = yakıt enjektörünün açıldığı ve yakıtın silindir 2'ye girdiği zaman aralığı" />
+    <Param UID="FSHTRPWM1"
+           DispName="O2 Isıtıcı Görevi 1"
+           Description="Oksijen ısıtıcısının görev döngüsü 1" />
+    <Param UID="FSHTRPWM2"
+           DispName="O2 Isıtıcı Görevi 2"
+           Description="Oksijen ısıtıcısının görev döngüsü 2" />
+    <Param UID="FVE1"
+           DispName="Yük Hacmi 1"
+           Description="" />
+    <Param UID="FVE2"
+           DispName="Yük Hacmi 2"
+           Description="" />
+    <Param UID="IACVDSMP"
+           DispName="IACV Konum Hedefi"
+           Description="Rölanti Hava Kontrol Valfi (kademeli motor) istenilen iğne konumu.
+                        Gaz serbest bırakıldığında motora giren hava miktarını kontrol eder." />
+    <Param UID="IAINTEGOFST"
+           DispName="Hava Akışı İnteg.Terimi"
+           Description="IAC kapalı döngü modunda öğrenilen Rölanti Hava Kontrol Valfinin hava akışı integral terimi.
+                        Bkz https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="IARDRPM"
+           DispName="Hedef Rölanti Hızı"
+           Description="Önceden programlanmış istenilen rölanti motor devri" />
+    <Param UID="IC1OSCTC"
+           DispName="ICMD O2 Storage Time"
+           Description="" />
+    <Param UID="ICMABORT"
+           DispName="ICMD Abort Reason"
+           Description="" />
+    <Param UID="IDLE_LEARN_AIRFLOW"
+           DispName="Boşta Öğr. T Hava Akışı"
+           Description="Boşta Öğrenilmiş Taban Hava Akışı" />
+    <Param UID="MALFCURR"
+           DispName="Current Fault"
+           Description="This fault code is displayed by parameter 'All Fault Codes'." />
+    <Param UID="MALFHIST"
+           DispName="Historic Fault"
+           Description="This fault code is displayed by parameter 'All Fault Codes'." />
+    <Param UID="MAP_ALTITUDE_COMP"
+           DispName="Yükseklik Dengelemeli MAP"
+           Description="Bu parametre her zaman sıfırdır. Muhtemelen kullanılmamıştır." />
+    <Param UID="MAP_MULTIPLY"
+           DispName="Hava Akışı Düz. Faktörü"
+           Description="Hava Akışı Düzeltme Faktörü" />
+    <Param UID="MFCATCT1"
+           DispName="CAT Damaging Misfire 1"
+           Description="Amount of severe misfires (fuel does not burn in the cylinder) in cylinder 1 which may damage the catalyst.
+                        If ON check the spark plugs." />
+    <Param UID="MFCATCT2"
+           DispName="CAT Damaging Misfire 2"
+           Description="Amount of severe misfires (fuel does not burn in the cylinder) in cylinder 2 which may damage the catalyst.
+                        If ON check the spark plugs." />
+    <Param UID="MFDLYRSN"
+           DispName="Tekleme Gecikmesi"
+           Description="Birkaç olası kriter nedeniyle tekleme teşhisinin devre dışı bırakılmasının nedenini belirtir.
+                        ECU, silindir ateşlemeleri arasındaki hafif hız değişikliklerini aramak için krank mili konum sensörünü (CKP) kullanır.
+                        Krank mili aniden biraz yavaşlarsa bu, teklemenin göstergesidir.
+                        Bu yaklaşımdaki tek sorun, bozuk bir yolda sürüşün tekleme tespitini yanıltabilmesidir.
+                        Sonuç olarak, ECU çeşitli koşullar altında teklemeleri geçici olarak göz ardı eder." />
+    <Param UID="MFEMSCNT"
+           DispName="Emisyon Hasarlı Tekleme"
+           Description="Egzoz emisyonlarının artmasına neden olan teklemelerin miktarı (yakıt silindirde yanmaz).
+                        Bujileri kontrol edin." />
+    <Param UID="MFLODVAR"
+           DispName="Misfire Load Variables"
+           Description="" />
+    <Param UID="MFTOTCNT"
+           DispName="Tekleme Sayısı"
+           Description="Rölantide veya ağır yük altında veya yüksek devirde veya gaz kelebeği geçişleri sırasında teklemeler (yakıtın silindirde yanmaması) meydana gelebilir.
+                        Bu koşullar altında birkaç tekleme beklenebilir ve büyük sorunlara neden olmamalıdır.
+                        Ancak sık sık yapılan teklemeler güç kaybına, yakıt tüketiminin artmasına, emisyonların artmasına ve katalizörün zarar görmesine neden olabilir.
+                        Bu durumda bujileri kontrol edin." />
+    <Param UID="MILETOTAL"
+           DispName="Toplam Kilometre"
+           Description="ECU, ECU'nun ömrü boyunca motosikletin kat ettiği toplam kilometreyi kaydeder.
+                        Bu parametre yalnızca motosikletin araç hız sensörüne sahip olması durumunda geçerlidir.." />
+    <Param UID="MILIGHT"
+           DispName="MIL Durumu"
+           Description="Arıza Gösterge Işığı ('MIL'), yandığında veya yanıp söndüğünde bir arızanın mevcut olduğunu gösterir." />
+    <Param UID="PRODUCT1"
+           DispName="Son Model"
+           Description="Son Model" />
+    <Param UID="PRODUCT2"
+           DispName="Temel Model"
+           Description="Temel Model" />
+    <Param UID="PRUNTIME"
+           DispName="Previous Runtime"
+           Description="The time which the motor was running the last time before turning the ignition off." />
+    <Param UID="RUNTIME"
+           DispName="Motor Çalışma Süresi"
+           Description="Motorun marşa basıldığından beri çalıştığı süre." />
+    <Param UID="SAESTA"
+           DispName="Son Kıvılcım İlerlemesi 1"
+           Description="Durum için önceden programlanmış kıvılcım ilerlemesi (istenen kıvılcım ilerlemesi).
+                        Krank Açısında Ölçülmüştür = Üst Ölü Noktadan Önceki Derece (BTDC)
+                        Pozitif değerler: Bujiler, piston üst ölü noktaya gelmeden ateşlenir.
+                        Negatif değerler: Piston üst ölü noktayı geçtikten sonra bujiler ateşlenir.
+                        Kıvılcım açısı motor devrine, yüke ve sıcaklığa göre önemli ölçüde değişir.
+                        Rölanti hızı için tipik değerler 8 ile 15 derece arasındadır." />
+    <Param UID="SAESTB"
+           DispName="Son Kıvılcım İlerlemesi 2"
+           Description="Koşul için önceden programlanmış kıvılcım ilerlemesi (istenen kıvılcım ilerlemesi).
+                        Krank Açısında Ölçülmüştür = Üst Ölü Noktadan Önceki Derece (BTDC)
+                        Pozitif değerler: Bujiler, piston üst ölü noktaya gelmeden ateşlenir.
+                        Negatif değerler: Bujiler, piston üst ölü noktayı geçtikten sonra ateşlenir.
+                        Kıvılcım açısı motor devrine, yüke ve sıcaklığa göre önemli ölçüde değişir.
+                        Rölanti hızı için tipik değerler 8 ila 15 derece arasındadır." />
+    <Param UID="SAIDLDYN"
+           DispName="Dynam. Idle Spark Adv"
+           Description="Dynamically advance or retard the spark at idle speed to get a smooth operation." />
+    <Param UID="SARSELECT"
+           DispName="Kıvılcım Rampalama Modu"
+           Description="Parametrenin 0'dan 5'e kadar değerleri vardır. Her birinin bilinmeyen bir anlamı vardır.." />
+    <Param UID="SOAKTIM"
+           DispName="Araç Islanma Süresi"
+           Description="Motoru çalışmıyorsa bir aracın ıslandığı kabul edilir.
+                        Islatma süresi, bir aracın motorunun çalıştırılmadan önce dinlenme süresidir.
+                        Uzun bir ıslatma süresinden sonra emme havası sıcaklığı ve soğutma suyu sıcaklığı eşit olmalıdır." />
+    <Param UID="SPDWELL"
+           DispName="Kıvılcım Bekleme Süresi"
+           Description="Kıvılcım bobininin enerji ile şarj edilme süresi (daha uzun = daha güçlü kıvılcım)
+                        ECU bunu akü voltajına ve hıza göre hesaplar." />
+    <Param UID="TERRCNT"
+           DispName="ÇKP Sensör Hataları"
+           Description="Krank Mili Konumu Hatası sayacı, krank mili konumunun kaç kez doğru şekilde belirlenemediğini gösterir.
+                        Motor çalıştırıldığından beri. Bu sıfır kalmalı, aksi takdirde sonuç geri tepme olabilir.
+                        Volandaki krank mili sensörü her 15 derecede bir darbe verir.
+                        24 konum vardır ancak bir diş eksiktir, dolayısıyla dönüş başına 23 darbe vardır.
+                        Bu şekilde ECU her zaman krank milinin tam konumunu bilir.
+                        Krank milinin bir devrinde sayılan diş sayısı 23 olmadığında bu 'Senkronizasyon Kaybı Sayacı' 1 artırılır.
+                        Kayıp senkronizasyon sayımlarının sayısı yeterince yükseldiğinde bir arıza kodu sinyali verilecektir.
+                        Bunun nedeni yanlış bir CKP sensör boşluğu veya hasarlı bir kablo ekranı olabilir.
+                        veya yanlış bujiler veya çok yakın kablolar nedeniyle kıvılcım darbeleri CKP sensörü sinyaline yayılır." />
+    <Param UID="VAFCCLNUM"
+           DispName="Airflow Correction Cell"
+           Description="This indicates which cell of the stored table is being used." />
+    <Param UID="VBARO"
+           DispName="Barometrik basınç"
+           Description="Manifold Hava Basıncı / Sıcaklık sensörü:
+                        Atmosfer Basıncı (Ortalama deniz seviyesi basıncı 101 kPa'dır)" />
+    <Param UID="VCLTS"
+           DispName="Motor Sıcaklığı"
+           Description="Silindir Sıcaklığı (Motor Kafa Sıcaklığı (EHT) sensöründen)
+                        veya Soğutma Suyu Sıcaklığı (Motor Soğutma Suyu Sıcaklığı (ECT) sensöründen)" />
+    <Param UID="VCSFC"
+           DispName="Silindir ID Arıza Sayısı"
+           Description="Manifold Hava Basıncı / Sıcaklık sensörü Silindir Tanımlaması (CID) başarısız oldu.
+                        Silindir Giriş Stroku sayacı algılanmadı. Bu sıfırda kalmalı." />
+    <Param UID="VCSPC"
+           DispName="Silindir ID Geçiş Sayısı"
+           Description="Manifold Hava Basıncı / Sıcaklık sensörü Silindir Tanımlama (CID) başarısı.
+                        Silindir Giriş Stroku sayacı başarıyla algılandı" />
+    <Param UID="VEXPALTC"
+           DispName="Beklenen MAP Telafileri."
+           Description="Telafi edilmiş Beklenen Giriş Basıncı" />
+    <Param UID="VIAT"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Manifold Hava Basıncı / Sıcaklık sensörü:
+                        Emme Havası Sıcaklığı" />
+    <Param UID="VIGN"
+           DispName="Kontak Voltajı"
+           Description="Bu, akü voltajına eşdeğerdir ancak kontak anahtarı ve kapatma anahtarının arkasında ölçülür.
+                        Motor kapalıyken voltaj 12V ile 12,8V arasında olmalıdır.
+                        Motor çalışırken 14V - 14.60V'a çıkması gerekir.
+                        Aksi takdirde aküyü, statörü ve (regülatör) konjektörü kontrol edin.
+                        Işıkların ve fan ın tüketimi voltajı azaltır.
+                        Motorun çalıştırılması (marş basma) voltajı 8V'un altına düşürürse akü boştur veya kullanım ömrü sona ermiştir.
+                        Delphi MT05'in doğru çalışması için en az 6,3V gerekir." />
+    <Param UID="VMAP"
+           DispName="Emme Hava Basıncı"
+           Description="Manifold Hava Basıncı / Sıcaklık sensörü:
+                        Emme basıncı (kısmi vakum, örneğin rölantide 40 kpa, tam yükte 100 kpa'ya yakın)
+                        Bu basınç, motor üzerindeki yükün bir ölçüsüdür.." />
+    <Param UID="VMAPEXP"
+           DispName="Beklenen Giriş Basıncı"
+           Description="MAP sensörü değerlerinden hesaplanan beklenen manifold giriş hava basıncı" />
+    <Param UID="VMAPRANG"
+           DispName="MAP Okuma Açısı"
+           Description="MAP sensörünün motor döngüsü başına bir kez okunduğu krank mili açısı.
+                        Krank Açısı cinsinden ölçülmüştür = Üst Ölü Merkezden (BTDC) Önceki Derece.
+                        Yükün bir ölçüm temsilcisini elde etmek için.
+                        Yayılan vakum darbesiyle ilişkili minimum değerde ölçülmelidir." />
+    <Param UID="VO2"
+           DispName="Oksijen Sensor Voltajı 1"
+           Description="O2 (lambda) sensöründen gelen akım voltajı. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksektir.
+                        Motor Kapalı Döngüde düzgün şekilde çalışırken, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir.." />
+    <Param UID="VO2B"
+           DispName="Oksijen Sensor Voltajı 2"
+           Description="O2 (lambda) sensöründen gelen akım voltajı. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksektir.
+                        Motor Kapalı Döngüde düzgün şekilde çalışırken, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir.." />
+    <Param UID="VRPM"
+           DispName="Motor hızı"
+           Description="Motorun mevcut hızı" />
+    <Param UID="VTHROT"
+           DispName="Gaz Kelebeği Konumu"
+           Description="%0'dan (tam olarak serbest bırakılmış) %100'e (Geniş Açık Gaz Kelebeği) kadar olan gaz kelebeği konumu, TPS sensör voltajından hesaplanır.
+                        Gaz kelebeğinin kendi kendine öğrenmesi ile ECU hangi voltajın %0'a ve hangi voltajın %100'e karşılık geldiğini öğrenir" />
+    <Param UID="VTHROTIA"
+           DispName="Throttle Comp. with IACV"
+           Description="Throttle Position with Idle Air Control Valve Position compensation" />
+    <Param UID="VTHROTRAW"
+           DispName="TPS Sensör Voltajı"
+           Description="Gaz kelebeği konum sensöründen gelen voltaj" />
+    <Param UID="VVEHSPD"
+           DispName="Araç hızı"
+           Description="Aracın mevcut hızı.
+                        Bu parametre yalnızca motosikletin araç hız sensörüne sahip olması durumunda geçerlidir." />
+    <Param UID="XFR11HLRAV"
+           DispName="O2  Yüksekt.Düşüğe Süre 1"
+           Description="Bu parametre kullanılmıyor gibi görünüyor" />
+    <Param UID="XFR11LHRAV"
+           DispName="O2 Düşükt.Yükseğe 1"
+           Description="Bu parametre kullanılmıyor gibi görünüyor" />
+    <Param UID="XFR21HLRAV"
+           DispName="O2  Yüksekt.Düşüğe Süre 2"
+           Description="Bu parametre kullanılmıyor gibi görünüyor" />
+    <Param UID="XFR21LHRAV"
+           DispName="O2 Düşükt.Yükseğe 2"
+           Description="Bu parametre kullanılmıyor gibi görünüyor" />
+  </Parameters>
+</TranslateEcu>

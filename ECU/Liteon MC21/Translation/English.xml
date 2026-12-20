@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+    <Enum Value="0x0106" Display="MAP vacuum pressure leak" />
+    <Enum Value="0x0107" Display="MAP sensor voltage too low" />
+    <Enum Value="0x0108" Display="MAP sensor voltage too high" />
+    <Enum Value="0x0112" Display="IAT sensor voltage too low" />
+    <Enum Value="0x0113" Display="IAT sensor voltage too high" />
+    <Enum Value="0x0117" Display="Engine temperature sensor voltage too low" />
+    <Enum Value="0x0118" Display="Engine temperature sensor voltage too high" />
+    <Enum Value="0x0122" Display="TPS sensor voltage too low" />
+    <Enum Value="0x0123" Display="TPS sensor voltage too high" />
+    <Enum Value="0x0131" Display="O2 sensor voltage too low" />
+    <Enum Value="0x0132" Display="O2 sensor voltage too high" />
+    <Enum Value="0x0134" Display="O2 sensor no signal" />
+    <Enum Value="0x0135" Display="O2 heater voltage too high" />
+    <Enum Value="0x1135" Display="O2 heater voltage too low" />
+    <Enum Value="0x0231" Display="Fuel pump voltage too low" />
+    <Enum Value="0x0232" Display="Fuel pump voltage too high" />
+    <Enum Value="0x1650" Display="MIL lamp output voltage too low" />
+    <Enum Value="0x0650" Display="MIL lamp output voltage too high" />
+    <Enum Value="0x1654" Display="Tacho output voltage too low" />
+    <Enum Value="0x0654" Display="Tacho output voltage too high" />
+    <Enum Value="0x1117" Display="Coolant gauge output voltage too low" />
+    <Enum Value="0x1118" Display="Coolant gauge output voltage too high" />
+    <Enum Value="0x1620" Display="Generator (alternator) voltage too low" />
+    <Enum Value="0x0620" Display="Generator (alternator) voltage too high" />
+    <Enum Value="0x0335" Display="Crankshaft sensor noisy signal (interference)" />
+    <Enum Value="0x1335" Display="Crankshaft sensor no signal" />
+    <Enum Value="0x0508" Display="IACV stepper motor voltage too low" />
+    <Enum Value="0x0509" Display="IACV stepper motor voltage too high" />
+    <Enum Value="0x0505" Display="IACV stepper motor failure" />
+    <Enum Value="0x1509" Display="IACV stepper motor overheated" />
+    <Enum Value="0x1351" Display="Cylinder 1 ignition coil voltage too low" />
+    <Enum Value="0x0351" Display="Cylinder 1 ignition coil voltage too high" />
+    <Enum Value="0x1352" Display="Cylinder 2 ignition coil voltage too low" />
+    <Enum Value="0x0352" Display="Cylinder 2 ignition coil voltage too high" />
+    <Enum Value="0x0321" Display="Cylinder 1 ignition coil over current" />
+    <Enum Value="0x1321" Display="Cylinder 2 ignition coil over current" />
+    <Enum Value="0x0261" Display="Fuel Injector 1 voltage too low" />
+    <Enum Value="0x0262" Display="Fuel Injector 1 voltage too high" />
+    <Enum Value="0x0264" Display="Fuel Injector 2 voltage too low" />
+    <Enum Value="0x0265" Display="Fuel Injector 2 voltage too high" />
+    <Enum Value="0x0563" Display="Battery voltage too high" />
+    <Enum Value="0x0601" Display="EEPROM writing error" />
+    <Enum Value="0x1500" Display="Rollover detection" />
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="AFLC_MULT1"
+           DispName="AFLC Mult Factor 1"
+           Description="Airflow correction factor" />
+    <Param UID="AFLC_MULT2"
+           DispName="AFLC Mult Factor 2"
+           Description="Airflow correction factor" />
+    <Param UID="AFR"
+           DispName="AFR"
+           Description="Air / Fuel Ratio" />
+    <Param UID="AFR_NGK_FILT"
+           DispName="Actual AFR"
+           Description="Actual Air/Fuel ratio (filtered)" />
+    <Param UID="AFR_TARG"
+           DispName="AFR Target"
+           Description="The desired air/fuel ratio for the current driving condition." />
+    <Param UID="ALTITUDE"
+           DispName="Altitude"
+           Description="The altitude above sea level is calculated from the Atmospheric Pressure and the Intake Air Temperature." />
+    <Param UID="B_CLC_EN"
+           DispName="C/L Enable"
+           Description="Closed Loop is enabled" />
+    <Param UID="B_CUT_SW"
+           DispName="Fuel Cutoff"
+           Description="Shows if Overspeed Fuel Cutoff or Decleration Fuel Cutoff are enabled or the Roll Over Switch (ECU pin 11) is active." />
+    <Param UID="B_DFCO_EN"
+           DispName="Decel Fuel Cutoff"
+           Description="Fuel Injection is stopped because of deceleration (throttle released)" />
+    <Param UID="B_DIAG_PIN"
+           DispName="Diagnostic Mode"
+           Description="The diagnostic mode is active: DTCs are displayed by a MIL blink pattern.
+                        ECU Pin 5 (mostly connected to the DIAG pin of diagnotic plug) is switched to Ground." />
+    <Param UID="B_ENBL_COND_MET"
+           DispName="Airflow Correct Cond Met"
+           Description="Airflow Correction Mode Condition met" />
+    <Param UID="B_EVT_ID_EN"
+           DispName="Sequential ID Mode"
+           Description="" />
+    <Param UID="B_IDLE_RPM_ADJ"
+           DispName="Idle Speed Adjust"
+           Description="" />
+    <Param UID="B_IGBT1"
+           DispName="IGBT Overcurrent 1"
+           Description="Ignition Coil Overcurrent Cylinder 1" />
+    <Param UID="B_IGBT2"
+           DispName="IGBT Overcurrent 2"
+           Description="Ignition Coil Overcurrent Cylinder 2" />
+    <Param UID="B_MIL_ON"
+           DispName="MIL Indicator Lamp"
+           Description="The ECU indicates that a fault is present.
+                        Click the button 'Show Fault Codes' in the 'Control' pane." />
+    <Param UID="B_NEUTRAL_SW"
+           DispName="Pin 19 Active"
+           Description="Depending on the manufacturer the ECU pin 19 may be active when the Neutral Gear is in
+                        or may be used as Speed Limiter which is activated when the reverse gear is in and the override switch is not pressed
+                        or when the differential gear is enabled." />
+    <Param UID="B_O2_DIGITAL"
+           DispName="O2 Sensor Digital"
+           Description="This is the digitalized value of the O2 sensor voltage if Closed Loop is enabled.
+                        It is on if the O2 sensor voltage is above 500 mV and off if below 500 mV.
+                        Rich Engine: Little or no oxygen in exhaust, more fuel than there is oxygen to burn it.
+                        Lean Engine: Oxygen present in exhaust, excess oxygen left over after burning the fuel." />
+    <Param UID="B_OSFCO_EN"
+           DispName="Overspeed Fuel Cutoff"
+           Description="Fuel Injection is stopped because of engine speed limitation" />
+    <Param UID="B_PE_EN"
+           DispName="Power Enrich"
+           Description="Applied when putting a continuous load on the engine (more fuel in the Air/Fuel mix)" />
+    <Param UID="B_SEQU_EN"
+           DispName="Sequential Enable"
+           Description="Sequential Spark Mode. Opposite of wasted spark.
+                        Uses the MAP CID to know the correct moment when to create the spark.
+                        The advantage of sequential ignition is at idle and low speed.
+                        It will provide cleaner emissions and smoother idle.
+                        Over about 2500 RPM there is no advantage." />
+    <Param UID="B_SEQU_MODE"
+           DispName="Sequential Mode"
+           Description="This flag is probably the same as 'Sequential Enable'" />
+    <Param UID="B_STATUS_CRANK"
+           DispName="Engine Cranking"
+           Description="The engine is cranking" />
+    <Param UID="B_STATUS_IDLE"
+           DispName="Engine Idle"
+           Description="The engine is idle" />
+    <Param UID="B_STATUS_RUN"
+           DispName="Engine Running"
+           Description="The engine is running" />
+    <Param UID="B_STATUS_STALL"
+           DispName="Engine Stalled"
+           Description="The engine is stalled" />
+    <Param UID="B_UNKNOWN_01"
+           DispName="Unknown Flag 01"
+           Description="" />
+    <Param UID="B_UNKNOWN_02"
+           DispName="Unknown Flag 02"
+           Description="" />
+    <Param UID="B_UNKNOWN_03"
+           DispName="Unknown Flag 03"
+           Description="" />
+    <Param UID="B_UNKNOWN_04"
+           DispName="Unknown Flag 04"
+           Description="" />
+    <Param UID="B_UNKNOWN_05"
+           DispName="Unknown Flag 05"
+           Description="" />
+    <Param UID="B_UNKNOWN_06"
+           DispName="Unknown Flag 06"
+           Description="" />
+    <Param UID="B_UNKNOWN_07"
+           DispName="Unknown Flag 07"
+           Description="" />
+    <Param UID="B_UNKNOWN_08"
+           DispName="Unknown Flag 08"
+           Description="" />
+    <Param UID="B_UNKNOWN_09"
+           DispName="Unknown Flag 09"
+           Description="" />
+    <Param UID="B_UNKNOWN_10"
+           DispName="Unknown Flag 10"
+           Description="" />
+    <Param UID="B_UNKNOWN_11"
+           DispName="Unknown Flag 11"
+           Description="" />
+    <Param UID="B_UNKNOWN_12"
+           DispName="Unknown Flag 12"
+           Description="" />
+    <Param UID="B_UNKNOWN_13"
+           DispName="Unknown Flag 13"
+           Description="" />
+    <Param UID="B_UNKNOWN_14"
+           DispName="Unknown Flag 14"
+           Description="" />
+    <Param UID="B_UNKNOWN_15"
+           DispName="Unknown Flag 15"
+           Description="" />
+    <Param UID="B_UNKNOWN_16"
+           DispName="Unknown Flag 16"
+           Description="" />
+    <Param UID="B_UNKNOWN_17"
+           DispName="Unknown Flag 17"
+           Description="" />
+    <Param UID="B_UNKNOWN_18"
+           DispName="Unknown Flag 18"
+           Description="" />
+    <Param UID="B_UNKNOWN_19"
+           DispName="Unknown Flag 19"
+           Description="" />
+    <Param UID="B_UNKNOWN_20"
+           DispName="Unknown Flag 20"
+           Description="" />
+    <Param UID="B_UNKNOWN_21"
+           DispName="Unknown Flag 21"
+           Description="" />
+    <Param UID="B_UNKNOWN_22"
+           DispName="Unknown Flag 22"
+           Description="" />
+    <Param UID="B_UNKNOWN_23"
+           DispName="Unknown Flag 23"
+           Description="" />
+    <Param UID="B_UNKNOWN_24"
+           DispName="Unknown Flag 24"
+           Description="" />
+    <Param UID="B_UNKNOWN_25"
+           DispName="Unknown Flag 25"
+           Description="" />
+    <Param UID="B_UNKNOWN_26"
+           DispName="Unknown Flag 26"
+           Description="" />
+    <Param UID="B_UNKNOWN_27"
+           DispName="Unknown Flag 27"
+           Description="" />
+    <Param UID="B_UNKNOWN_28"
+           DispName="Unknown Flag 28"
+           Description="" />
+    <Param UID="BARO"
+           DispName="Baro Pressure"
+           Description="Atmospheric pressure" />
+    <Param UID="BLM"
+           DispName="BLM Factor"
+           Description="The currently used Block Learning Multiplier (Long Term Fuel Trim) from the Block Learn Multiplier (BLM) Table stored in memory" />
+    <Param UID="BLM_CELL"
+           DispName="BLM Cell"
+           Description="The cell number in the Block Learn Multiplier (BLM) Table (Long Term Fuel Trim) which is used for the current driving conditions" />
+    <Param UID="CAL_VER"
+           DispName="Calibration Version"
+           Description="The version of the calibration tables" />
+    <Param UID="CALC_DWELL1"
+           DispName="Spark Dwell Time 1"
+           Description="The time which the spark coil is charged with energy.
+                        A longer dwell time results in a stronger spark." />
+    <Param UID="CALC_DWELL2"
+           DispName="Spark Dwell Time 2"
+           Description="The time which the spark coil is charged with energy.
+                        A longer dwell time results in a stronger spark." />
+    <Param UID="CLC"
+           DispName="C/L Factor"
+           Description="Closed Loop Control (CLC) Factor" />
+    <Param UID="CMD_PW1"
+           DispName="Fuel Pulse Target 1"
+           Description="The commanded Pulse Width for Fuel Injector 1.
+                        The longer the pulse, the more fuel is injected." />
+    <Param UID="CMD_PW2"
+           DispName="Fuel Pulse Target 2"
+           Description="The commanded Pulse Width for Fuel Injector 2.
+                        The longer the pulse, the more fuel is injected." />
+    <Param UID="CO_ADJ_MULT"
+           DispName="Corr Adjust Multiplier"
+           Description="Undocumented parameter" />
+    <Param UID="COLD_VE_IDLE1"
+           DispName="Cold Intake Fact Idle 1"
+           Description="Cold Intake Efficiency factor while idle" />
+    <Param UID="COLD_VE_IDLE2"
+           DispName="Cold Intake Fact Idle 2"
+           Description="Cold Intake Efficiency factor while idle" />
+    <Param UID="COLD_VE_RUN1"
+           DispName="Cold Intake Fact Run 1"
+           Description="Cold Intake Efficiency factor while operating (running)" />
+    <Param UID="COLD_VE_RUN2"
+           DispName="Cold Intake Fact Run 2"
+           Description="Cold Intake Efficiency factor while operating (running)" />
+    <Param UID="CUST_ID"
+           DispName="Customer ID"
+           Description="The ID of the customer" />
+    <Param UID="ECU_HEX"
+           DispName="ECU Checksum"
+           Description="This undocumented value is printed on the ECU label. It is probably a checksum." />
+    <Param UID="ECU_MODEL"
+           DispName="ECU Model"
+           Description="The model of the connected ECU" />
+    <Param UID="EEPROM"
+           DispName="EEPROM"
+           Description="Undocumented value" />
+    <Param UID="EST_MAP_CORR1"
+           DispName="Estimated MAP Corr 1"
+           Description="Manifold Pressure Correction Cylinder 1" />
+    <Param UID="EST_MAP_CORR2"
+           DispName="Estimated MAP Corr 2"
+           Description="Manifold Pressure Correction Cylinder 2" />
+    <Param UID="EXP_MAP1"
+           DispName="Expected MAP 1"
+           Description="Expected Manifold Pressure Cylinder 1" />
+    <Param UID="EXP_MAP2"
+           DispName="Expected MAP 2"
+           Description="Expected Manifold Pressure Cylinder 2" />
+    <Param UID="FAIL_COUNT"
+           DispName="MAP CID Fail Count"
+           Description="Manifold Absolute Pressure Sensor Cylinder Identificatin (CID) Failure" />
+    <Param UID="FILT_MAP1"
+           DispName="AFLC Filtered MAP 1"
+           Description="Airflow correction value Cylinder 1" />
+    <Param UID="FILT_MAP2"
+           DispName="AFLC Filtered MAP 2"
+           Description="Airflow correction value Cylinder 2" />
+    <Param UID="FINAL_VE1"
+           DispName="Final Intake Efficiency 1"
+           Description="" />
+    <Param UID="FINAL_VE2"
+           DispName="Final Intake Efficiency 2"
+           Description="" />
+    <Param UID="HARD_VER"
+           DispName="Hardware Version"
+           Description="The version of the ECU hardware" />
+    <Param UID="IAC_AF_INT"
+           DispName="IACV AF Integral"
+           Description="Airflow integral of Idle Air Control Valve (learning value).
+                        See https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="IAC_COM_DUTY"
+           DispName="IACV Opening"
+           Description="Commanded Idle Air Control Valve position" />
+    <Param UID="IAC_DUTY_CORR"
+           DispName="IACV Correction Factor"
+           Description="Idle speed control efficiency correction" />
+    <Param UID="IAT_AD"
+           DispName="IAT Sensor"
+           Description="The voltage of the Intake Air Temperature (IAT) sensor" />
+    <Param UID="IAT_IDX"
+           DispName="Intake Air Temperature"
+           Description="Measured by the Intake Air Temperature (IAT) sensor" />
+    <Param UID="IDLE_DES_RPM"
+           DispName="Idle Speed Taget"
+           Description="The desired idle speed" />
+    <Param UID="IDLE_RPM_ERR"
+           DispName="Idle Speed Error"
+           Description="Difference between desired Idle Speed (Target Speed) and measured Idle Speed" />
+    <Param UID="INJ_ANGLE"
+           DispName="Injection Angle"
+           Description="The position of the crank shaft when the fuel is injected" />
+    <Param UID="MAP_ANGLE1"
+           DispName="MAP Read Angle 1"
+           Description="The position of the crank shaft where the vacuum pressure is read for cylinder identification (CID)" />
+    <Param UID="MAP_ANGLE2"
+           DispName="MAP Read Angle 2"
+           Description="The position of the crank shaft where the vacuum pressure is read for cylinder identification (CID)" />
+    <Param UID="MAP_CID_THRES"
+           DispName="MAP CID Threshold"
+           Description="The vacuum pressure (negative pressure stroke) for MAP CID detection.
+                        When the intake valve suddenly opens, the manifold pressure sensor detects a sharp pressure drop (about 1kPa).
+                        This allows to detect the position of the cylinder." />
+    <Param UID="MAP_IDX1"
+           DispName="MAP Indication 1"
+           Description="Manifold pressure indicator value Cylinder 1" />
+    <Param UID="MAP_IDX2"
+           DispName="MAP Indication 2"
+           Description="Manifold pressure indicator value Cylinder 2" />
+    <Param UID="MOTOR_STEP"
+           DispName="IACV Motor Position"
+           Description="Idle Air Control Valve Stepper Motor Position (Step 0...255)" />
+    <Param UID="O2_VOLT"
+           DispName="O2 Sensor"
+           Description="The voltage of the oxygen sensor (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be alternating between 100 mV and 900 mV." />
+    <Param UID="PASS_COUNT"
+           DispName="MAP CID Pass Count"
+           Description="Manifold Absolute Pressure Sensor Cylinder Identificatin (CID) Success" />
+    <Param UID="PRE_BARO_AD"
+           DispName="Baro Sensor Voltage"
+           Description="The voltage of the atmospheric pressure sensor" />
+    <Param UID="RPM"
+           DispName="Engine Speed"
+           Description="" />
+    <Param UID="RUNTIME"
+           DispName="Engine Runtime"
+           Description="" />
+    <Param UID="S_A"
+           DispName="Spark Angle"
+           Description="Ignition Angle. Defines the angle of the crankshaft when the spark is fired
+                        The spark angle varies considerably with engine speed, load and temperature" />
+    <Param UID="SOFT_VER"
+           DispName="Software Version"
+           Description="The version of the ECU firmware" />
+    <Param UID="TOIL_AD"
+           DispName="Engine Temp Sensor"
+           Description="The voltage of the coolant / oil temperature sensor" />
+    <Param UID="TOIL_PHYS"
+           DispName="Engine Temperature"
+           Description="Coolant / Oil temperature" />
+    <Param UID="TPS_AD"
+           DispName="TPS Sensor Voltage"
+           Description="The voltage of the throttle position sensor" />
+    <Param UID="TPS_IDX"
+           DispName="TPS Sensor Opening"
+           Description="This is the same as the other parameter 'TPS Sensor Opening' (TPSX) but only with 8 bit resolution" />
+    <Param UID="TPS_LEARN"
+           DispName="TPS Sensor Zero Learned"
+           Description="The ECU has learned at which sensor voltage the throttle is released (Zero Position)" />
+    <Param UID="TPS_PCT"
+           DispName="Throttle Percent"
+           Description="Calculated throttle position in percent" />
+    <Param UID="TPSX"
+           DispName="TPS Sensor Opening"
+           Description="Throttle sensor opening voltage = TPS Voltage - Zero Voltage
+                        This value is used to calculate the Throttle Percent value" />
+    <Param UID="VBATT"
+           DispName="Battery Voltage"
+           Description="" />
+    <Param UID="VE_SINGLE1"
+           DispName="Single Inj Intake Eff 1"
+           Description="Single Injection Intake Efficiency" />
+    <Param UID="VE_SINGLE2"
+           DispName="Single Inj Intake Eff 2"
+           Description="Single Injection Intake Efficiency" />
+    <Param UID="VE1"
+           DispName="Intake Efficiency 1"
+           Description="Describes the amount of fuel/air in the cylinder." />
+    <Param UID="VE2"
+           DispName="Intake Efficiency 2"
+           Description="Describes the amount of fuel/air in the cylinder." />
+  </Parameters>
+</TranslateEcu>

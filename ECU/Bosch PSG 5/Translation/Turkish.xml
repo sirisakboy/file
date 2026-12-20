@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Analog Inputs"
+           Translate="Analog Girişler" />
+    <Group English="Main"
+           Translate="Menü" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+    <Enum Value="00080" Display="Yakıt miktarı solenoid valfı çıkış aşaması hatası" />
+    <Enum Value="00081" Display="Yakıt miktarı solenoid valfı" />
+    <Enum Value="00082" Display="Açı sensörü / IWZ sistemi" />
+    <Enum Value="00083" Display="Açı sensörü / IWZ sistemi" />
+    <Enum Value="00084" Display="Kontrol ünitesi sıcaklığı çok yüksek" />
+    <Enum Value="00085" Display="Kontrol ünitesi sıcaklık sensörü" />
+    <Enum Value="00086" Display="Akü voltajı aralık dışında" />
+    <Enum Value="00087" Display="Zamanlama cihazı kontrolü. Kalıcı kontrol sapması" />
+    <Enum Value="00088" Display="Yakıt miktarı / Zamanlama solenoid valfı" />
+    <Enum Value="00089" Display="BIP Arızası (Enjeksiyon Noktasının Başlangıcı)" />
+    <Enum Value="00090" Display="Motor hızı sinyali" />
+    <Enum Value="00091" Display="Motor hızı sinyali" />
+    <Enum Value="00092" Display="CAN Veriyolu (ara sıra)" />
+    <Enum Value="00093" Display="CAN Veriyolu Hatası" />
+    <Enum Value="00094" Display="Otomatik Test Hatası" />
+    <Enum Value="00300" Display="Kendi kendine test: EEPROM bozuk veriler içeriyor (geçersiz tamamlayıcı baytlar)" />
+    <Enum Value="00301" Display="Kendi kendine test: I2C veri yolu hatası veya EEPROM hatası" />
+    <Enum Value="00302" Display="Kendi kendine test: ADC kanalı okuma hatası" />
+    <Enum Value="00303" Display="Kendi kendine test: ROM geçersiz verilerle yeniden programlandı" />
+    <Enum Value="00304" Display="Kendi kendine test: CAN veri yolu çipi arızası" />
+    <Enum Value="00305" Display="Kendi kendine test: Yakıt Miktarı (Ana) Valfte voltaj yok veya sürücü arızası" />
+    <Enum Value="00306" Display="Kendi kendine test: Yakıt Miktarı (Ana) Valf voltaj yok" />
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="CHANNEL_00"
+           DispName="Dahili Sıc. Sensörü"
+           Description="Kanal 0, Analog giriş
+                        ECU'nun dahili sıcaklık sensörünün voltajı." />
+    <Param UID="CHANNEL_01"
+           DispName="Programlama Voltajı"
+           Description="Kanal 1, Analog giriş
+                        EPROM'u programlamak için işlemcinin 12,5 Volt'a ihtiyacı vardır.
+                        Programlama voltajı harici olarak uygulanmalı ve dahili olarak etkinleştirilmelidir.
+                        DİKKAT: Bosch o kadar aptal ki her ECU modeli için farklı bir voltaj bölücü kullanıyor.
+                        Bu formül Opel'de kullanılan ECU'lar için doğru voltajı gösterirken, Ford için çift voltajı gösterir." />
+    <Param UID="CHANNEL_02"
+           DispName="Akü Voltajı"
+           Description="Kanal 2, Analog giriş" />
+    <Param UID="CHANNEL_03"
+           DispName="Yakıt Mikt. Valf Ger."
+           Description="Kanal 3, Analog giriş
+                        Çıkış gücü transistörleri açıkken yakıt miktarı (ana) valfindeki voltaj.
+                        Burada 0 Volt görüyorsanız ya ana valf bağlı değildir ya da ECU arızalıdır.
+                        Motor çalışırken 0 Volt ile akü voltajı arasında değişen voltajlar görürsünüz." />
+    <Param UID="CHANNEL_04"
+           DispName="Yakıt Miktarı Valf Akımı"
+           Description="Kanal 4, Analog giriş
+                        Çıkış gücü transistörleri kapalıyken yakıt miktarı (ana) valfinden geçen akım.
+                        Motor çalışırken 0 Amper ile 13 Amper arasında değişen akımlar görüyorsunuz." />
+    <Param UID="DPHI"
+           DispName="dPhi"
+           Description="ECU yapılandırma parametresi" />
+    <Param UID="ECU_ID"
+           DispName="ECU ID"
+           Description="ECU Kimliği" />
+    <Param UID="ENG_ACTIVE"
+           DispName="ECU Pin 5"
+           Description="Bu parametre ECU giriş pini 5'te gerilim (12 Volt) olup olmadığını gösterir.
+                        Bu pinin ne için kullanıldığı araca bağlıdır." />
+    <Param UID="ID_BOOTLOADER"
+           DispName="Önyükleyici Yazılımı"
+           Description="Bosch'un önyükleyici sürümü" />
+    <Param UID="ID_DRIVE"
+           DispName="Sürücü Yazılımı"
+           Description="Bosch'un ana yazılımının sürümü" />
+    <Param UID="ID_HARDWARE"
+           DispName="Donanım Numarası"
+           Description="Bosch'un donanım numarası" />
+    <Param UID="ID_MANUFACT"
+           DispName="Üretici OEM"
+           Description="Üretici OEM parça numarası" />
+    <Param UID="ID_PUMP_NO"
+           DispName="Bosch Pompa Nº"
+           Description="Bosch'tan yazılım numarası" />
+    <Param UID="ID_PUMP_SERIAL"
+           DispName="Pompa Seri Nº"
+           Description="Bireysel numara" />
+    <Param UID="IMMO_INVALID"
+           DispName="Ford Immo Anaht. Geçer."
+           Description="Bu parametre yalnızca Ford Immo sistemi için ürün yazılımı bulunan ECU'larda kullanılır.
+                        Bu etkinleştirilirse ana ECU, CAN veriyolu üzerinden geçersiz bir Immo anahtarıyla PSG 5'e erişmeye çalışmıştır.
+                        Bu durumda her iki ECU'yu da eşleştirmek için 'Immo Anahtarını Sıfırla' prosedürünü uygulamanız gerekir." />
+    <Param UID="IMMO_PROGRAMMED"
+           DispName="Ford Immo Anah.Progrmlı."
+           Description="Bu parametre yalnızca Ford Immo sistemi için ürün yazılımı bulunan ECU'larda kullanılır.
+                        Bu etkinleştirilirse Immo Key programlanmıştır.
+                        Bu devre dışı bırakılırsa Immo Anahtarı sıfırlanmıştır ve ana ECU tarafından CAN veri yolu üzerinden programlanabilir." />
+    <Param UID="PHI1"
+           DispName="Phi 1"
+           Description="ECU yapılandırma parametresi" />
+    <Param UID="SERIAL"
+           DispName="Seri"
+           Description="ECU'nun EEPROM'unda saklanan 20 haneli bir sayının ilk 12 hanesi.
+                        Bu sayının anlamı bilinmiyor." />
+  </Parameters>
+</TranslateEcu>

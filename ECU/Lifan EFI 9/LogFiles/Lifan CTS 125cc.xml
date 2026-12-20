@@ -1,0 +1,2005 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="1" Date="28.11.2021" Time="18:31:51" ECU="Lifan EFI 9.0">
+<ObdSupport PID="1" Flags="qDawEA==" />
+<ObdSupport PID="9" Flags="AAAAAA==" />
+<Sample Time="52503">
+	<Cmd ID="1A93">RlQyMA==</Cmd>
+	<Cmd ID="1A94">SVQyN1Ax</Cmd>
+	<Cmd ID="1A99">MDE5MDYyNg==</Cmd>
+	<Cmd ID="2101">AC2pAy+nWwyjwy0gq3qlcwAAADk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+	<Cmd ID="011C">Bg==</Cmd>
+</Sample>
+<Sample Time="52572">
+	<Cmd ID="2101">AC2pAy+nWwyjwy0gq3qlcwAAADk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="52696">
+	<Cmd ID="2101">AC2pAy+nWwyjwy0gq3qlcwAAADk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="52785">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="52865">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="52927">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="52994">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="53084">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="53149">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="53203">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="53263">
+	<Cmd ID="2101">ACitAzCoWww0vy0Oq3qlagAAADo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="54354">
+	<Cmd ID="0101">gA==</Cmd>	
+	<Cmd ID="2101">ACW0AzSnWgxKwS0Kq3qlZAAAADs=</Cmd>
+</Sample>
+<Sample Time="54897">
+	<Cmd ID="2101">ACW0AzSnWgxKwS0Kq3qlZAAAADs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>	
+</Sample>
+<Sample Time="54961">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55021">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55081">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55143">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55203">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55263">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55323">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55383">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="55443">
+	<Cmd ID="2101">ACK6AzWoWgvZwCwKq3qlXQAAADw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56026">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56087">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56151">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56217">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56278">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56338">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56398">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="56456">
+	<Cmd ID="2101">ACS0AzSoWgrtwywKq3qlVwAAAD0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57040">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57100">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57160">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57220">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57280">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57340">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57402">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57462">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57522">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57586">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57654">
+	<Cmd ID="2101">ACW0AzKoWQouwCsKq3qlUQAAAD4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57712">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57774">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57833">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57893">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="57953">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58014">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58074">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58133">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58194">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58253">
+	<Cmd ID="2101">ADWmEj6oWQwbxQIKq3qlUwAAAD8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58837">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58899">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="58959">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59022">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59089">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59149">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59209">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59269">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59331">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59391">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59451">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59511">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59570">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59630">
+	<Cmd ID="2101">AE1yCiuoWAnGwSIKq3qlWwAAAEA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59690">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59750">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59810">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="59870">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60464">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60524">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60584">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60644">
+	<Cmd ID="2101">AFJoCSWoWAp7wywKq3qlcwAAAEE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60704">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60764">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60823">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="60883">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="61467">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="61529">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="61589">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="61649">
+	<Cmd ID="2101">AFFoCSSoWAlbwyoKq3qlZgAAAEI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="61707">
+	<Cmd ID="2101">AEt2CSioVwk/wykKq3qlWwAAAEM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="62290">
+	<Cmd ID="2101">AEt2CSioVwk/wykKq3qlWwAAAEM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="62872">
+	<Cmd ID="2101">AEeFDzioVwt8vwIKq3qlVQAAAEQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="62934">
+	<Cmd ID="2101">AEeFDzioVwt8vwIKq3qlVQAAAEQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="62994">
+	<Cmd ID="2101">AEeFDzioVwt8vwIKq3qlVQAAAEQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="63052">
+	<Cmd ID="2101">AEeFDzioVwt8vwIKq3qlVQAAAEQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="64157">
+	<Cmd ID="2101">AFJtDi+oVw10wywKq3qlfQAAAEU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="64217">
+	<Cmd ID="2101">AFJtDi+oVw10wywKq3qlfQAAAEU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="64277">
+	<Cmd ID="2101">AFJtDi+oVw10wywKq3qlfQAAAEU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="64869">
+	<Cmd ID="2101">AF1sETCoVwyhwCgKq3qlcAAAAEY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="65453">
+	<Cmd ID="2101">AF1sETCoVwyhwCgKq3qlcAAAAEY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="65515">
+	<Cmd ID="2101">AF1sETCoVwyhwCgKq3qlcAAAAEY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="65573">
+	<Cmd ID="2101">AF1sETCoVwyhwCgKq3qlcAAAAEY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="66678">
+	<Cmd ID="2101">AGttHDaoVg6sxSEKq3qleAAAAEc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="66738">
+	<Cmd ID="2101">AG5lDySoVgqSxBwKq3qlewAAAEg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="66798">
+	<Cmd ID="2101">AG5lDySoVgqSxBwKq3qlewAAAEg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="67380">
+	<Cmd ID="2101">AG5lDySoVgqSxBwKq3qlewAAAEg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="67963">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68023">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68085">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68144">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68204">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68264">
+	<Cmd ID="2101">AHRrHTWoVg6DxCYKq3qleQAAAEk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68847">
+	<Cmd ID="2101">AH9nGS2oVgxNwyMKq3qldAAAAEo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="68907">
+	<Cmd ID="2101">AH9nGS2oVgxNwyMKq3qldAAAAEo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="69488">
+	<Cmd ID="2101">AH9nGS2oVgxNwyMKq3qldAAAAEo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="69548">
+	<Cmd ID="2101">AH9nGS2oVgxNwyMKq3qldAAAAEo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="70132">
+	<Cmd ID="2101">AJFrJzyoVQ91xSkKq3qldAAAAEs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="70190">
+	<Cmd ID="2101">AJFrJzyoVQ91xSkKq3qldAAAAEs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="70773">
+	<Cmd ID="2101">AJNpITeoVg4cwQ0Kq3qlcAAAAEw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="71877">
+	<Cmd ID="2101">AJdyR1CoVRRiwwYKq3qldgAAAE0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="72461">
+	<Cmd ID="2101">AJdyR1CoVRRiwwYKq3qldgAAAE0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="73044">
+	<Cmd ID="2101">AK1yVVSoVRWWwRMKq3qldwAAAE4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="73102">
+	<Cmd ID="2101">AK1yVVSoVRWWwRMKq3qldwAAAE4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="73685">
+	<Cmd ID="2101">AK1yVVSoVRWWwRMKq3qldwAAAE4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="74269">
+	<Cmd ID="2101">AL1yb1qoVRbaxQoKq3qldwAAAE8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="74330">
+	<Cmd ID="2101">AL1yb1qoVRbaxQoKq3qldwAAAE8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="74390">
+	<Cmd ID="2101">AL1yb1qoVRbaxQoKq3qldwAAAE8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="74447">
+	<Cmd ID="2101">AL1yb1qoVRbaxQoKq3qldwAAAE8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="74972">
+	<Cmd ID="0101">gA==</Cmd>
+	<Cmd ID="2101">AMNxc1ioVQD/xCgKq3qlgAAAAFA=</Cmd>
+</Sample>
+<Sample Time="76123">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76200">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76255">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76331">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76447">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76588">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76649">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76710">
+	<Cmd ID="2101">AL1yblmoVRgjxAAKq3qlgAAAAFE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76783">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76842">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="76941">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77018">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77109">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77215">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77329">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77409">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77475">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77535">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77593">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77652">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77711">
+	<Cmd ID="2101">ALllMzmoVRTyxCcKq3qlgAAAAFI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="77771">
+	<Cmd ID="2101">AMJvY1WoVRZ2xicKq3qlfQAAAFM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="78353">
+	<Cmd ID="2101">AMJvY1WoVRZ2xicKq3qlfQAAAFM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="78413">
+	<Cmd ID="2101">AMJvY1WoVRZ2xicKq3qlfQAAAFM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="78995">
+	<Cmd ID="2101">AHNVABGoVQD/wgBEq36lgAAAAFQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="79578">
+	<Cmd ID="2101">AHNVABGoVQD/wgBEq36lgAAAAFQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="80162">
+	<Cmd ID="2101">AGB+PlyoVBjMwykwq3qlegAAAFU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="80222">
+	<Cmd ID="2101">AGB+PlyoVBjMwykwq3qlegAAAFU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="80282">
+	<Cmd ID="2101">AGB+PlyoVBjMwykwq3qlegAAAFU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="80343">
+	<Cmd ID="2101">AGB+PlyoVBjMwykwq3qlegAAAFU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="80402">
+	<Cmd ID="2101">AGB+PlyoVBjMwykwq3qlegAAAFU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81034">
+	<Cmd ID="2101">AIZwMEWoVBGpwCYKq3qlcQAAAFY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81112">
+	<Cmd ID="2101">AIZwMEWoVBGpwCYKq3qlcQAAAFY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81188">
+	<Cmd ID="2101">AIZwMEWoVBGpwCYKq3qlcQAAAFY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81246">
+	<Cmd ID="2101">AIZwMEWoVBGpwCYKq3qlcQAAAFY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81878">
+	<Cmd ID="2101">AIxwOEioVBM+wycKq3qlewAAAFc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="81955">
+	<Cmd ID="2101">AIxwOEioVBM+wycKq3qlewAAAFc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="82033">
+	<Cmd ID="2101">AIxwOEioVBM+wycKq3qlewAAAFc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="82089">
+	<Cmd ID="2101">AIxwOEioVBM+wycKq3qlewAAAFc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="82149">
+	<Cmd ID="2101">AIxwOEioVBM+wycKq3qlewAAAFc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="82839">
+	<Cmd ID="2101">AJttMUOoVBBFwyQKq3qlbgAAAFg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="83344">
+	<Cmd ID="2101">AJttMUOoVBBFwyQKq3qlbgAAAFg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="83551">
+	<Cmd ID="2101">AJttMUOoVBBFwyQKq3qlbgAAAFg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="83966">
+	<Cmd ID="2101">AJttMUOoVBBFwyQKq3qlbgAAAFg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84030">
+	<Cmd ID="2101">AJNpITepVQ6QxycKq3qldgAAAFk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84141">
+	<Cmd ID="2101">AJNpITepVQ6QxycKq3qldgAAAFk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84235">
+	<Cmd ID="2101">AJNpITepVQ6QxycKq3qldgAAAFk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84297">
+	<Cmd ID="2101">AJNpITepVQ6QxycKq3qldgAAAFk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84919">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="84996">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85074">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85131">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85191">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85251">
+	<Cmd ID="2101">AJtkFCuoUwyFwikKq3qlfAAAAFo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85872">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="85949">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86026">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86085">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86149">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86205">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86265">
+	<Cmd ID="2101">AI5SARCoUwD/wwBDq36lgAAAAFs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86889">
+	<Cmd ID="2101">AIRqHjWoUg8mwSgfq3qlegAAAFw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="86966">
+	<Cmd ID="2101">AIRqHjWoUg8mwSgfq3qlegAAAFw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87045">
+	<Cmd ID="2101">AIRqHjWoUg8mwSgfq3qlegAAAFw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87108">
+	<Cmd ID="2101">AIRqHjWoUg8mwSgfq3qlegAAAFw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87727">
+	<Cmd ID="2101">AIRqHjWoUg8mwSgfq3qlegAAAFw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87805">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87884">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="87962">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88024">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88082">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88698">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88777">
+	<Cmd ID="2101">AItnGjGoUgy7xCMKq3qlbwAAAF0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88855">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="88934">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89012">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89075">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89703">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89780">
+	<Cmd ID="2101">AI5mGS6oUgyHwxwKq3qldQAAAF4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89857">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="89937">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90014">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90071">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90692">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90771">
+	<Cmd ID="2101">AI9pJzSoURLwwiMKq3qlgAAAAF8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90848">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="90925">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91003">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91064">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91678">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91755">
+	<Cmd ID="2101">AI5rHTmoUQ5+wyk3q3qlgAAAAGA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91832">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91909">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="91990">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92047">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92675">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92753">
+	<Cmd ID="2101">AGVvGjmoUBCwwyg0q3qlfQAAAGE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92832">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92909">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="92986">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93041">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93666">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93744">
+	<Cmd ID="2101">AGtyJEGoUBI9wSkzq3qlegAAAGI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93821">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93898">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="93979">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94036">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94658">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94736">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94813">
+	<Cmd ID="2101">AG5tGjaoTxBgxCk6q3qlfAAAAGM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94870">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="94946">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95024">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95082">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95140">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95765">
+	<Cmd ID="2101">AH51OUyoTxOsxCUKq3qldQAAAGQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95846">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="95925">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96006">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96073">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96135">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96195">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96255">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96315">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="96375">
+	<Cmd ID="2101">AIBVARCoTgD/xwBBq36lgAAAAGU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="97001">
+	<Cmd ID="2101">AJJ8VWCoThkFxCkXq3qleQAAAGY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="97080">
+	<Cmd ID="2101">AJJ8VWCoThkFxCkXq3qleQAAAGY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="97158">
+	<Cmd ID="2101">AJJ8VWCoThkFxCkXq3qleQAAAGY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="97219">
+	<Cmd ID="2101">AJJ8VWCoThkFxCkXq3qleQAAAGY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="97800">
+	<Cmd ID="2101">AJJ8VWCoThkFxCkXq3qleQAAAGY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98385">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98444">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98504">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98564">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98626">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98686">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98746">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98806">
+	<Cmd ID="2101">AJVwOEWoTRfTxSkKq3qlgAAAAGc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98866">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98926">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="98987">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99046">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99106">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99168">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99228">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99286">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99356">
+	<Cmd ID="2101">AKBdBxuoTQglxisKq3qleQAAAGg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99939">
+	<Cmd ID="2101">AIxtIzmoTA7IxSMKq3qldgAAAGk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="99999">
+	<Cmd ID="2101">AIxtIzmoTA7IxSMKq3qldgAAAGk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="100581">
+	<Cmd ID="2101">AIxtIzmoTA7IxSMKq3qldgAAAGk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="101686">
+	<Cmd ID="2101">AJJpHDOoTAzFxCQKq3qlbgAAAGo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="102792">
+	<Cmd ID="2101">AI9XBBKoSwXExCoKq3qlbgAAAGs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="102850">
+	<Cmd ID="2101">AIJnEyaoSwq2wyMKq3qleAAAAGw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="103955">
+	<Cmd ID="2101">AH1XCxGoSgmlxAA9q3qlgAAAAG0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="106104">
+	<Cmd ID="2101">AHBwFzSoSRBpwwY3q3qlhAAAAG8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="106163">
+	<Cmd ID="2101">AHBwFzSoSRBpwwY3q3qlhAAAAG8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="107494">
+	<Cmd ID="2101">AH5vKTioSRQnwR4Kq3qlgAAAAHA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="107691">
+	<Cmd ID="2101">AH5vKTioSRQnwR4Kq3qlgAAAAHA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="107753">
+	<Cmd ID="2101">AH5vKTioSRQnwR4Kq3qlgAAAAHA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="107810">
+	<Cmd ID="2101">AH5vKTioSRQnwR4Kq3qlgAAAAHA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108384">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108444">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108504">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108565">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108625">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108685">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108745">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108806">
+	<Cmd ID="2101">AIpWABCoSAD/xwA8q36lgAAAAHE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108866">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108926">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="108986">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109046">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109106">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109166">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109227">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109288">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109348">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109408">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109468">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109528">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109588">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109648">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="109708">
+	<Cmd ID="2101">AHdpDySoSAqQxSgYq3qldwAAAHI=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110291">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110351">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110411">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110471">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110531">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="110591">
+	<Cmd ID="2101">AHloECSoSAn6xyQKq3qlcwAAAHM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111175">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111235">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111294">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111354">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111415">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111477">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111537">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111596">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111657">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111717">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111777">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111837">
+	<Cmd ID="2101">AHloDyOoRwniwyEKq3qldQAAAHQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111899">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="111959">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112018">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112078">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112138">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112198">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112258">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112318">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112378">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="112438">
+	<Cmd ID="2101">AHZpDiOoRwldwyEKq3qlcAAAAHU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="113022">
+	<Cmd ID="2101">AHRqDiSoRglgwSUKq3qlbQAAAHY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="113081">
+	<Cmd ID="2101">AHRqDiSoRglgwSUKq3qlbQAAAHY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="113141">
+	<Cmd ID="2101">AHRqDiSoRglgwSUKq3qlbQAAAHY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="113201">
+	<Cmd ID="2101">AHRqDiSoRglgwSUKq3qlbQAAAHY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114088">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114168">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114269">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114352">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114525">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114612">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114689">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114759">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114911">
+	<Cmd ID="2101">AHVqDySoRglzxSMKq3qlbQAAAHc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="114970">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115050">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115110">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115170">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115230">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115290">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115353">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115411">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115473">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115533">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115593">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="115651">
+	<Cmd ID="2101">AHZqDySoRgm+wiQKq3qlcAAAAHg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="116234">
+	<Cmd ID="2101">AH9YARCoRgD/xSo6q36lgAAAAHk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="116294">
+	<Cmd ID="2101">AH9YARCoRgD/xSo6q36lgAAAAHk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="116354">
+	<Cmd ID="2101">AH9YARCoRgD/xSo6q36lgAAAAHk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="116937">
+	<Cmd ID="2101">AG1zGjeoRQ73xSYbq3qleAAAAHo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="116997">
+	<Cmd ID="2101">AG1zGjeoRQ73xSYbq3qleAAAAHo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="117057">
+	<Cmd ID="2101">AG1zGjeoRQ73xSYbq3qleAAAAHo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="117641">
+	<Cmd ID="2101">AG1zGjeoRQ73xSYbq3qleAAAAHo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="117699">
+	<Cmd ID="2101">AG1zGjeoRQ73xSYbq3qleAAAAHo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="118743">
+	<Cmd ID="0101">gA==</Cmd>
+	<Cmd ID="2101">AG9xFDCoRA3TxCkpq3qlfQAAAHs=</Cmd>
+</Sample>
+<Sample Time="119346">
+	<Cmd ID="2101">AFRkABioRAD/wgA6q36lgAAAAHw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="119406">
+	<Cmd ID="2101">AFRkABioRAD/wgA6q36lgAAAAHw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="119988">
+	<Cmd ID="2101">AD2jBC2oRA11xSw2q3qlfAAAAH0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="121093">
+	<Cmd ID="2101">ADasACuoQwD/wQA6q36lgAAAAH4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="121153">
+	<Cmd ID="2101">ADasACuoQwD/wQA6q36lgAAAAH4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="121218">
+	<Cmd ID="2101">ADasACuoQwD/wQA6q36lgAAAAH4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="121283">
+	<Cmd ID="2101">ADasACuoQwD/wQA6q36lgAAAAH4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="121343">
+	<Cmd ID="2101">ADasACuoQwD/wQA6q36lgAAAAH4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="122406">
+	<Cmd ID="2101">ABrlAEKoQxJcwi06q36hfgAAAH8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>	
+</Sample>
+<Sample Time="122949">
+	<Cmd ID="2101">ABrlAEKoQxJcwi06q36hfgAAAH8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>	
+</Sample>
+<Sample Time="123010">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123071">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123132">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123192">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123252">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123312">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123372">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123432">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123492">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123554">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123612">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123674">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123734">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123794">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123854">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="123914">
+	<Cmd ID="2101">ABbZCFeoQxdlti04q3qhfgAAAIA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="124975">
+	<Cmd ID="2101">AESSByyoQgupwywkq3qhdQAAAIE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="125518">
+	<Cmd ID="2101">ADipAySoQgk1wSwKq3qhaQAAAII=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="126059">
+	<Cmd ID="2101">ADipAySoQgk1wSwKq3qhaQAAAII=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="126603">
+	<Cmd ID="2101">ACm7AzKoQQr1wiwKq3qhYAAAAIM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="127145">
+	<Cmd ID="2101">ACm7AzKoQQr1wiwKq3qhYAAAAIM=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="127686">
+	<Cmd ID="2101">ACXBAzSoQQqHwCsKq3qhWQAAAIQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128229">
+	<Cmd ID="2101">ACXBAzSoQQqHwCsKq3qhWQAAAIQ=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128326">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128406">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128484">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128541">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128603">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128663">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128723">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128783">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128843">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128905">
+	<Cmd ID="2101">ACDNAzioQAqBwikKq3qhUwAAAIU=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="128963">
+	<Cmd ID="2101">AB/OAzioQAoEwCIKq3qhTgAAAIY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="129585">
+	<Cmd ID="2101">AB/OAzioQAoEwCIKq3qhTgAAAIY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="129668">
+	<Cmd ID="2101">AB/OAzioQAoEwCIKq3qhTgAAAIY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="129745">
+	<Cmd ID="2101">AB/OAzioQAoEwCIKq3qhTgAAAIY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="129806">
+	<Cmd ID="2101">AB/OAzioQAoEwCIKq3qhTgAAAIY=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="130426">
+	<Cmd ID="2101">AB3SAzqoPwqKwh4Kq3qhUQAAAIc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="130507">
+	<Cmd ID="2101">AB3SAzqoPwqKwh4Kq3qhUQAAAIc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="130586">
+	<Cmd ID="2101">AB3SAzqoPwqKwh4Kq3qhUQAAAIc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="130639">
+	<Cmd ID="2101">AB3SAzqoPwqKwh4Kq3qhUQAAAIc=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="131261">
+	<Cmd ID="2101">ABzTAzqoPwq9vxcKq3qhUgAAAIg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="131348">
+	<Cmd ID="2101">ABzTAzqoPwq9vxcKq3qhUgAAAIg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="131426">
+	<Cmd ID="2101">ABzTAzqoPwq9vxcKq3qhUgAAAIg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="131483">
+	<Cmd ID="2101">ABzTAzqoPwq9vxcKq3qhUgAAAIg=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132101">
+	<Cmd ID="2101">AB/QAzioPgoYwygKq3qhUAAAAIk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132192">
+	<Cmd ID="2101">AB/QAzioPgoYwygKq3qhUAAAAIk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132257">
+	<Cmd ID="2101">AB/QAzioPgoYwygKq3qhUAAAAIk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132317">
+	<Cmd ID="2101">AB/QAzioPgoYwygKq3qhUAAAAIk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132376">
+	<Cmd ID="2101">AB/QAzioPgoYwygKq3qhUAAAAIk=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="132969">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133031">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133091">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133151">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133211">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133271">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133331">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133392">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133452">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133512">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133572">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133632">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133694">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133754">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133812">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133877">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133934">
+	<Cmd ID="2101">AB/QAzioPgn2wAQKq3qhTgAAAIo=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="133994">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134056">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134114">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134174">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134234">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134294">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134356">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="134415">
+	<Cmd ID="2101">AB/RAzioPQobwiEKq3qhUAAAAIs=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135000">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135058">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135639">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135701">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135760">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135823">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135883">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="135941">
+	<Cmd ID="2101">ACHNBDeoPQnXvwQKq3qhTgAAAIw=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="136001">
+	<Cmd ID="2101">ACPJBDaoPAmEwSEKq3qhTQAAAI0=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="137433">
+	<Cmd ID="2101">ACfBBDWoPAmGwhAKq3qhTwAAAI4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="137581">
+	<Cmd ID="2101">ACfBBDWoPAmGwhAKq3qhTwAAAI4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="137869">
+	<Cmd ID="2101">ACfBBDWoPAmGwhAKq3qhTwAAAI4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="137955">
+	<Cmd ID="2101">ACfBBDWoPAmGwhAKq3qhTwAAAI4=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138077">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138153">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138216">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138300">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138361">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="138943">
+	<Cmd ID="2101">ACm+BDSoOwkWwyYKq3qhTQAAAI8=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139003">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139063">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139123">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139185">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139245">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139305">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139365">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139427">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139487">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139547">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139607">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139667">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139729">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139787">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139847">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139907">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="139967">
+	<Cmd ID="2101">ACq8BDGoOwkxwQ4Kq3qhUQAAAJA=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140027">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140089">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140148">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140210">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140270">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140328">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140388">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140448">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140510">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140570">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+<Sample Time="140630">
+	<Cmd ID="2101">ACu8BDSoOwkwwycKq3qhTgAAAJE=</Cmd>
+	<Cmd ID="0101">gA==</Cmd>
+</Sample>
+</Xml>

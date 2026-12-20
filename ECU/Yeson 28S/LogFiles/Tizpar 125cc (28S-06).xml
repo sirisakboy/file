@@ -1,0 +1,4557 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="1" Date="30.01.2022" Time="08:39:39" ECU="Yeson 28S-06">
+<ObdSupport PID="1" Flags="vjawAwABIAGIDAAA" />
+<ObdSupport PID="9" Flags="PAAAAA==" />
+<Sample Time="5478">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="0113">AQ==</Cmd>
+	<Cmd ID="011F">AA8=</Cmd>
+	<Cmd ID="0904">MjhTLTA2LUIwNTA2QSAgIA==</Cmd>
+	<Cmd ID="0906">AAAAeQ==</Cmd>
+	<Cmd ID="1001">BoZaIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5ag==</Cmd>
+	<Cmd ID="1004">ZEKBgA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="6192">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABA=</Cmd>
+	<Cmd ID="1001">Bo9ZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5aQ==</Cmd>
+	<Cmd ID="1004">ZEGAgA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="6903">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABE=</Cmd>
+	<Cmd ID="1001">BndZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5bA==</Cmd>
+	<Cmd ID="1004">ZEB/gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="7616">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABE=</Cmd>
+	<Cmd ID="1001">BoNZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5ZA==</Cmd>
+	<Cmd ID="1004">ZD9+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="8304">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABI=</Cmd>
+	<Cmd ID="1001">BlxZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5bA==</Cmd>
+	<Cmd ID="1004">ZD9+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="9025">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABM=</Cmd>
+	<Cmd ID="1001">BmJZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5aA==</Cmd>
+	<Cmd ID="1004">ZD9+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="9721">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABM=</Cmd>
+	<Cmd ID="1001">Bk5aIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5aw==</Cmd>
+	<Cmd ID="1004">ZD9+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="10442">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABQ=</Cmd>
+	<Cmd ID="1001">BntZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">YwQ9aQ==</Cmd>
+	<Cmd ID="1004">ZD9+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="11175">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ABU=</Cmd>
+	<Cmd ID="1001">BmZZIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5aQ==</Cmd>
+	<Cmd ID="1004">ZD59gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="11859">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ABY=</Cmd>
+	<Cmd ID="1001">BjxaIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5Zw==</Cmd>
+	<Cmd ID="1004">ZD59gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="12582">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABY=</Cmd>
+	<Cmd ID="1001">BjhaIQ==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZAQ5bA==</Cmd>
+	<Cmd ID="1004">ZD59gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="13270">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABc=</Cmd>
+	<Cmd ID="1001">BjlaIg==</Cmd>
+	<Cmd ID="1002">U0Ewrg==</Cmd>
+	<Cmd ID="1003">ZQQ7Zw==</Cmd>
+	<Cmd ID="1004">ZD59gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="13982">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ABg=</Cmd>
+	<Cmd ID="1001">CBteJw==</Cmd>
+	<Cmd ID="1002">U0Ivrg==</Cmd>
+	<Cmd ID="1003">YwOWng==</Cmd>
+	<Cmd ID="1004">ZD59fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="14695">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ABg=</Cmd>
+	<Cmd ID="1001">Ch1WJw==</Cmd>
+	<Cmd ID="1002">U0Ivrg==</Cmd>
+	<Cmd ID="1003">ZAM/ug==</Cmd>
+	<Cmd ID="1004">ZD59fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="15375">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">ABk=</Cmd>
+	<Cmd ID="1001">DBVTKQ==</Cmd>
+	<Cmd ID="1002">U0Isrg==</Cmd>
+	<Cmd ID="1003">ZAM/wQ==</Cmd>
+	<Cmd ID="1004">ZD59fg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="16096">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ABo=</Cmd>
+	<Cmd ID="1001">DAxaLg==</Cmd>
+	<Cmd ID="1002">U0Iprg==</Cmd>
+	<Cmd ID="1003">ZAP5xg==</Cmd>
+	<Cmd ID="1004">ZEB9fg==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="16776">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ABo=</Cmd>
+	<Cmd ID="1001">DqtcMQ==</Cmd>
+	<Cmd ID="1002">U0Itrg==</Cmd>
+	<Cmd ID="1003">ZAQO2A==</Cmd>
+	<Cmd ID="1004">ZEd9fg==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="17497">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ABs=</Cmd>
+	<Cmd ID="1001">EJ9eNA==</Cmd>
+	<Cmd ID="1002">U0Isrg==</Cmd>
+	<Cmd ID="1003">ZAPQ3A==</Cmd>
+	<Cmd ID="1004">ZFN9fg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="18185">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ABw=</Cmd>
+	<Cmd ID="1001">EbVeNQ==</Cmd>
+	<Cmd ID="1002">U0Isrg==</Cmd>
+	<Cmd ID="1003">YgPt3A==</Cmd>
+	<Cmd ID="1004">ZFh9fQ==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="18906">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ABw=</Cmd>
+	<Cmd ID="1001">EmleNw==</Cmd>
+	<Cmd ID="1002">U0Isrg==</Cmd>
+	<Cmd ID="1003">YwPl3A==</Cmd>
+	<Cmd ID="1004">ZFp9fQ==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="19604">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">jQ==</Cmd>
+	<Cmd ID="011F">AB0=</Cmd>
+	<Cmd ID="1001">EuZhOQ==</Cmd>
+	<Cmd ID="1002">U0Isrg==</Cmd>
+	<Cmd ID="1003">YwP53A==</Cmd>
+	<Cmd ID="1004">ZGF9fQ==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="20324">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">kA==</Cmd>
+	<Cmd ID="011F">AB4=</Cmd>
+	<Cmd ID="1001">FEdiPA==</Cmd>
+	<Cmd ID="1002">U0Esrg==</Cmd>
+	<Cmd ID="1003">YgPM3A==</Cmd>
+	<Cmd ID="1004">ZGR9fQ==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="21037">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">kQ==</Cmd>
+	<Cmd ID="011F">AB4=</Cmd>
+	<Cmd ID="1001">FKtjPg==</Cmd>
+	<Cmd ID="1002">VEErrg==</Cmd>
+	<Cmd ID="1003">YgPn3A==</Cmd>
+	<Cmd ID="1004">ZGN9fA==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="21724">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">kw==</Cmd>
+	<Cmd ID="011F">AB8=</Cmd>
+	<Cmd ID="1001">FOhkPg==</Cmd>
+	<Cmd ID="1002">VEErrg==</Cmd>
+	<Cmd ID="1003">YgPl3A==</Cmd>
+	<Cmd ID="1004">ZGN9fA==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="22446">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">kQ==</Cmd>
+	<Cmd ID="011F">ACA=</Cmd>
+	<Cmd ID="1001">FQlkPg==</Cmd>
+	<Cmd ID="1002">VEErrg==</Cmd>
+	<Cmd ID="1003">YwPj3A==</Cmd>
+	<Cmd ID="1004">ZGN9fA==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="23135">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">kQ==</Cmd>
+	<Cmd ID="011F">ACE=</Cmd>
+	<Cmd ID="1001">FPNkPg==</Cmd>
+	<Cmd ID="1002">VEErrg==</Cmd>
+	<Cmd ID="1003">YwPO3A==</Cmd>
+	<Cmd ID="1004">ZGN9fA==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="23856">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">lA==</Cmd>
+	<Cmd ID="011F">ACE=</Cmd>
+	<Cmd ID="1001">FeZlQQ==</Cmd>
+	<Cmd ID="1002">VEEqrg==</Cmd>
+	<Cmd ID="1003">ZAPv3A==</Cmd>
+	<Cmd ID="1004">ZGN9ew==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="24577">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">nQ==</Cmd>
+	<Cmd ID="011F">ACI=</Cmd>
+	<Cmd ID="1001">GJ1rSg==</Cmd>
+	<Cmd ID="1002">VEErrg==</Cmd>
+	<Cmd ID="1003">ZgSu3A==</Cmd>
+	<Cmd ID="1004">ZGN9ew==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="25257">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">rw==</Cmd>
+	<Cmd ID="011F">ACM=</Cmd>
+	<Cmd ID="1001">H794Yg==</Cmd>
+	<Cmd ID="1002">VEEsrg==</Cmd>
+	<Cmd ID="1003">YgVD2A==</Cmd>
+	<Cmd ID="1004">ZGN9ew==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="25961">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">pg==</Cmd>
+	<Cmd ID="011F">ACM=</Cmd>
+	<Cmd ID="1001">JFBwYw==</Cmd>
+	<Cmd ID="1002">VEIrrg==</Cmd>
+	<Cmd ID="1003">YgTz3A==</Cmd>
+	<Cmd ID="1004">ZGN9ew==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="26673">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">oA==</Cmd>
+	<Cmd ID="011F">ACQ=</Cmd>
+	<Cmd ID="1001">Jo9sYw==</Cmd>
+	<Cmd ID="1002">VEIrrg==</Cmd>
+	<Cmd ID="1003">YgR83A==</Cmd>
+	<Cmd ID="1004">ZGN9eg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="27402">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">lg==</Cmd>
+	<Cmd ID="011F">ACU=</Cmd>
+	<Cmd ID="1001">JIpmVw==</Cmd>
+	<Cmd ID="1002">VEInrg==</Cmd>
+	<Cmd ID="1003">YgRr3A==</Cmd>
+	<Cmd ID="1004">ZGN9eg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="28312">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">lw==</Cmd>
+	<Cmd ID="011F">ACU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">IvtnVQ==</Cmd>
+	<Cmd ID="1002">VEIorg==</Cmd>
+	<Cmd ID="1003">YgR03A==</Cmd>
+	<Cmd ID="1004">ZGN9gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="29007">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">lw==</Cmd>
+	<Cmd ID="011F">ACY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">IvhnVQ==</Cmd>
+	<Cmd ID="1002">VEIorg==</Cmd>
+	<Cmd ID="1003">YgSK3A==</Cmd>
+	<Cmd ID="1004">ZGN9gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="29729">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">SA==</Cmd>
+	<Cmd ID="011F">ACc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">HTEvIQ==</Cmd>
+	<Cmd ID="1002">VEImrg==</Cmd>
+	<Cmd ID="1003">YQLQ3A==</Cmd>
+	<Cmd ID="1004">ZEV9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8kA=</Cmd>
+</Sample>
+<Sample Time="30432">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">Uw==</Cmd>
+	<Cmd ID="011F">ACg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">D5Q9IQ==</Cmd>
+	<Cmd ID="1002">VEIArg==</Cmd>
+	<Cmd ID="1003">ZQRHZA==</Cmd>
+	<Cmd ID="1004">ZER9gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="31146">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">ACg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">DjNJIg==</Cmd>
+	<Cmd ID="1002">VEItrg==</Cmd>
+	<Cmd ID="1003">YwUosA==</Cmd>
+	<Cmd ID="1004">ZD99hw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="31841">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ACk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">EUlYLg==</Cmd>
+	<Cmd ID="1002">VEItrg==</Cmd>
+	<Cmd ID="1003">YwPD3A==</Cmd>
+	<Cmd ID="1004">ZEV9hw==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="32563">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fQ==</Cmd>
+	<Cmd ID="011F">ACo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">ElhVLQ==</Cmd>
+	<Cmd ID="1002">VEIsrg==</Cmd>
+	<Cmd ID="1003">ZAOR3A==</Cmd>
+	<Cmd ID="1004">ZEV9hg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="33284">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">ACo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">EsZVLQ==</Cmd>
+	<Cmd ID="1002">VEIsrg==</Cmd>
+	<Cmd ID="1003">ZAOP3A==</Cmd>
+	<Cmd ID="1004">ZEV9hg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="33981">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">ACs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">EvhULQ==</Cmd>
+	<Cmd ID="1002">VUIsrg==</Cmd>
+	<Cmd ID="1003">YwOS3A==</Cmd>
+	<Cmd ID="1004">ZEZ9hg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="34701">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">Wg==</Cmd>
+	<Cmd ID="011F">ACw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">Gauceg==</Cmd>
+	<Cmd ID="1002">VUIurg==</Cmd>
+	<Cmd ID="1003">ZAd7yA==</Cmd>
+	<Cmd ID="1004">ZGN9hg==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="35413">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">tw==</Cmd>
+	<Cmd ID="011F">AC0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">JYM2IQ==</Cmd>
+	<Cmd ID="1002">VUInrg==</Cmd>
+	<Cmd ID="1003">YgJ13A==</Cmd>
+	<Cmd ID="1004">ZEV9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8kA=</Cmd>
+</Sample>
+<Sample Time="36126">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">SA==</Cmd>
+	<Cmd ID="011F">AC0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">FY04Jw==</Cmd>
+	<Cmd ID="1002">VUIBrg==</Cmd>
+	<Cmd ID="1003">ZAas3A==</Cmd>
+	<Cmd ID="1004">ZFx9hw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="36865">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">YA==</Cmd>
+	<Cmd ID="011F">AC4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">H+mRfw==</Cmd>
+	<Cmd ID="1002">VUItrg==</Cmd>
+	<Cmd ID="1003">YQK+1A==</Cmd>
+	<Cmd ID="1004">ZFd9hw==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8kA=</Cmd>
+</Sample>
+<Sample Time="37567">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">Rg==</Cmd>
+	<Cmd ID="011F">AC8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">FoI1IQ==</Cmd>
+	<Cmd ID="1002">VUIArg==</Cmd>
+	<Cmd ID="1003">YwO/3A==</Cmd>
+	<Cmd ID="1004">ZEV9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8kA=</Cmd>
+</Sample>
+<Sample Time="38273">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">aQ==</Cmd>
+	<Cmd ID="011F">AC8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">C6NOIQ==</Cmd>
+	<Cmd ID="1002">VUIprg==</Cmd>
+	<Cmd ID="1003">ZQReYw==</Cmd>
+	<Cmd ID="1004">ZEJ9gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="38987">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iw==</Cmd>
+	<Cmd ID="011F">ADA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">C8laLA==</Cmd>
+	<Cmd ID="1002">VUIqrg==</Cmd>
+	<Cmd ID="1003">ZQPaqA==</Cmd>
+	<Cmd ID="1004">ZD19fw==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="39690">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fQ==</Cmd>
+	<Cmd ID="011F">ADE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">DtNVLA==</Cmd>
+	<Cmd ID="1002">VUIrrg==</Cmd>
+	<Cmd ID="1003">ZAOr1A==</Cmd>
+	<Cmd ID="1004">ZD19fw==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="40403">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ADE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">EJBWLA==</Cmd>
+	<Cmd ID="1002">VUIrrg==</Cmd>
+	<Cmd ID="1003">YwNl3A==</Cmd>
+	<Cmd ID="1004">ZEV9fg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="41117">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fQ==</Cmd>
+	<Cmd ID="011F">ADI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">ERlVLA==</Cmd>
+	<Cmd ID="1002">VUIsrg==</Cmd>
+	<Cmd ID="1003">ZQNf3A==</Cmd>
+	<Cmd ID="1004">ZEV9fg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="41828">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">ADM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">EHNBIQ==</Cmd>
+	<Cmd ID="1002">VUIsrg==</Cmd>
+	<Cmd ID="1003">YwRVXw==</Cmd>
+	<Cmd ID="1004">ZEV9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8gA=</Cmd>
+</Sample>
+<Sample Time="42532">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ADM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">CN9YIQ==</Cmd>
+	<Cmd ID="1002">VUIurg==</Cmd>
+	<Cmd ID="1003">ZATrYg==</Cmd>
+	<Cmd ID="1004">ZD99gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">8gA=</Cmd>
+</Sample>
+<Sample Time="43229">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">ADQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BiZeIQ==</Cmd>
+	<Cmd ID="1002">VUIurg==</Cmd>
+	<Cmd ID="1003">ZASddg==</Cmd>
+	<Cmd ID="1004">ZD5/gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="43933">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iw==</Cmd>
+	<Cmd ID="011F">ADU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BkBeIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZARLcw==</Cmd>
+	<Cmd ID="1004">ZD9/gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="44654">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ADY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">Br5bIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZQQkYw==</Cmd>
+	<Cmd ID="1004">ZD5+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="45358">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ADY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BqpbIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZQQkag==</Cmd>
+	<Cmd ID="1004">ZDx8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="46079">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ADc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BnBcIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZAQmbg==</Cmd>
+	<Cmd ID="1004">ZDx8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="46802">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">ADg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BldcIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZAQlbg==</Cmd>
+	<Cmd ID="1004">ZDx8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="47500">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ADg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BnpcIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZQQjag==</Cmd>
+	<Cmd ID="1004">ZDx8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="48218">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">ADk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BklcIQ==</Cmd>
+	<Cmd ID="1002">VkIurg==</Cmd>
+	<Cmd ID="1003">ZQQiaQ==</Cmd>
+	<Cmd ID="1004">ZDx8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="48923">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ADo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BixeIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZAQkbw==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="49644">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ADo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">Bj5cIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZAQkcw==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="50364">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ADs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BlRcIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZAQibQ==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="51078">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">ADw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BjxdIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZAQjcA==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="51800">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AD0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">Bm5bIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZAQidA==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="52519">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AD0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BhZdIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZQQicA==</Cmd>
+	<Cmd ID="1004">ZD1+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="53233">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AD4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BoRbIQ==</Cmd>
+	<Cmd ID="1002">V0Iurg==</Cmd>
+	<Cmd ID="1003">ZQQiag==</Cmd>
+	<Cmd ID="1004">ZD1+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="53938">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AD8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BrhaIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZAQXZw==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="54658">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AD8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BmNcIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZQQYag==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="55388">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AEA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BnlbIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZQQXcQ==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="56092">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AEE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BhFdIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZAQYbA==</Cmd>
+	<Cmd ID="1004">ZD1+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="56812">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AEE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BrFaIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZAQXaA==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="57526">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AEI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABU=</Cmd>
+	<Cmd ID="1001">BoFbIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZAQXaA==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="58418">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BlJcIQ==</Cmd>
+	<Cmd ID="1002">WEIurg==</Cmd>
+	<Cmd ID="1003">ZAQXaw==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="59114">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AEQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bm5cIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZAQXag==</Cmd>
+	<Cmd ID="1004">ZDx9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="59835">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AEQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BqJaIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZAQXaA==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="60531">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BklcIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZAQXag==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="61244">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AEY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BmlbIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZQQXaA==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="61967">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BlRcIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZQQYcQ==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="62669">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bk5cIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZAQXcA==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="63391">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AEg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BkdcIQ==</Cmd>
+	<Cmd ID="1002">WUIurg==</Cmd>
+	<Cmd ID="1003">ZAQXbg==</Cmd>
+	<Cmd ID="1004">ZDt8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="64078">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BmpbIQ==</Cmd>
+	<Cmd ID="1002">WkIurg==</Cmd>
+	<Cmd ID="1003">ZQQNcA==</Cmd>
+	<Cmd ID="1004">ZDp8gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="64792">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bg1dIQ==</Cmd>
+	<Cmd ID="1002">WkIurg==</Cmd>
+	<Cmd ID="1003">ZAQMaw==</Cmd>
+	<Cmd ID="1004">ZDt9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="65480">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AEo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BjVcIQ==</Cmd>
+	<Cmd ID="1002">WkIurg==</Cmd>
+	<Cmd ID="1003">ZAQMcA==</Cmd>
+	<Cmd ID="1004">ZDt9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="66201">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AEs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BqFZIQ==</Cmd>
+	<Cmd ID="1002">WkIurg==</Cmd>
+	<Cmd ID="1003">ZQQMbg==</Cmd>
+	<Cmd ID="1004">ZDt9gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">9gA=</Cmd>
+</Sample>
+<Sample Time="66883">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bh1dIQ==</Cmd>
+	<Cmd ID="1002">WkIurg==</Cmd>
+	<Cmd ID="1003">ZQQNcQ==</Cmd>
+	<Cmd ID="1004">ZDx+gA==</Cmd>
+	<Cmd ID="1005">mSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="67594">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AEw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">CHJcJg==</Cmd>
+	<Cmd ID="1002">WkItrg==</Cmd>
+	<Cmd ID="1003">ZQNWnA==</Cmd>
+	<Cmd ID="1004">ZDx+fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="68307">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fQ==</Cmd>
+	<Cmd ID="011F">AE0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">CqVUJg==</Cmd>
+	<Cmd ID="1002">WkIsrg==</Cmd>
+	<Cmd ID="1003">ZgMZvA==</Cmd>
+	<Cmd ID="1004">ZDx+fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="68995">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">AE0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DBdOJg==</Cmd>
+	<Cmd ID="1002">WkIrrg==</Cmd>
+	<Cmd ID="1003">ZQMHwQ==</Cmd>
+	<Cmd ID="1004">ZDx+fg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="69708">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AE4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C8hPJg==</Cmd>
+	<Cmd ID="1002">WkMrrg==</Cmd>
+	<Cmd ID="1003">ZQMAwQ==</Cmd>
+	<Cmd ID="1004">ZDx+fg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="70406">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AE8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C8lOJg==</Cmd>
+	<Cmd ID="1002">WkMrrg==</Cmd>
+	<Cmd ID="1003">ZAL/wQ==</Cmd>
+	<Cmd ID="1004">ZDx+fg==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="71125">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AE8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DAZOJg==</Cmd>
+	<Cmd ID="1002">WkMrrg==</Cmd>
+	<Cmd ID="1003">YwMBwQ==</Cmd>
+	<Cmd ID="1004">ZDx+fg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="71805">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">AFA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C+NPJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZQL8wQ==</Cmd>
+	<Cmd ID="1004">ZDx+fQ==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="72518">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AFE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C/VPJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZAL6wQ==</Cmd>
+	<Cmd ID="1004">ZDx+fQ==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="73214">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AFE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C+FOJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZAK+wg==</Cmd>
+	<Cmd ID="1004">ZDx+fQ==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="73935">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AFI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C+JPJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZALVwg==</Cmd>
+	<Cmd ID="1004">ZDx+fQ==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="74657">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AFM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C95PJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZgK7wg==</Cmd>
+	<Cmd ID="1004">ZDx+fA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="75351">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AFQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">C89PJg==</Cmd>
+	<Cmd ID="1002">W0Mrrg==</Cmd>
+	<Cmd ID="1003">ZALPwg==</Cmd>
+	<Cmd ID="1004">ZDx+fA==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="76075">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AFQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DXFUKw==</Cmd>
+	<Cmd ID="1002">W0Mqrg==</Cmd>
+	<Cmd ID="1003">ZALK0A==</Cmd>
+	<Cmd ID="1004">ZDx+fA==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="76762">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AFU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DaFSKg==</Cmd>
+	<Cmd ID="1002">W0Mkrg==</Cmd>
+	<Cmd ID="1003">ZQLqyg==</Cmd>
+	<Cmd ID="1004">ZDx+gg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="77482">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AFY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DLVTKg==</Cmd>
+	<Cmd ID="1002">XEMjrg==</Cmd>
+	<Cmd ID="1003">ZAMMyA==</Cmd>
+	<Cmd ID="1004">ZDx+kQ==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="78196">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AFY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DhpSKg==</Cmd>
+	<Cmd ID="1002">XEMqrg==</Cmd>
+	<Cmd ID="1003">ZAMs0g==</Cmd>
+	<Cmd ID="1004">ZDx+jw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="78908">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AFc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Dx1RKg==</Cmd>
+	<Cmd ID="1002">XEMrrg==</Cmd>
+	<Cmd ID="1003">ZAMr2Q==</Cmd>
+	<Cmd ID="1004">ZDx+jw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="79629">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AFg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">D9dRKg==</Cmd>
+	<Cmd ID="1002">XEMsrg==</Cmd>
+	<Cmd ID="1003">YwNk3A==</Cmd>
+	<Cmd ID="1004">ZER+jw==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="80351">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AFg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EI9SKg==</Cmd>
+	<Cmd ID="1002">XEMsrg==</Cmd>
+	<Cmd ID="1003">ZAOg3A==</Cmd>
+	<Cmd ID="1004">ZER+jw==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="81046">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AFk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EU1UKw==</Cmd>
+	<Cmd ID="1002">XEMsrg==</Cmd>
+	<Cmd ID="1003">YwOf3A==</Cmd>
+	<Cmd ID="1004">ZER+jg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="81768">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AFo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EeRTKw==</Cmd>
+	<Cmd ID="1002">XEMtrg==</Cmd>
+	<Cmd ID="1003">YwOd3A==</Cmd>
+	<Cmd ID="1004">ZER+jg==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="82464">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AFo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EhxTLA==</Cmd>
+	<Cmd ID="1002">XEMsrg==</Cmd>
+	<Cmd ID="1003">YwNe3A==</Cmd>
+	<Cmd ID="1004">ZER+jg==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="83185">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AFs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EiFULA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">ZANP3A==</Cmd>
+	<Cmd ID="1004">ZER+jg==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="83902">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AFw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EiRTLA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">ZANN3A==</Cmd>
+	<Cmd ID="1004">ZER+jQ==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="84602">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AF0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EiJULA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">YwOM3A==</Cmd>
+	<Cmd ID="1004">ZER+jQ==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="85322">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AF0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EhVTLA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">YwNP3A==</Cmd>
+	<Cmd ID="1004">ZER+jQ==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="86044">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AF4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EhJULA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">ZQOG3A==</Cmd>
+	<Cmd ID="1004">ZER+jQ==</Cmd>
+	<Cmd ID="1005">niEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="86758">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AF8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EjlTLA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">YwNM3A==</Cmd>
+	<Cmd ID="1004">ZER+jA==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="87470">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AF8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EkxTLA==</Cmd>
+	<Cmd ID="1002">XUMrrg==</Cmd>
+	<Cmd ID="1003">ZAOG3A==</Cmd>
+	<Cmd ID="1004">ZER+jA==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="88174">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AGA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EltTLA==</Cmd>
+	<Cmd ID="1002">XUMsrg==</Cmd>
+	<Cmd ID="1003">YwNJ3A==</Cmd>
+	<Cmd ID="1004">ZER+jA==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="89058">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AGE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EjFTLA==</Cmd>
+	<Cmd ID="1002">XkMsrg==</Cmd>
+	<Cmd ID="1003">YwOD3A==</Cmd>
+	<Cmd ID="1004">ZEN+jA==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="89771">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AGI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">EiBTLA==</Cmd>
+	<Cmd ID="1002">XkMsrg==</Cmd>
+	<Cmd ID="1003">YwNG3A==</Cmd>
+	<Cmd ID="1004">ZEN+iw==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="90484">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">XA==</Cmd>
+	<Cmd ID="011F">AGI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DkFDIQ==</Cmd>
+	<Cmd ID="1002">XkMGrg==</Cmd>
+	<Cmd ID="1003">YwQuYw==</Cmd>
+	<Cmd ID="1004">ZEF+gA==</Cmd>
+	<Cmd ID="1005">nyEA</Cmd>
+	<Cmd ID="1007">8gA=</Cmd>
+</Sample>
+<Sample Time="91209">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AGM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">B8xYIQ==</Cmd>
+	<Cmd ID="1002">XkMtrg==</Cmd>
+	<Cmd ID="1003">ZAR6ZA==</Cmd>
+	<Cmd ID="1004">ZDx+gA==</Cmd>
+	<Cmd ID="1005">nyEA</Cmd>
+	<Cmd ID="1007">8gA=</Cmd>
+</Sample>
+<Sample Time="91926">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">AGQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bj9eIQ==</Cmd>
+	<Cmd ID="1002">XkMtrg==</Cmd>
+	<Cmd ID="1003">ZAOzaw==</Cmd>
+	<Cmd ID="1004">ZDt+gA==</Cmd>
+	<Cmd ID="1005">WSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="92637">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AGQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BvBZIQ==</Cmd>
+	<Cmd ID="1002">XkMtrg==</Cmd>
+	<Cmd ID="1003">ZQONYw==</Cmd>
+	<Cmd ID="1004">ZDl8fw==</Cmd>
+	<Cmd ID="1005">WSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="93359">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AGU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BuVYIQ==</Cmd>
+	<Cmd ID="1002">XkMtrg==</Cmd>
+	<Cmd ID="1003">ZAOGZw==</Cmd>
+	<Cmd ID="1004">ZDd6fg==</Cmd>
+	<Cmd ID="1005">WSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="94046">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AGY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">BoNaIQ==</Cmd>
+	<Cmd ID="1002">XkMtrg==</Cmd>
+	<Cmd ID="1003">ZQOAaA==</Cmd>
+	<Cmd ID="1004">ZDZ5fQ==</Cmd>
+	<Cmd ID="1005">WSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="94768">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AGY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bm5aIQ==</Cmd>
+	<Cmd ID="1002">X0Mtrg==</Cmd>
+	<Cmd ID="1003">ZANgbA==</Cmd>
+	<Cmd ID="1004">ZDZ5fQ==</Cmd>
+	<Cmd ID="1005">TyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="95473">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AGc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Bl1bIQ==</Cmd>
+	<Cmd ID="1002">X0Msrg==</Cmd>
+	<Cmd ID="1003">ZANaZw==</Cmd>
+	<Cmd ID="1004">ZDZ6gA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="96161">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AGg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">CZJcKA==</Cmd>
+	<Cmd ID="1002">X0Mrrg==</Cmd>
+	<Cmd ID="1003">ZAMrpA==</Cmd>
+	<Cmd ID="1004">ZDh7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="96883">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AGk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DEJQKA==</Cmd>
+	<Cmd ID="1002">X0Mprg==</Cmd>
+	<Cmd ID="1003">YwK6xg==</Cmd>
+	<Cmd ID="1004">ZDh7fw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="97570">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AGk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DLNPKA==</Cmd>
+	<Cmd ID="1002">X0Morg==</Cmd>
+	<Cmd ID="1003">ZQK2yQ==</Cmd>
+	<Cmd ID="1004">ZDh7fw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="98291">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AGo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DO1OKA==</Cmd>
+	<Cmd ID="1002">X0Morg==</Cmd>
+	<Cmd ID="1003">YwK5yQ==</Cmd>
+	<Cmd ID="1004">ZDh7fg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="99005">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">AGs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DPdOKA==</Cmd>
+	<Cmd ID="1002">X0Morg==</Cmd>
+	<Cmd ID="1003">ZAK0yQ==</Cmd>
+	<Cmd ID="1004">ZDh7fg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="99708">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AGs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DMJOJw==</Cmd>
+	<Cmd ID="1002">X0Morg==</Cmd>
+	<Cmd ID="1003">ZQKyyA==</Cmd>
+	<Cmd ID="1004">ZDh7fg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="100430">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dQ==</Cmd>
+	<Cmd ID="011F">AGw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DFdQJw==</Cmd>
+	<Cmd ID="1002">X0Mjrg==</Cmd>
+	<Cmd ID="1003">ZQKxxg==</Cmd>
+	<Cmd ID="1004">ZDh7fg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="101143">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AG0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DG5QJw==</Cmd>
+	<Cmd ID="1002">X0Mkrg==</Cmd>
+	<Cmd ID="1003">ZALBxg==</Cmd>
+	<Cmd ID="1004">ZDh7fQ==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="101847">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dA==</Cmd>
+	<Cmd ID="011F">AG0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">DI1dMg==</Cmd>
+	<Cmd ID="1002">X0Mbrg==</Cmd>
+	<Cmd ID="1003">ZAbezg==</Cmd>
+	<Cmd ID="1004">ZFh7hA==</Cmd>
+	<Cmd ID="1005">bCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="102568">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AG4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">E0xSLA==</Cmd>
+	<Cmd ID="1002">YEMsrg==</Cmd>
+	<Cmd ID="1003">YwMT3A==</Cmd>
+	<Cmd ID="1004">ZEB7hA==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="103299">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">qg==</Cmd>
+	<Cmd ID="011F">AG8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Fah6UQ==</Cmd>
+	<Cmd ID="1002">YEMtrg==</Cmd>
+	<Cmd ID="1003">YwM73A==</Cmd>
+	<Cmd ID="1004">ZFF7gw==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="104020">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AG8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">FhhaOw==</Cmd>
+	<Cmd ID="1002">YEMqrg==</Cmd>
+	<Cmd ID="1003">YgYt2Q==</Cmd>
+	<Cmd ID="1004">ZF57gw==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="104715">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">qg==</Cmd>
+	<Cmd ID="011F">AHA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Gw53WA==</Cmd>
+	<Cmd ID="1002">YEMtrg==</Cmd>
+	<Cmd ID="1003">YgN73A==</Cmd>
+	<Cmd ID="1004">ZF57gw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="105437">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AHE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Gq1VOA==</Cmd>
+	<Cmd ID="1002">YEMlrg==</Cmd>
+	<Cmd ID="1003">YgRk3A==</Cmd>
+	<Cmd ID="1004">ZF57gw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="106141">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">AHI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GapbPA==</Cmd>
+	<Cmd ID="1002">YEMcrg==</Cmd>
+	<Cmd ID="1003">ZANv3A==</Cmd>
+	<Cmd ID="1004">ZF57iQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="106862">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AHI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">F+llQw==</Cmd>
+	<Cmd ID="1002">YEMprg==</Cmd>
+	<Cmd ID="1003">YQRZ3A==</Cmd>
+	<Cmd ID="1004">ZF57iQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="107551">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AHM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GcdZOg==</Cmd>
+	<Cmd ID="1002">YEIorg==</Cmd>
+	<Cmd ID="1003">ZANe3A==</Cmd>
+	<Cmd ID="1004">ZFl7iQ==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="108271">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AHQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">G2JVNw==</Cmd>
+	<Cmd ID="1002">YUIqrg==</Cmd>
+	<Cmd ID="1003">YQNh3A==</Cmd>
+	<Cmd ID="1004">ZF57iA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="108985">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">jg==</Cmd>
+	<Cmd ID="011F">AHQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">Ha5aPg==</Cmd>
+	<Cmd ID="1002">YUIqrg==</Cmd>
+	<Cmd ID="1003">YwNe3A==</Cmd>
+	<Cmd ID="1004">ZF57iA==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="109689">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AHU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GqJkRg==</Cmd>
+	<Cmd ID="1002">YUIqrg==</Cmd>
+	<Cmd ID="1003">YAM/3A==</Cmd>
+	<Cmd ID="1004">ZFV7iA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="110410">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">nQ==</Cmd>
+	<Cmd ID="011F">AHY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">HJhqTQ==</Cmd>
+	<Cmd ID="1002">YUIsrg==</Cmd>
+	<Cmd ID="1003">YgM53A==</Cmd>
+	<Cmd ID="1004">ZFB7iA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="111122">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AHY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GmFYPA==</Cmd>
+	<Cmd ID="1002">YUMprg==</Cmd>
+	<Cmd ID="1003">YgMi3A==</Cmd>
+	<Cmd ID="1004">ZFN7hw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="111812">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AHc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GCVjQw==</Cmd>
+	<Cmd ID="1002">YUMrrg==</Cmd>
+	<Cmd ID="1003">YgOo3A==</Cmd>
+	<Cmd ID="1004">ZF17hw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="112531">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AHg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GZ5SMw==</Cmd>
+	<Cmd ID="1002">YUMqrg==</Cmd>
+	<Cmd ID="1003">YgSJ3A==</Cmd>
+	<Cmd ID="1004">ZF57hw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="113252">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">aQ==</Cmd>
+	<Cmd ID="011F">AHk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GRJTNg==</Cmd>
+	<Cmd ID="1002">YUMqrg==</Cmd>
+	<Cmd ID="1003">YQQ83A==</Cmd>
+	<Cmd ID="1004">ZF57hw==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="113950">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">Xw==</Cmd>
+	<Cmd ID="011F">AHk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">F/VCKg==</Cmd>
+	<Cmd ID="1002">YkMsrg==</Cmd>
+	<Cmd ID="1003">YwL/3A==</Cmd>
+	<Cmd ID="1004">ZD97hg==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="114661">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AHo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">FnVZNA==</Cmd>
+	<Cmd ID="1002">YkMprg==</Cmd>
+	<Cmd ID="1003">YgNb3A==</Cmd>
+	<Cmd ID="1004">ZFd7hg==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="115349">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AHs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GGJbOg==</Cmd>
+	<Cmd ID="1002">YkMorg==</Cmd>
+	<Cmd ID="1003">YgNB3A==</Cmd>
+	<Cmd ID="1004">ZE97hg==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="116070">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ew==</Cmd>
+	<Cmd ID="011F">AHs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">GBpVMw==</Cmd>
+	<Cmd ID="1002">YkMorg==</Cmd>
+	<Cmd ID="1003">YgMb3A==</Cmd>
+	<Cmd ID="1004">ZEh7hg==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="116757">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AHw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">FtVeOw==</Cmd>
+	<Cmd ID="1002">YkMorg==</Cmd>
+	<Cmd ID="1003">YgM43A==</Cmd>
+	<Cmd ID="1004">ZEp7hQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="117471">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AH0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">FjpZNw==</Cmd>
+	<Cmd ID="1002">YkMprg==</Cmd>
+	<Cmd ID="1003">YwOd3A==</Cmd>
+	<Cmd ID="1004">ZF17hQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="118151">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dQ==</Cmd>
+	<Cmd ID="011F">AH0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">F15OLg==</Cmd>
+	<Cmd ID="1002">YkMrrg==</Cmd>
+	<Cmd ID="1003">YwML3A==</Cmd>
+	<Cmd ID="1004">ZEB7hQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="118857">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AH4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABY=</Cmd>
+	<Cmd ID="1001">FidaNQ==</Cmd>
+	<Cmd ID="1002">YkMmrg==</Cmd>
+	<Cmd ID="1003">YgM73A==</Cmd>
+	<Cmd ID="1004">ZEx7hQ==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="119732">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">iA==</Cmd>
+	<Cmd ID="011F">AH8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">F/BbOA==</Cmd>
+	<Cmd ID="1002">Y0Mprg==</Cmd>
+	<Cmd ID="1003">YwMS3A==</Cmd>
+	<Cmd ID="1004">ZEV7hA==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="120444">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dQ==</Cmd>
+	<Cmd ID="011F">AIA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">FtFRLw==</Cmd>
+	<Cmd ID="1002">Y0Mqrg==</Cmd>
+	<Cmd ID="1003">ZAM83A==</Cmd>
+	<Cmd ID="1004">ZFR7hA==</Cmd>
+	<Cmd ID="1005">hSEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="121141">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AIA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">FshZNQ==</Cmd>
+	<Cmd ID="1002">Y0Morg==</Cmd>
+	<Cmd ID="1003">ZAMz3A==</Cmd>
+	<Cmd ID="1004">ZEp7hA==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="121861">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AIE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">FnNYMw==</Cmd>
+	<Cmd ID="1002">Y0Morg==</Cmd>
+	<Cmd ID="1003">ZAMy3A==</Cmd>
+	<Cmd ID="1004">ZEp7gw==</Cmd>
+	<Cmd ID="1005">eyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="122583">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AII=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">FQo2IQ==</Cmd>
+	<Cmd ID="1002">Y0Mmrg==</Cmd>
+	<Cmd ID="1003">YwMw3A==</Cmd>
+	<Cmd ID="1004">ZD97gA==</Cmd>
+	<Cmd ID="1005">bSEA</Cmd>
+	<Cmd ID="1007">8kA=</Cmd>
+</Sample>
+<Sample Time="123294">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">aA==</Cmd>
+	<Cmd ID="011F">AII=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">C6BNIQ==</Cmd>
+	<Cmd ID="1002">Y0Mprg==</Cmd>
+	<Cmd ID="1003">ZQObZA==</Cmd>
+	<Cmd ID="1004">ZDx7gA==</Cmd>
+	<Cmd ID="1005">bSEA</Cmd>
+	<Cmd ID="1007">8gA=</Cmd>
+</Sample>
+<Sample Time="124000">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AIM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">B2paIQ==</Cmd>
+	<Cmd ID="1002">Y0Msrg==</Cmd>
+	<Cmd ID="1003">ZQPabQ==</Cmd>
+	<Cmd ID="1004">ZDd7gA==</Cmd>
+	<Cmd ID="1005">JyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="124711">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AIQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BrFcIQ==</Cmd>
+	<Cmd ID="1002">ZEMrrg==</Cmd>
+	<Cmd ID="1003">ZQMSZg==</Cmd>
+	<Cmd ID="1004">ZDZ6gA==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="125433">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AIQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BshbIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQMKaQ==</Cmd>
+	<Cmd ID="1004">ZDV5fw==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="126112">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AIU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpxbIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQMDaA==</Cmd>
+	<Cmd ID="1004">ZDV5fg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="126826">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AIY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BodbIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQL+bQ==</Cmd>
+	<Cmd ID="1004">ZDV5fQ==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="127547">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AIY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpRbIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQL4Zw==</Cmd>
+	<Cmd ID="1004">ZDV5fA==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="128259">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AIc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpxaIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZALyZg==</Cmd>
+	<Cmd ID="1004">ZDV5ew==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="128972">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AIg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bp9aIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQLvaw==</Cmd>
+	<Cmd ID="1004">ZDR4eg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="129660">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AIk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqtaIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQLpZg==</Cmd>
+	<Cmd ID="1004">ZDN3eg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="130373">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AIk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpZaIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZALlbQ==</Cmd>
+	<Cmd ID="1004">ZDN3eQ==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="131069">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AIo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BnRaIQ==</Cmd>
+	<Cmd ID="1002">ZEMqrg==</Cmd>
+	<Cmd ID="1003">ZQLgZg==</Cmd>
+	<Cmd ID="1004">ZDN3eA==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="131790">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AIs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqBZIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZALhbA==</Cmd>
+	<Cmd ID="1004">ZDN3dw==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="132494">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AIs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqNZIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLcaA==</Cmd>
+	<Cmd ID="1004">ZDN3dg==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="133215">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AIw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BoRaIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZALXbA==</Cmd>
+	<Cmd ID="1004">ZDN3dQ==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="133922">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AI0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BoxaIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLTZg==</Cmd>
+	<Cmd ID="1004">ZDN3dQ==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="134619">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AI0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BoxZIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZALObQ==</Cmd>
+	<Cmd ID="1004">ZDN3dA==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="135314">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AI4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqRZIQ==</Cmd>
+	<Cmd ID="1002">ZUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLKaQ==</Cmd>
+	<Cmd ID="1004">ZDJ2cw==</Cmd>
+	<Cmd ID="1005">ICEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="136033">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AI8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BoVZIQ==</Cmd>
+	<Cmd ID="1002">ZkMqrg==</Cmd>
+	<Cmd ID="1003">ZALLbQ==</Cmd>
+	<Cmd ID="1004">ZDF2cg==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="136747">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AI8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlRaIQ==</Cmd>
+	<Cmd ID="1002">ZkMqrg==</Cmd>
+	<Cmd ID="1003">ZQLGbA==</Cmd>
+	<Cmd ID="1004">ZDF2cQ==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="137442">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BnVZIQ==</Cmd>
+	<Cmd ID="1002">ZkMqrg==</Cmd>
+	<Cmd ID="1003">ZQLBaw==</Cmd>
+	<Cmd ID="1004">ZDF2cA==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="138172">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BnJZIQ==</Cmd>
+	<Cmd ID="1002">ZkMqrg==</Cmd>
+	<Cmd ID="1003">ZAK9dA==</Cmd>
+	<Cmd ID="1004">ZDF2bw==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="138893">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BldaIQ==</Cmd>
+	<Cmd ID="1002">ZkMqrg==</Cmd>
+	<Cmd ID="1003">ZQK4cA==</Cmd>
+	<Cmd ID="1004">ZDF2bw==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="139615">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AJI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BjtaIQ==</Cmd>
+	<Cmd ID="1002">ZkMprg==</Cmd>
+	<Cmd ID="1003">ZQKzbw==</Cmd>
+	<Cmd ID="1004">ZDJ3bg==</Cmd>
+	<Cmd ID="1005">JCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="140318">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlJaIQ==</Cmd>
+	<Cmd ID="1002">Z0Mprg==</Cmd>
+	<Cmd ID="1003">ZQKtcQ==</Cmd>
+	<Cmd ID="1004">ZDJ3bQ==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="141041">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AJQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmlZIQ==</Cmd>
+	<Cmd ID="1002">Z0Mprg==</Cmd>
+	<Cmd ID="1003">ZQKocQ==</Cmd>
+	<Cmd ID="1004">ZDJ3bA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="141727">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmNZIQ==</Cmd>
+	<Cmd ID="1002">Z0Mprg==</Cmd>
+	<Cmd ID="1003">ZAKkcQ==</Cmd>
+	<Cmd ID="1004">ZDJ3aw==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="142449">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AJU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BjNaIQ==</Cmd>
+	<Cmd ID="1002">Z0Morg==</Cmd>
+	<Cmd ID="1003">ZQKfcw==</Cmd>
+	<Cmd ID="1004">ZDN4ag==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="143136">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AJY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BhlbIQ==</Cmd>
+	<Cmd ID="1002">Z0Morg==</Cmd>
+	<Cmd ID="1003">ZQKbdw==</Cmd>
+	<Cmd ID="1004">ZDV5ag==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="143858">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AJY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmZbIQ==</Cmd>
+	<Cmd ID="1002">Z0Mkrg==</Cmd>
+	<Cmd ID="1003">ZAKWcw==</Cmd>
+	<Cmd ID="1004">ZDV6aQ==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="144555">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AJc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BjJcIQ==</Cmd>
+	<Cmd ID="1002">aEMerg==</Cmd>
+	<Cmd ID="1003">ZQKVbg==</Cmd>
+	<Cmd ID="1004">ZDd8aA==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="145275">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AJg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmZbIQ==</Cmd>
+	<Cmd ID="1002">aEMgrg==</Cmd>
+	<Cmd ID="1003">ZQKuaw==</Cmd>
+	<Cmd ID="1004">ZDh9bA==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="145997">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hw==</Cmd>
+	<Cmd ID="011F">AJg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmtbIQ==</Cmd>
+	<Cmd ID="1002">aEMjrg==</Cmd>
+	<Cmd ID="1003">ZAKpaQ==</Cmd>
+	<Cmd ID="1004">ZDh9aw==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="146767">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AJk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BsFZIQ==</Cmd>
+	<Cmd ID="1002">aEMmrg==</Cmd>
+	<Cmd ID="1003">ZQKjZA==</Cmd>
+	<Cmd ID="1004">ZDZ7aw==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="147480">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bn5aIQ==</Cmd>
+	<Cmd ID="1002">aEMnrg==</Cmd>
+	<Cmd ID="1003">ZQKgaw==</Cmd>
+	<Cmd ID="1004">ZDZ7ag==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="148184">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AJs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bm9bIQ==</Cmd>
+	<Cmd ID="1002">aEMmrg==</Cmd>
+	<Cmd ID="1003">ZQKbbw==</Cmd>
+	<Cmd ID="1004">ZDZ7aQ==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="148905">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AJs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bl1bIQ==</Cmd>
+	<Cmd ID="1002">aEMirg==</Cmd>
+	<Cmd ID="1003">ZAKWbQ==</Cmd>
+	<Cmd ID="1004">ZDZ7aA==</Cmd>
+	<Cmd ID="1005">KyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="149806">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AJw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BjFcIQ==</Cmd>
+	<Cmd ID="1002">aUMcrg==</Cmd>
+	<Cmd ID="1003">ZALFcw==</Cmd>
+	<Cmd ID="1004">ZDh9cQ==</Cmd>
+	<Cmd ID="1005">LyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="150518">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AJ0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BoZbIQ==</Cmd>
+	<Cmd ID="1002">aUMlrg==</Cmd>
+	<Cmd ID="1003">ZALCYQ==</Cmd>
+	<Cmd ID="1004">ZDh9cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="151239">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">AJ4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BwtXIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLBYw==</Cmd>
+	<Cmd ID="1004">ZDR5cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="151960">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJ4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqdYIQ==</Cmd>
+	<Cmd ID="1002">aUMprg==</Cmd>
+	<Cmd ID="1003">ZQLCbQ==</Cmd>
+	<Cmd ID="1004">ZDN4cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="152658">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AJ8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bm5ZIQ==</Cmd>
+	<Cmd ID="1002">aUMprg==</Cmd>
+	<Cmd ID="1003">ZQLCbA==</Cmd>
+	<Cmd ID="1004">ZDN4cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="153370">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AKA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpRYIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLCZA==</Cmd>
+	<Cmd ID="1004">ZDJ3cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="154091">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AKA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BpxZIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZALCbA==</Cmd>
+	<Cmd ID="1004">ZDJ3cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="154812">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bm9ZIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLCbA==</Cmd>
+	<Cmd ID="1004">ZDJ3cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="155524">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BjJaIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZALCaw==</Cmd>
+	<Cmd ID="1004">ZDJ3cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="156236">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bn9ZIQ==</Cmd>
+	<Cmd ID="1002">aUMprg==</Cmd>
+	<Cmd ID="1003">ZQLCbQ==</Cmd>
+	<Cmd ID="1004">ZDJ3cQ==</Cmd>
+	<Cmd ID="1005">LiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="156966">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmdZIQ==</Cmd>
+	<Cmd ID="1002">aUMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIaw==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="157677">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlBZIQ==</Cmd>
+	<Cmd ID="1002">akMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIbw==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="158399">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bk5ZIQ==</Cmd>
+	<Cmd ID="1002">akMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIcQ==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="159124">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlxZIQ==</Cmd>
+	<Cmd ID="1002">akMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIbA==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="159850">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BnNYIQ==</Cmd>
+	<Cmd ID="1002">akMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIbQ==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="160561">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlhZIQ==</Cmd>
+	<Cmd ID="1002">akMqrg==</Cmd>
+	<Cmd ID="1003">ZQLIbg==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="161283">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AKc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlpZIQ==</Cmd>
+	<Cmd ID="1002">akQqrg==</Cmd>
+	<Cmd ID="1003">ZALIbA==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="161989">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AKg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BlpZIQ==</Cmd>
+	<Cmd ID="1002">akQqrg==</Cmd>
+	<Cmd ID="1003">ZQLIcQ==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="162701">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BltZIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQLMbQ==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="163406">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BllZIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZALMaw==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="164101">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AKo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmBZIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQLMbQ==</Cmd>
+	<Cmd ID="1004">ZDF3cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="164807">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BmpZIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZALMbQ==</Cmd>
+	<Cmd ID="1004">ZDJ4cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="165510">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AKw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BqRZIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQLMZA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="166233">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AKw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BtxYIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQLMYg==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="166952">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AK0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BtBYIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQLMZg==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="167658">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">AK4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BtVYIQ==</Cmd>
+	<Cmd ID="1002">a0Qqrg==</Cmd>
+	<Cmd ID="1003">ZALMYQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">NSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="168370">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AK4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BrdYIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKaA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="169059">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AK8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BslYIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKZQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="169772">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BrVYIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKag==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="170459">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BuBXIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKZg==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="171180">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BuhXIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKYA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="171886">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bv1WIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKZQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="172605">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BwpWIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZQLKYQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="173328">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BvJXIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZALKYQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">OSEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="174014">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bs5YIQ==</Cmd>
+	<Cmd ID="1002">bEQqrg==</Cmd>
+	<Cmd ID="1003">ZALKYQ==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="174735">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">Bx5WIQ==</Cmd>
+	<Cmd ID="1002">bUQrrg==</Cmd>
+	<Cmd ID="1003">ZALOYw==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="175442">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BuZXIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLOaA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="176161">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BstYIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLOYw==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="176882">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BsFYIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZALOZA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="177578">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BtdXIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLOZw==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="178299">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BttXIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLOYw==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="179014">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">ALk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABc=</Cmd>
+	<Cmd ID="1001">BwBXIQ==</Cmd>
+	<Cmd ID="1002">bUQrrg==</Cmd>
+	<Cmd ID="1003">ZQLOYw==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="179897">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BuRXIQ==</Cmd>
+	<Cmd ID="1002">bUQqrg==</Cmd>
+	<Cmd ID="1003">ZALOZA==</Cmd>
+	<Cmd ID="1004">ZDV7cQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="180610">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">ButXIQ==</Cmd>
+	<Cmd ID="1002">bkQrrg==</Cmd>
+	<Cmd ID="1003">ZQLMYg==</Cmd>
+	<Cmd ID="1004">ZDR7cQ==</Cmd>
+	<Cmd ID="1005">QCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="181330">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">ALs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BtpXIQ==</Cmd>
+	<Cmd ID="1002">bkQrrg==</Cmd>
+	<Cmd ID="1003">ZQLMZA==</Cmd>
+	<Cmd ID="1004">ZDR7cQ==</Cmd>
+	<Cmd ID="1005">QCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="182044">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ALw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrRYIg==</Cmd>
+	<Cmd ID="1002">bkQqrg==</Cmd>
+	<Cmd ID="1003">ZAOCjA==</Cmd>
+	<Cmd ID="1004">ZDR7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="182758">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">ig==</Cmd>
+	<Cmd ID="011F">ALw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">CbldKQ==</Cmd>
+	<Cmd ID="1002">bkQorg==</Cmd>
+	<Cmd ID="1003">ZQMLqA==</Cmd>
+	<Cmd ID="1004">ZDR7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="183470">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">AL0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">C/lRKA==</Cmd>
+	<Cmd ID="1002">bkQGrg==</Cmd>
+	<Cmd ID="1003">ZAKrxA==</Cmd>
+	<Cmd ID="1004">ZDR7gg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="184167">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dQ==</Cmd>
+	<Cmd ID="011F">AL4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DFNPJw==</Cmd>
+	<Cmd ID="1002">bkQQrg==</Cmd>
+	<Cmd ID="1003">ZQK8xA==</Cmd>
+	<Cmd ID="1004">ZDR7iA==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="184878">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">AL4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DI5OJw==</Cmd>
+	<Cmd ID="1002">bkQprg==</Cmd>
+	<Cmd ID="1003">ZQK1xg==</Cmd>
+	<Cmd ID="1004">ZDR7iA==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="185584">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cg==</Cmd>
+	<Cmd ID="011F">AL8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DH5NJg==</Cmd>
+	<Cmd ID="1002">bkQqrg==</Cmd>
+	<Cmd ID="1003">ZAK0xQ==</Cmd>
+	<Cmd ID="1004">ZDR7iA==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="186303">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">cQ==</Cmd>
+	<Cmd ID="011F">AMA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DMhMJg==</Cmd>
+	<Cmd ID="1002">bkQqrg==</Cmd>
+	<Cmd ID="1003">ZQKzxg==</Cmd>
+	<Cmd ID="1004">ZDR7hw==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="187024">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AME=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DeJNJA==</Cmd>
+	<Cmd ID="1002">bkQqrg==</Cmd>
+	<Cmd ID="1003">ZQKTYw==</Cmd>
+	<Cmd ID="1004">ZDR7fw==</Cmd>
+	<Cmd ID="1005">QCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="187746">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">AME=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">CE9TIQ==</Cmd>
+	<Cmd ID="1002">b0Qsrg==</Cmd>
+	<Cmd ID="1003">ZQMQYg==</Cmd>
+	<Cmd ID="1004">ZDR7fQ==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="188466">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AMI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bn5aIQ==</Cmd>
+	<Cmd ID="1002">b0Qsrg==</Cmd>
+	<Cmd ID="1003">ZQMMaQ==</Cmd>
+	<Cmd ID="1004">ZDR7fA==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="189156">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrVYIQ==</Cmd>
+	<Cmd ID="1002">b0Qsrg==</Cmd>
+	<Cmd ID="1003">ZQMEYw==</Cmd>
+	<Cmd ID="1004">ZDR7ew==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="189859">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BshYIQ==</Cmd>
+	<Cmd ID="1002">b0Qsrg==</Cmd>
+	<Cmd ID="1003">ZQL+aA==</Cmd>
+	<Cmd ID="1004">ZDR7eg==</Cmd>
+	<Cmd ID="1005">PCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="190581">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BsRYIQ==</Cmd>
+	<Cmd ID="1002">b0Qrrg==</Cmd>
+	<Cmd ID="1003">ZQL4aw==</Cmd>
+	<Cmd ID="1004">ZDR7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="191286">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">jQ==</Cmd>
+	<Cmd ID="011F">AMU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Ce1fKg==</Cmd>
+	<Cmd ID="1002">b0Qqrg==</Cmd>
+	<Cmd ID="1003">ZQMIpg==</Cmd>
+	<Cmd ID="1004">ZDR7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="191997">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AMU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DDpVKg==</Cmd>
+	<Cmd ID="1002">cEQZrg==</Cmd>
+	<Cmd ID="1003">ZQKlyQ==</Cmd>
+	<Cmd ID="1004">YzR7gw==</Cmd>
+	<Cmd ID="1005">0CEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="192720">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AMY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DVJSKg==</Cmd>
+	<Cmd ID="1002">cEQCrg==</Cmd>
+	<Cmd ID="1003">ZAK8zA==</Cmd>
+	<Cmd ID="1004">YzR7hg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="193410">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AMc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DOxSKg==</Cmd>
+	<Cmd ID="1002">cEQCrg==</Cmd>
+	<Cmd ID="1003">ZALIyA==</Cmd>
+	<Cmd ID="1004">YzR7iQ==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">eAA=</Cmd>
+</Sample>
+<Sample Time="194128">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">AMc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DRdSKg==</Cmd>
+	<Cmd ID="1002">cEQDrg==</Cmd>
+	<Cmd ID="1003">ZALUzA==</Cmd>
+	<Cmd ID="1004">YzR7iw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="194849">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">aw==</Cmd>
+	<Cmd ID="011F">AMg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Ce5NIQ==</Cmd>
+	<Cmd ID="1002">cEQrrg==</Cmd>
+	<Cmd ID="1003">ZQMQZA==</Cmd>
+	<Cmd ID="1004">YzR7fw==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="195561">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrRZIQ==</Cmd>
+	<Cmd ID="1002">cEQsrg==</Cmd>
+	<Cmd ID="1003">ZAMOaQ==</Cmd>
+	<Cmd ID="1004">YzR7fg==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="196266">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Br1ZIQ==</Cmd>
+	<Cmd ID="1002">cEQsrg==</Cmd>
+	<Cmd ID="1003">ZQMIZg==</Cmd>
+	<Cmd ID="1004">YzR7fQ==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="196979">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AMo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrtYIQ==</Cmd>
+	<Cmd ID="1002">cEQrrg==</Cmd>
+	<Cmd ID="1003">ZQMBZA==</Cmd>
+	<Cmd ID="1004">YzR7fA==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="197684">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AMs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BpdZIQ==</Cmd>
+	<Cmd ID="1002">cEQrrg==</Cmd>
+	<Cmd ID="1003">ZAL8aQ==</Cmd>
+	<Cmd ID="1004">YzR7ew==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="198403">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AMw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BuVXIQ==</Cmd>
+	<Cmd ID="1002">cEQrrg==</Cmd>
+	<Cmd ID="1003">ZQL2Yw==</Cmd>
+	<Cmd ID="1004">YzR7ew==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="199124">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AMw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BqpZIQ==</Cmd>
+	<Cmd ID="1002">cEQrrg==</Cmd>
+	<Cmd ID="1003">ZQLyZg==</Cmd>
+	<Cmd ID="1004">YzR7eg==</Cmd>
+	<Cmd ID="1005">NyEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="199830">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AM0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BuhXIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZALlYQ==</Cmd>
+	<Cmd ID="1004">YzR7eQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="200550">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AM4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BqRZIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZALgZQ==</Cmd>
+	<Cmd ID="1004">YzR7eA==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="201271">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AM4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BtVYIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZQLcZg==</Cmd>
+	<Cmd ID="1004">YzR7dw==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="201976">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gA==</Cmd>
+	<Cmd ID="011F">AM8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BtFYIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZQLXYw==</Cmd>
+	<Cmd ID="1004">YzR7dg==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="202695">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BsdYIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZALSYQ==</Cmd>
+	<Cmd ID="1004">YzR7dQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">+AA=</Cmd>
+</Sample>
+<Sample Time="203417">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrhYIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLOag==</Cmd>
+	<Cmd ID="1004">YzR7dQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="204130">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BrdZIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLJaA==</Cmd>
+	<Cmd ID="1004">YzN6dA==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="204852">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BqZYIQ==</Cmd>
+	<Cmd ID="1002">cUQrrg==</Cmd>
+	<Cmd ID="1003">ZQLFaQ==</Cmd>
+	<Cmd ID="1004">YzJ5cw==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="205563">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ANM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BoZYIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZQLAaA==</Cmd>
+	<Cmd ID="1004">YzJ5cg==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="206269">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BqxYIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZQK7aA==</Cmd>
+	<Cmd ID="1004">YzB3cQ==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="206981">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ANQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkhZIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZQK3bg==</Cmd>
+	<Cmd ID="1004">YzB3cA==</Cmd>
+	<Cmd ID="1005">MiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="207694">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">ANU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BnhYIQ==</Cmd>
+	<Cmd ID="1002">cUQqrg==</Cmd>
+	<Cmd ID="1003">ZAKyaw==</Cmd>
+	<Cmd ID="1004">YjB3bw==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="208389">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ANU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BiJZIQ==</Cmd>
+	<Cmd ID="1002">ckQqrg==</Cmd>
+	<Cmd ID="1003">ZQKfcA==</Cmd>
+	<Cmd ID="1004">YjB3bw==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="209111">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">ANY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkNZIQ==</Cmd>
+	<Cmd ID="1002">ckQprg==</Cmd>
+	<Cmd ID="1003">ZQKbbg==</Cmd>
+	<Cmd ID="1004">YjF4bg==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="210005">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ANc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BfBbIQ==</Cmd>
+	<Cmd ID="1002">ckQnrg==</Cmd>
+	<Cmd ID="1003">ZQKWbg==</Cmd>
+	<Cmd ID="1004">YjR7bQ==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="210700">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bg9bIQ==</Cmd>
+	<Cmd ID="1002">ckQirg==</Cmd>
+	<Cmd ID="1003">ZQKQdA==</Cmd>
+	<Cmd ID="1004">YjR7bA==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="211414">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BipbIQ==</Cmd>
+	<Cmd ID="1002">ckQgrg==</Cmd>
+	<Cmd ID="1003">ZQKMcw==</Cmd>
+	<Cmd ID="1004">YjV8bw==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="212101">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ANk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BlpaIQ==</Cmd>
+	<Cmd ID="1002">ckQjrg==</Cmd>
+	<Cmd ID="1003">ZAKhaQ==</Cmd>
+	<Cmd ID="1004">YjV8bw==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="212807">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BmlaIQ==</Cmd>
+	<Cmd ID="1002">ckQlrg==</Cmd>
+	<Cmd ID="1003">ZQKdbg==</Cmd>
+	<Cmd ID="1004">YjV8bg==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="213510">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkhaIQ==</Cmd>
+	<Cmd ID="1002">ckQkrg==</Cmd>
+	<Cmd ID="1003">ZQKZaA==</Cmd>
+	<Cmd ID="1004">YjV8bQ==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="214224">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">ANs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkVbIQ==</Cmd>
+	<Cmd ID="1002">ckQlrg==</Cmd>
+	<Cmd ID="1003">ZAKUbQ==</Cmd>
+	<Cmd ID="1004">YjV8bQ==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="214911">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bg5bIQ==</Cmd>
+	<Cmd ID="1002">ckQgrg==</Cmd>
+	<Cmd ID="1003">ZQKRcw==</Cmd>
+	<Cmd ID="1004">YjZ9bA==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="215618">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">ANw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkJbIQ==</Cmd>
+	<Cmd ID="1002">ckQMrg==</Cmd>
+	<Cmd ID="1003">ZQKqbQ==</Cmd>
+	<Cmd ID="1004">YjZ9cQ==</Cmd>
+	<Cmd ID="1005">LSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="216304">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AN0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BmBaIQ==</Cmd>
+	<Cmd ID="1002">ckQlrg==</Cmd>
+	<Cmd ID="1003">ZQKpbw==</Cmd>
+	<Cmd ID="1004">YTV9cQ==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="217034">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AN4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BmZaIQ==</Cmd>
+	<Cmd ID="1002">c0Qmrg==</Cmd>
+	<Cmd ID="1003">ZQKhbg==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="217721">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AN8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkhaIQ==</Cmd>
+	<Cmd ID="1002">c0Qmrg==</Cmd>
+	<Cmd ID="1003">ZQKgcQ==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="218443">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AN8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjpbIQ==</Cmd>
+	<Cmd ID="1002">c0Qkrg==</Cmd>
+	<Cmd ID="1003">ZQKgaQ==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="219130">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BnJaIQ==</Cmd>
+	<Cmd ID="1002">c0Qmrg==</Cmd>
+	<Cmd ID="1003">ZQKfaQ==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="219852">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BmJaIQ==</Cmd>
+	<Cmd ID="1002">c0Umrg==</Cmd>
+	<Cmd ID="1003">ZAKebA==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="220531">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjdbIQ==</Cmd>
+	<Cmd ID="1002">c0Umrg==</Cmd>
+	<Cmd ID="1003">ZQKdaQ==</Cmd>
+	<Cmd ID="1004">YTV9cA==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="221268">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOI=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BlVaIQ==</Cmd>
+	<Cmd ID="1002">c0Umrg==</Cmd>
+	<Cmd ID="1003">ZAKcbQ==</Cmd>
+	<Cmd ID="1004">YTV9bw==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="221983">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BilbIQ==</Cmd>
+	<Cmd ID="1002">c0Ukrg==</Cmd>
+	<Cmd ID="1003">ZQKbbg==</Cmd>
+	<Cmd ID="1004">YTV9bw==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="222670">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjtbIQ==</Cmd>
+	<Cmd ID="1002">c0Uhrg==</Cmd>
+	<Cmd ID="1003">ZQKadA==</Cmd>
+	<Cmd ID="1004">YTV9bw==</Cmd>
+	<Cmd ID="1005">KCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="223392">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BgNcIQ==</Cmd>
+	<Cmd ID="1002">c0Uerg==</Cmd>
+	<Cmd ID="1003">ZQKwaw==</Cmd>
+	<Cmd ID="1004">YTZ+cw==</Cmd>
+	<Cmd ID="1005">JyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="224097">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BpFZIQ==</Cmd>
+	<Cmd ID="1002">c0Ulrg==</Cmd>
+	<Cmd ID="1003">ZAKvZQ==</Cmd>
+	<Cmd ID="1004">YTV9cw==</Cmd>
+	<Cmd ID="1005">JyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="224825">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AOU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BpRZIQ==</Cmd>
+	<Cmd ID="1002">c0Uqrg==</Cmd>
+	<Cmd ID="1003">ZQKuaQ==</Cmd>
+	<Cmd ID="1004">YTN7cw==</Cmd>
+	<Cmd ID="1005">JyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="225554">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjFaIQ==</Cmd>
+	<Cmd ID="1002">dEUprg==</Cmd>
+	<Cmd ID="1003">ZAKmaA==</Cmd>
+	<Cmd ID="1004">YTN7cw==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="226235">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gQ==</Cmd>
+	<Cmd ID="011F">AOc=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BnxYIQ==</Cmd>
+	<Cmd ID="1002">dEUprg==</Cmd>
+	<Cmd ID="1003">ZAKlcA==</Cmd>
+	<Cmd ID="1004">YTJ6cw==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="226947">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjZaIQ==</Cmd>
+	<Cmd ID="1002">dEUorg==</Cmd>
+	<Cmd ID="1003">ZAKkbA==</Cmd>
+	<Cmd ID="1004">YTJ6cw==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="227649">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOg=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BjpaIQ==</Cmd>
+	<Cmd ID="1002">dEUorg==</Cmd>
+	<Cmd ID="1003">ZQKjbQ==</Cmd>
+	<Cmd ID="1004">YTJ6cg==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="228363">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">AOk=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BoRYIQ==</Cmd>
+	<Cmd ID="1002">dEUprg==</Cmd>
+	<Cmd ID="1003">ZQKiag==</Cmd>
+	<Cmd ID="1004">YTJ6cg==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="229070">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BiRaIQ==</Cmd>
+	<Cmd ID="1002">dEUorg==</Cmd>
+	<Cmd ID="1003">ZQKiaQ==</Cmd>
+	<Cmd ID="1004">YTJ6cg==</Cmd>
+	<Cmd ID="1005">IiEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="229790">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOo=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkRaIQ==</Cmd>
+	<Cmd ID="1002">dEUorg==</Cmd>
+	<Cmd ID="1003">ZQKSbg==</Cmd>
+	<Cmd ID="1004">YDJ6cg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="230502">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">AOs=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BihaIQ==</Cmd>
+	<Cmd ID="1002">dUUorg==</Cmd>
+	<Cmd ID="1003">ZQKRcQ==</Cmd>
+	<Cmd ID="1004">YDJ6cg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="231192">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BexbIQ==</Cmd>
+	<Cmd ID="1002">dUUnrg==</Cmd>
+	<Cmd ID="1003">ZQKQcQ==</Cmd>
+	<Cmd ID="1004">YDJ6cg==</Cmd>
+	<Cmd ID="1005">HSEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="231903">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AOw=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bd1bIQ==</Cmd>
+	<Cmd ID="1002">dUUgrg==</Cmd>
+	<Cmd ID="1003">ZQKPcw==</Cmd>
+	<Cmd ID="1004">YDN7dQ==</Cmd>
+	<Cmd ID="1005">HCEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="232600">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AO0=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BhdbIQ==</Cmd>
+	<Cmd ID="1002">dUUkrg==</Cmd>
+	<Cmd ID="1003">ZQKidQ==</Cmd>
+	<Cmd ID="1004">YDN7dg==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="233328">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AO4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BgNbIQ==</Cmd>
+	<Cmd ID="1002">dUUlrg==</Cmd>
+	<Cmd ID="1003">ZAKhbA==</Cmd>
+	<Cmd ID="1004">YDN7dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="234042">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AO4=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BgxbIQ==</Cmd>
+	<Cmd ID="1002">dUUlrg==</Cmd>
+	<Cmd ID="1003">ZQKgbg==</Cmd>
+	<Cmd ID="1004">YDR8dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="234747">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hQ==</Cmd>
+	<Cmd ID="011F">AO8=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bi1bIQ==</Cmd>
+	<Cmd ID="1002">dUUmrg==</Cmd>
+	<Cmd ID="1003">ZAKfbA==</Cmd>
+	<Cmd ID="1004">YDR8dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="235459">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">APA=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">Bi9bIQ==</Cmd>
+	<Cmd ID="1002">dUUmrg==</Cmd>
+	<Cmd ID="1003">ZQKebA==</Cmd>
+	<Cmd ID="1004">YDR8dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="236147">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">APE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BmFaIQ==</Cmd>
+	<Cmd ID="1002">dUUmrg==</Cmd>
+	<Cmd ID="1003">ZAKdZw==</Cmd>
+	<Cmd ID="1004">YDR8dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="236868">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">gg==</Cmd>
+	<Cmd ID="011F">APE=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BnZaIQ==</Cmd>
+	<Cmd ID="1002">dUUorg==</Cmd>
+	<Cmd ID="1003">ZQKcag==</Cmd>
+	<Cmd ID="1004">YDN7dQ==</Cmd>
+	<Cmd ID="1005">GyEA</Cmd>
+	<Cmd ID="1007">/gA=</Cmd>
+</Sample>
+<Sample Time="237596">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">hA==</Cmd>
+	<Cmd ID="011F">API=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">BkJaIQ==</Cmd>
+	<Cmd ID="1002">dUUorg==</Cmd>
+	<Cmd ID="1003">ZQKcaQ==</Cmd>
+	<Cmd ID="1004">YDN7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="238311">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">jg==</Cmd>
+	<Cmd ID="011F">APM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">CUtgKg==</Cmd>
+	<Cmd ID="1002">dUUorg==</Cmd>
+	<Cmd ID="1003">ZAMSpA==</Cmd>
+	<Cmd ID="1004">YDN7fw==</Cmd>
+	<Cmd ID="1005">gCEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="239007">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">fg==</Cmd>
+	<Cmd ID="011F">APM=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DRlUKw==</Cmd>
+	<Cmd ID="1002">dUUnrg==</Cmd>
+	<Cmd ID="1003">ZAK2yg==</Cmd>
+	<Cmd ID="1004">YDN7jg==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="239728">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eA==</Cmd>
+	<Cmd ID="011F">APQ=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABg=</Cmd>
+	<Cmd ID="1001">DtRSKw==</Cmd>
+	<Cmd ID="1002">dkUnrg==</Cmd>
+	<Cmd ID="1003">ZQLy2Q==</Cmd>
+	<Cmd ID="1004">YDN7lA==</Cmd>
+	<Cmd ID="1005">UyEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="240612">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">eg==</Cmd>
+	<Cmd ID="011F">APU=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABk=</Cmd>
+	<Cmd ID="1001">EOJSKw==</Cmd>
+	<Cmd ID="1002">dkUrrg==</Cmd>
+	<Cmd ID="1003">ZQMj3A==</Cmd>
+	<Cmd ID="1004">YDt7kw==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="241319">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0104">dw==</Cmd>
+	<Cmd ID="011F">APY=</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABk=</Cmd>
+	<Cmd ID="1001">EeZQKw==</Cmd>
+	<Cmd ID="1002">dkUrrg==</Cmd>
+	<Cmd ID="1003">ZQMi3A==</Cmd>
+	<Cmd ID="1004">YDt7kw==</Cmd>
+	<Cmd ID="1005">diEA</Cmd>
+	<Cmd ID="1007">egA=</Cmd>
+</Sample>
+<Sample Time="256045">
+	<Cmd ID="0101">AFYAAA==</Cmd>
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABk=</Cmd>
+</Sample>
+<Sample Time="274210">
+	<Cmd ID="0130">AQ==</Cmd>
+	<Cmd ID="014D">AAE=</Cmd>
+	<Cmd ID="014E">ABk=</Cmd>
+</Sample>
+</Xml>

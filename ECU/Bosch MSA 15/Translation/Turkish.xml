@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Hava" />
+    <Group English="Analog Voltages"
+           Translate="Analog Voltajlar" />
+    <Group English="Cruise Control"
+           Translate="Hız Sabitleyici" />
+    <Group English="Fuel"
+           Translate="Yakıt" />
+    <Group English="Main"
+           Translate="Menü" />
+  </Dashboard>
+  <FaultCodes Import="FaultCodes_VAG" />
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="CHANNEL_00"
+           DispName="TPS 5V Beslemesi"
+           Description="Kanal 0, Analog giriş pimi 57" />
+    <Param UID="CHANNEL_01"
+           DispName="TPS Sensör"
+           Description="Kanal 1, Analog giriş pimi 15" />
+    <Param UID="CHANNEL_02"
+           DispName="MAF Sensör"
+           Description="Kanal 2, Analog giriş pimi 13" />
+    <Param UID="CHANNEL_03"
+           DispName="Kanal 3 (kullanılmıyor)"
+           Description="Kanal 3, Analog giriş" />
+    <Param UID="CHANNEL_04"
+           DispName="Kanal 4 (kullanılmıyor)"
+           Description="Kanal 4, Analog giriş" />
+    <Param UID="CHANNEL_05"
+           DispName="Akü Voltajı"
+           Description="Kanal 5, Analog giriş pimi 48" />
+    <Param UID="CHANNEL_06"
+           DispName="Kanal 6 (kullanılmıyor)"
+           Description="Kanal 6, Analog giriş pimi 39" />
+    <Param UID="CHANNEL_07"
+           DispName="MAF 5V Beslemesi"
+           Description="Kanal 7, Analog giriş pimi 19" />
+    <Param UID="CHANNEL_08"
+           DispName="Enjektör Sensörü"
+           Description="Kanal 8, Analog giriş pimi 12" />
+    <Param UID="CHANNEL_09"
+           DispName="Bilinmeyen parametre"
+           Description="Kanal 9, Analog giriş" />
+    <Param UID="CHANNEL_10"
+           DispName="Kanal 10 (kullanılmıyor)"
+           Description="Kanal 10, Analog giriş pimi 10" />
+    <Param UID="CHANNEL_11"
+           DispName="Kanal 11 (kullanılmıyor)"
+           Description="Kanal 11, Analog giriş pimi 56" />
+    <Param UID="CHANNEL_64"
+           DispName="TPS Sensör"
+           Description="Kanal 64, Analog giriş pimi 15" />
+    <Param UID="CHANNEL_65"
+           DispName="TPS 5V Beslemesi"
+           Description="Kanal 65, Analog giriş pimi 57" />
+    <Param UID="CHANNEL_66"
+           DispName="Yakıt Sıc.Sensörü"
+           Description="Kanal 66, Analog giriş pimi 63" />
+    <Param UID="CHANNEL_67"
+           DispName="Hava Sıc.Sensörü"
+           Description="Kanal 67, Analog giriş pimi 64" />
+    <Param UID="CHANNEL_68"
+           DispName="Hava Sıc.Sensörü"
+           Description="Kanal 68, Analog giriş pimi 64" />
+    <Param UID="CHANNEL_69"
+           DispName="Soğutucu Sıc.Sensörü"
+           Description="Kanal 69, Analog giriş pimi 14" />
+    <Param UID="CHANNEL_70"
+           DispName="Ent.Tur.Bas.Sensörü"
+           Description="Kanal 70. Bu, ECU'nun içindeki bir hortum üzerinden bağlanan dahili bir basınç sensörüdür.." />
+    <Param UID="ECU_ID_1"
+           DispName="ECU ID Bölüm 1"
+           Description="ECU ID'nin ilk bloğu bölünür ve VAG Numarası ve Bileşeni olarak görüntülenir." />
+    <Param UID="ECU_ID_2"
+           DispName="Adaptasyon"
+           Description="4 harfin anlamı:
+                        Uyarlama Bit İşaretleri: 0 = Uyarlama Yok. 7 = Uyarlamalar 1 + 2 + 4 geçerlidir.
+                        GXXX = GRA (Hız Kontrolü) etkin
+                        AXXX = ADR (Çalışma RPM Hızı) etkin
+                        VXXX = Değişken Devir Hızı
+                        X1XX = Enjeksiyon Sınırı
+                        X2XX = Rölanti hızı
+                        X4XX = Egzoz gazı devridaimi
+                        XX1X = Başlangıç Miktarı
+                        XX2X = Enjeksiyon Başlatma
+                        XX4X = Ön kızdırma
+                        XXX1 = Hız sınırlayıcı
+                        XXX2 = Yakıt Soğutma
+                        XXX4 = Takometre darbe anahtarlaması" />
+    <Param UID="ECU_ID_3"
+           DispName="Vites kutusu"
+           Description="Şanzımanın tipi ve versiyonu.
+                        AG = Otomatik Şanzıman
+                        SG = Manuel Şanzıman (Schaltgetriebe)
+                        DG = Doğrudan Vites Şanzımanı" />
+    <Param UID="ECU_ID_4"
+           DispName="Atölye Kodu"
+           Description="Atölye kodu EEPROM'da saklanır ve atölye tarafından programlanabilir." />
+    <Param UID="ECU_ID_5"
+           DispName="ECU ID 5"
+           Description="Bu, MSA 15 tarafından kullanılmaz. Ancak PSG 5, beş ECU ID'si gönderir." />
+    <Param UID="GROUP_1_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_1_2"
+           DispName="Enjeksiyon Miktarı D"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_1_3"
+           DispName="Mod.Piston Hac.Sens."
+           Description="Modülasyonlu Piston Hacmi Sensörü" />
+    <Param UID="GROUP_1_4"
+           DispName="Soğutucu Sıcaklığı"
+           Description="" />
+    <Param UID="GROUP_2_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_2_2"
+           DispName="Gaz Kelebeği Konumu"
+           Description="" />
+    <Param UID="GROUP_2_3_B0"
+           DispName="Klima Açık"
+           Description="Klima Kompresörü çalışıyor (ECU giriş pimi 37)" />
+    <Param UID="GROUP_2_3_B3"
+           DispName="Gaz Kelebeği Anaht."
+           Description="Gaz Kelebeği Konum Anahtarı kapalı (ECU giriş pimleri 62 ve 65)" />
+    <Param UID="GROUP_2_3_B7"
+           DispName="Rölanti Hızı Artırıldı"
+           Description="Kompresör açık olduğundan rölanti devri arttı" />
+    <Param UID="GROUP_2_4"
+           DispName="Coolant Temperature"
+           Description="" />
+    <Param UID="GROUP_3_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_3_2"
+           DispName="MAF Belirtildi"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_3_3"
+           DispName="MAF Gerçek"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_3_4"
+           DispName="EGR Görev Döngüsü"
+           Description="" />
+    <Param UID="GROUP_4_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_4_2"
+           DispName="Belirtilen Enjeks.Başl."
+           Description="Krank Açısında Ölçülmüştür = Üst Ölü Noktadan Önceki Derece (BTDC)" />
+    <Param UID="GROUP_4_3"
+           DispName="Enjeks.Gerçek Başl."
+           Description="Krank Açısında Ölçülmüştür = Üst Ölü Noktadan Önceki Derece (BTDC)" />
+    <Param UID="GROUP_4_4"
+           DispName="Soğuk Çalıştırma Valfi"
+           Description="" />
+    <Param UID="GROUP_5_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_5_2"
+           DispName="Enjekt.Başl.Mikt."
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_5_3"
+           DispName="Enjeksiy.Gerç.Başl."
+           Description="Krank Açısında Ölçülmüştür = Üst Ölü Noktadan Önceki Derece (BTDC)" />
+    <Param UID="GROUP_5_4"
+           DispName="Soğutucu Sıcaklığı"
+           Description="" />
+    <Param UID="GROUP_6_1"
+           DispName="Araç hızı"
+           Description="" />
+    <Param UID="GROUP_6_2_B0"
+           DispName="F Anah.(Fren Lamb.)"
+           Description="ECU pin 44: F Anahtarı (siyah) kapalı (Fren Lambaları açık)" />
+    <Param UID="GROUP_6_2_B3"
+           DispName="F47 Müş (Fren)"
+           Description="ECU pin 20: F47 Anahtarı (mavi) açık (Fren Anahtarı) Hız Sabitleyiciyi Kapatır" />
+    <Param UID="GROUP_6_2_B6"
+           DispName="F36 Müş.(Debriyaj)"
+           Description="ECU pin 17: F36 anahtarı açık (Debriyaj vakum havalandırma valfi)" />
+    <Param UID="GROUP_6_3_B0"
+           DispName="Hız Sab. Kapalı kalıcı"
+           Description="Hız Sabitleyici Kapalı (kalıcı)" />
+    <Param UID="GROUP_6_3_B1"
+           DispName="Hız Sab.Anlık Kap."
+           Description="Hız Sabitleyici kapatıldı (anlık)" />
+    <Param UID="GROUP_6_3_B2"
+           DispName="Hız Sab.Hızlanma!"
+           Description="Hızlanma!" />
+    <Param UID="GROUP_6_3_B3"
+           DispName="Hız Sab.Dev.Ettirme"
+           Description="Devam Et / Hızlandırma!" />
+    <Param UID="GROUP_6_3_B4"
+           DispName="Hız Sab. Fren"
+           Description="Fren Pedalıyla Çalışır" />
+    <Param UID="GROUP_6_3_B5"
+           DispName="Hız Sab.Debriyaj"
+           Description="Debriyaj pedalıyla çalışır" />
+    <Param UID="GROUP_6_4_B0"
+           DispName="Hız Sab.Etkin"
+           Description="Hız Sabitleyici etkinleştirilmiş pin 66" />
+    <Param UID="GROUP_6_4_B1"
+           DispName="Hız Sab.Anaht.Mevc."
+           Description="Mevcut anahtarı değiştir pin 66" />
+    <Param UID="GROUP_7_1"
+           DispName="Yakıt Sıcaklığı"
+           Description="" />
+    <Param UID="GROUP_7_2"
+           DispName="Bilinmeyen Parametre"
+           Description="" />
+    <Param UID="GROUP_7_3"
+           DispName="Emme Havası Sıcaklığı"
+           Description="" />
+    <Param UID="GROUP_7_4"
+           DispName="Soğutucu Sıcaklığı"
+           Description="" />
+    <Param UID="GROUP_8_1"
+           DispName="Motor hızı"
+           Description="" />
+    <Param UID="GROUP_8_2"
+           DispName="Enjeksiyon Miktarı A"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_8_3"
+           DispName="Enjeksiyon Miktarı B"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="GROUP_8_4"
+           DispName="Enjeksiyon Miktarı C"
+           Description="Strok başına miligram cinsinden ölçülür" />
+    <Param UID="ID_COMPONENT"
+           DispName="Bileşen"
+           Description="Bileşen Numarası" />
+    <Param UID="ID_VAG_NUM"
+           DispName="VAG Numarası"
+           Description="VAG Numarası" />
+  </Parameters>
+</TranslateEcu>

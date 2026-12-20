@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Yeson 28S-06, Yeson 28S-16">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <KLine>
+        <Settings Protocol="Iso9141" BusInit="FiveBaud" Baudrate="10400">
+            Protocol = "Iso9141", "Iso14230", "Kw1281" or "Honda".
+            Baudrate = most ECUs use 10400 or 9600 baud.
+            BusInit  = "None", "Fast", "FiveBaud" or "Honda" for the type of bus initialization.
+                       For a K-Line (VAG) adapter you can additionally chose between FastInit mode 1 and 2 in window 'Configure Adapter'.
+                       Some USB-RS232 adapter chips only work with mode 1 or mode 2. The timing with FastInit mode 2 is more precise.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries multiple combinations of ISO protocols, bus init modes, baudrates
+                       and physical / functional addresses until the ECU responds. (See Trace for details)
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Address ECU="0x66" Tester="0xF1" FiveBaud="0x33">
+            ECU      = This is the physical address on which the ECU listens. It is mostly between 0x10 and 0x17 for engine controllers.
+                       Set ECU address 0x33 to use functional addressing.
+                       The ECU address is not used with the ISO 9141, Kw1281 and Honda protocol.
+            Tester   = This is the address of the tester (HUD ECU Hacker)
+                       The tester address is not used with the Kw1281 and Honda protocol.
+            FiveBaud = This address is sent with 5 baud to the ECU if BusInit = "FiveBaud" is selected.
+                       The 5-Baud address is ignored by chinese ELM327 fake clones.
+        </Address>
+        <TimingHUD DelayP3="0" DelayP4="0">
+            DelayP3 instructs HUD ECU Hacker to make a pause after receiving an ECU response, before sending the next command.
+                    This is only needed for slow ECU's if you see multiple Timeout errors. (ISO 9141 and ISO 14239 recommend 50 ms)
+            DelayP4 instructs HUD ECU Hacker to make a pause after EACH byte that is sent to the ECU !
+                    This makes data transfer very slow. But some ECU's (e.g. Bosch) require it. (ISO 9141 and ISO 14239 recommend 5 ms)
+            The Yeson ECU does not need any delay. This allows scanning at maximum speed.
+        </TimingHUD>
+    </KLine>
+    <Main Encrypted="true" ShowUnknown="false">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</Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Air / Fuel / Spark" Left="545" Top="175" Witdh="Small">
+            <Param UID="IAT_Y" />
+            <Param UID="BARO_Y" />
+            <Param UID="MAP_Y" />
+            <Param UID="ALTITUDE" />
+            <Param UID="IACV_POS_Y" />
+            <Param UID="IACV_CORR_Y" />
+            <Param UID="FPULSEW_Y" />
+            <Param UID="SPRKADV_Y" />
+        </Group>
+        <Group Title="Cylinder 1" Left="545" Top="5" Witdh="Small">
+            <Param UID="O2_AVAIL_13" />
+            <Param UID="O2_VOLT_Y" Color="Green" Flags="7" MinValue="0.000" MaxValue="1200.000" />
+            <Param UID="STFT_Y" />
+            <Param UID="LTFT_Y" />
+            <Param UID="BIT_FUEL_CL" Color="Blue" />
+            <Param UID="BIT_IDLE_CL" Color="Blue" />
+            <Param UID="BIT_STROKE" Color="Blue" />
+        </Group>
+        <Group Title="Engine" Left="275" Top="5" Witdh="Small">
+            <Param UID="TPS_ABS_Y" />
+            <Param UID="TPS_REL_Y" Color="Yellow" Flags="7" MinValue="0.000" MaxValue="100.000" />
+            <Param UID="TPS_ZERO_Y" />
+            <Separator />
+            <Param UID="RPM_Y" Color="Blue" Flags="5" MaxValue="16000.000" />
+            <Param UID="IDLE_TARG_Y" />
+            <Param UID="BIT_RUNNING" Color="Blue" />
+            <Param UID="BIT_IDLE" Color="Blue" />
+            <Param UID="RUN_TIME" />
+            <Param UID="LOAD_PCT" />
+            <Separator />
+            <Param UID="COOL_TEMP_Y" Color="Orange" Flags="23" MinValue="0.000" MaxValue="100.000" AlarmAbove="90.000" />
+            <Param UID="BIT_POW_ENR" Color="Blue" />
+            <Param UID="BIT_PROT_CUT" Color="Blue" />
+            <Param UID="BIT_IDLE_CUT" Color="Blue" />
+        </Group>
+        <Group Title="Main" Left="5" Top="5" Witdh="Small">
+            <Param UID="DTC_MUXER" />
+            <Param UID="MILSTATUS" Color="Red" />
+            <Param UID="DTC_COUNT" />
+            <Param UID="MIL_TIME" />
+            <Param UID="CLR_TIME" />
+            <Param UID="CLR_WARM_UPS" />
+            <Separator />
+            <Param UID="BIT_CLUTCH" Color="Blue" />
+            <Param UID="BIT_NEUTRAL" Color="Blue" />
+            <Param UID="BIT_TILT" Color="Blue" />
+            <Param UID="BIT_WIDE_GEAR" Color="Blue" />
+            <Param UID="VBAT_Y" Color="Yellow" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Param UID="VEH_SPEED_Y" />
+            <Separator />
+            <Param UID="CAL_ID" />
+            <Param UID="CVN" />
+        </Group>
+        <Unused Left="815" Top="10" />
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+        <Preset Name="Main Parameters" Selected="BIT_RUNNING,TPS_REL_Y,RPM_Y,IACV_POS_Y,MAP_Y,BIT_FUEL_CL,O2_VOLT_Y,SPRKADV_Y,COOL_TEMP_Y,DTC_MUXER" />
+    </Graph>
+</Xml>

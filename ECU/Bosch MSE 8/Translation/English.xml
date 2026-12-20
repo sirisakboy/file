@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="AIR_CHARGE"
+           DispName="Air Charge"
+           Description="Relative air charge" />
+    <Param UID="AMBIENT_TEMP"
+           DispName="Ambient Air Temperature"
+           Description="The temperature of the ambient air." />
+    <Param UID="AVG_FUEL_CONS"
+           DispName="Average Fuel Consumption"
+           Description="Average fuel consumption during the last 5 key-ON cycles.
+                        If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="AVG_VEH_SPEED"
+           DispName="Average Vehicle Speed"
+           Description="Average vehicle speed during the last 5 key-ON cycles.
+                        If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="B_GEAR_ENGAGED"
+           DispName="Gear Engaged"
+           Description="The neutral gear is not selected.
+                        This parameter is disabled because it always reports zero." />
+    <Param UID="BARO_PRESS"
+           DispName="Ambient Air Pressure"
+           Description="The ambient atmospheric pressure" />
+    <Param UID="BATT_VOLT"
+           DispName="Battery Voltage"
+           Description="The battery voltage should be above 11.7 V when engine is off and between 14V and 16V when engine is running" />
+    <Param UID="BATT_VOLT_ADC"
+           DispName="Battery Voltage ADC"
+           Description="The battery voltage at the Analog to Digital Converter.
+                        This parameter is disabled because it shows nearly the same as parameter 'Battery Voltage'." />
+    <Param UID="CKP_EVAL"
+           DispName="Crankshaft Sensor"
+           Description="Status of crankshaft position sensor signal evaluation.
+                        The meaning of the raw values (0...6) is a secret of Bosch.
+                        Unknown values will be displayed as 'CKP Error'." />
+    <Param UID="ECT_ACT"
+           DispName="Engine Temp Actual"
+           Description="This parameter is disabled because Bosch is so stupid to use a formula which limits
+                        the temperature to 143 °C which is insufficient for air-cooled engines" />
+    <Param UID="ECT_CALC"
+           DispName="Engine Temp Calculated"
+           Description="This parameter is disabled because Bosch is so stupid to use a formula which limits
+                        the temperature to 143 °C which is insufficient for air-cooled engines" />
+    <Param UID="ECT_START"
+           DispName="Engine Temp at Start"
+           Description="The engine temperature when the engine was started" />
+    <Param UID="ECT_SUBST"
+           DispName="ECT Substitute"
+           Description="The ECU needs the engine temperature for several internal calculations.
+                        If the engine temperature sensor fails, an estimated value is used which
+                        is calculated from the 'Engine Temperature at Start' and the engine runtime." />
+    <Param UID="ECT_VOLT"
+           DispName="ECT Sensor Voltage"
+           Description="Voltage of the engine temperature sensor.
+                        This parameter is disabled because it reports always 0 Volt." />
+    <Param UID="ENG_SPEED"
+           DispName="Engine Speed"
+           Description="The rotation speed of the engine" />
+    <Param UID="EVAP_DUTY"
+           DispName="EVAP Duty Cycle"
+           Description="The opening (duty cycle) of the evaporative canister purge valve solenoid" />
+    <Param UID="EVAP_FLOW"
+           DispName="Canister Purge Flow"
+           Description="Standardized mass flow from the evaporative canister purge control" />
+    <Param UID="EXHAUST_TEMP"
+           DispName="Exhaust Gas Temp."
+           Description="Exhaust gas temperature before precatalyst" />
+    <Param UID="FUEL_ADAPT"
+           DispName="Additive Fuel Adaption"
+           Description="Additive adaptive correction of the relative fuel amount" />
+    <Param UID="FUEL_FLOW"
+           DispName="Fuel Flow"
+           Description="Volumetric flow of fuel" />
+    <Param UID="IACV_PERCENT"
+           DispName="IACV Relative"
+           Description="Desired position for the idle speed actuator" />
+    <Param UID="IACV_PERCENT2"
+           DispName="IACV Relative 2"
+           Description="This parameter is disabled because it shows the same as 'IACV Relative' but with only 1 byte resolution" />
+    <Param UID="IACV_POS"
+           DispName="IACV Position"
+           Description="Actual position of the Idle Air Control Valve stepper motor (steps 0...255)" />
+    <Param UID="IACV_TARGET"
+           DispName="IACV Target"
+           Description="Required position of the Idle Air Control Valve stepper motor (steps 0...255)" />
+    <Param UID="IAT_CALC"
+           DispName="Intake Air Temp Linear"
+           Description="Intake air temperature, linearised and calculated.
+                        This parameter is disabled because it shows the same as 'Intake Air Temperature'." />
+    <Param UID="IAT_TEMP"
+           DispName="Intake Air Temperature"
+           Description="The temperature of the air entering the engine." />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensor Voltage"
+           Description="The voltage of the intake air temperature sensor (IAT)" />
+    <Param UID="IDLE_SPEED"
+           DispName="Idle Speed Target"
+           Description="The desired idle speed" />
+    <Param UID="IGN_ANGL_BASE"
+           DispName="Ignition Angle Base"
+           Description="Basic ignition angle.
+                        This parameter is disabled because it shows the same as the OBD2 parameter 'Spark Advance'." />
+    <Param UID="IGN_ANGL_REAL"
+           DispName="Ignition Angle"
+           Description="Real ignition angle.
+                        This parameter is disabled because it shows the same as the OBD2 parameter 'Spark Advance'." />
+    <Param UID="INJ_TIME"
+           DispName="Injection Time"
+           Description="The injector pulse width. (longer pulse = more fuel)" />
+    <Param UID="LOAD_CALC"
+           DispName="Calculated Engine Load"
+           Description="The calculated engine load" />
+    <Param UID="LTFT"
+           DispName="Long Term Fuel Trim"
+           Description="Multiplicative correction of the air/fuel mixture adaptation" />
+    <Param UID="MAP_PRESS"
+           DispName="MAP Pressure"
+           Description="Intake manifold air pressure (absolute)" />
+    <Param UID="MAP_VOLT"
+           DispName="MAP Sensor Voltage"
+           Description="Voltage of the intake manifold air pressure sensor" />
+    <Param UID="MASS_CORR"
+           DispName="Mass Flow Correction"
+           Description="Correction factor for mass-flow substitute load signal" />
+    <Param UID="MIL_LAMP"
+           DispName="MIL Lamp"
+           Description="The Malfunction Lamp is on.
+                        The lamp is on when the engine is off or when a fault code (DTC) is reported by the ECU." />
+    <Param UID="MIL_STATUS"
+           DispName="MIL Status"
+           Description="This parameter is disabled because it shows the same as parameter 'MIL Lamp'" />
+    <Param UID="MIL_TRAVEL"
+           DispName="Distance run with MIL on"
+           Description="Counter for distance travelled while the malfunction lamp was on.
+                        If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="O2_HEATER"
+           DispName="O2 Heater"
+           Description="The oxygen sensor heater brings the sensor to it's operating temperature which takes approx 1 minute." />
+    <Param UID="RELAY_FAN"
+           DispName="Fan Relay"
+           Description="The ECU turns the fan on when the engine temperature exceeds approx 80 or 90 degree Celsius." />
+    <Param UID="RELAY_FUEL"
+           DispName="Fuel Pump Relay"
+           Description="When starting the engine the ECU gives battery voltage to the fuel pump
+                        which creates the fuel pressure for the fuel injectors." />
+    <Param UID="SIDE_STAND_VOLT"
+           DispName="Side Stand Sensor"
+           Description="Side stand sensor voltage.
+                        Some motorbikes do not allow to start the engine while the side stand is down." />
+    <Param UID="SPK_DWELL"
+           DispName="Spark Dwell Time"
+           Description="The time the spark coil is charged with energy (longer = stronger spark)
+                        The ECU calculates this based on battery voltage and speed." />
+    <Param UID="STFT"
+           DispName="Short Term Fuel Trim"
+           Description="Lambda controller output." />
+    <Param UID="THROT_POS"
+           DispName="Throttle Relative"
+           Description="Throttle angle relative to lower mechanical stop.
+                        This parameter is disabled because it is the same as parameter 'Throttle Position' - 2%" />
+    <Param UID="THROT_TARGET"
+           DispName="Throttle Position"
+           Description="The position of the throttle. 0% means throttle released, lower mechanical stop" />
+    <Param UID="TILT_VOLT"
+           DispName="Tilt Sensor Voltage"
+           Description="This shows the voltage of the roll-over switch (0 Volt if switch is active)
+                        When the motorbike has fallen down in an accident the ECU turns the engine off." />
+    <Param UID="TIME_COUNT"
+           DispName="Engine Run Time"
+           Description="Time elapsed since engine start" />
+    <Param UID="TORQ_ADAPT"
+           DispName="Idle Torque Adaption"
+           Description="Idle torque control adaptation" />
+    <Param UID="TORQ_PD"
+           DispName="Idle Torque Change"
+           Description="Desired torque change from the idle speed (PD-part of PID controller)
+                        See https://en.wikipedia.org/wiki/PID_controller" />
+    <Param UID="TORQ_REAL"
+           DispName="Engine Torque"
+           Description="Actual engine torque" />
+    <Param UID="TORQ_TARGET"
+           DispName="Torque Target"
+           Description="Desired engine torque" />
+    <Param UID="TOT_HOUR"
+           DispName="Total Run Time"
+           Description="Counts the total runtime of the engine. This value is stored in the non-volatile memory in the ECU." />
+    <Param UID="TOT_KM"
+           DispName="Total Kilometers"
+           Description="Counts the total kilometers of the motorbike. This value is stored in the non-volatile memory in the ECU.
+                        If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="TOT_REVOL"
+           DispName="Crank Revolutions"
+           Description="This parameter seems to show the count of engine revolutions during cranking?" />
+    <Param UID="TOT_SPARK"
+           DispName="Total Sparks"
+           Description="Counter of total number of combustion events since the engine has been started" />
+    <Param UID="TPS_VOLT"
+           DispName="TPS Sensor Voltage"
+           Description="Voltage from throttle potentiometer" />
+    <Param UID="TPS_ZERO"
+           DispName="TPS Sensor at Zero"
+           Description="Voltage when throttle potentiometer is at zero position (throttle released, lower mechanical stop)" />
+    <Param UID="UDS_F1F2"
+           DispName="System Name"
+           Description="System name" />
+    <Param UID="UNKNOWN_01"
+           DispName="Unknown 1"
+           Description="" />
+    <Param UID="UNKNOWN_02"
+           DispName="Unknown 2"
+           Description="" />
+    <Param UID="UNKNOWN_AFR"
+           DispName="Unknown AFR"
+           Description="This parameter is nearly identical to parameter 'AFR Correction Factor'." />
+    <Param UID="VSPEED"
+           DispName="Vehicle Speed"
+           Description="If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+    <Param UID="VSPEED_OUT"
+           DispName="Vehicle Speed Output"
+           Description="Vehicle speed output value to scan tool
+                        If the motorbike has no vehicle speed sensor, this parameter is always zero." />
+  </Parameters>
+</TranslateEcu>

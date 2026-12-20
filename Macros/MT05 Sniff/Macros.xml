@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2">
+    <Help>
+        // ========== Macro node =========
+
+        Usage       = Defines in which window the macro is displayed: "Sniff_Terminal" or "RS232_Terminal" or "CanRaw_Terminal" or "Iso15765_Terminal" or "Injector".
+        ScriptFile  = The name of the CSharp script file which will be compiled by HUD ECU Hacker.
+        Includes    = An optional comma separated list of script files to be included into the compilation: "SubFolder\File.cs"
+        Function    = Name of a public static function in the script file which is called when running the macro.
+        EcuModel    = The ECU model, same name as in Parameter XML file. Only needed for Injector macros.
+        Protocol    = The protocol,  same name as in Parameter XML file. Only needed for Sniff macros.
+        RequireOpen = "false" allows to open a CAN Raw connection in the macro by calling OpenCanRaw(). Only for CAN Raw Terminal.
+        
+        // ========== Param node =========
+
+        Parameters that will be passed in the same order to 'Function' in the script:
+
+        Type = "Check"     --> Display a CheckBox and pass a Bool value to the script.
+        Type = "Text"      --> Display a TextBox and pass the text as String value to the script.
+        Type = "DecValue"  --> Display a TextBox, parse the text as decimal number and pass an Integer value to the script.
+        Type = "HexValue"  --> Display a TextBox, parse the text as hexadecimal number and pass an Integer value to the script.
+        Type = "ByteArray" --> Display a TextBox, parse the text as byte array and pass a Byte[] value to the script.
+        Type = "Select"    --> Display a ComboBox with fix values, and pass the selected String value to the script.
+                               The selectable values must be defined as:
+                               FixValues = "Value1, Value2, Value3"
+        Type = "NewFile"   --> Display a TextBox where the user can enter the filename for a new file in this subfolder.
+                               and pass a String with the full path to the script.
+                               If Default has a file extension the user must enter a filename with the same extension.
+        Type = "ExistFile" --> Display a ComboBox that shows all existing files in this subfolder
+                               and pass a String with the selected full path to the script.
+                               The file extension for the files to be filtered must be defined as:
+                               Filter = "*.bin"
+        Witdh   = "150"         --> the control width in pixels (only TextBox and ComboBox)
+        Label   = "First Addr:" --> the label to be displayed for the control
+        Default = "FFFF"        --> the default value for the control ("true" / "false" for CheckBoxes)
+    </Help>
+    <Macro Display="MT05 Sniff"
+           Description="When uploading the firmware to a Delphi MT05 the K-Line baudrate is increased.
+                        This macro adapts the sniff baudrate in the correct moment."
+           Usage="Sniff_Terminal"
+           Protocol="Iso14230"
+           ScriptFile="MT05Sniff.cs"
+           Function="StartSniff" >
+    </Macro>
+</Xml>

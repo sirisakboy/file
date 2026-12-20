@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <Hint Dashboard="" />
+  <!-- If a faultcode is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- If a parameter is not defined here, it will be loaded from subfolder ECU\OBD2\Translation -->
+  <Parameters>
+    <Param UID="BARO_Y"
+           DispName="Baro Pressure"
+           Description="The barometric pressure. This is normally obtained from the MAP sensor." />
+    <Param UID="BIT_CLUTCH"
+           DispName="Clutch Switch"
+           Description="The clutch is pressed. (Pin 27 switched to GND)" />
+    <Param UID="BIT_FUEL_CL"
+           DispName="Closed Loop Enabled"
+           Description="On: The closed loop is enabled based on the feedback from the oxygen sensor.
+                        Off: The engine is running in open loop (no O2 feedback)
+                        This flag should be ON when the motor runs idle and the oxygen sensor has heated up (approx after one minute)" />
+    <Param UID="BIT_IDLE"
+           DispName="Engine Idle"
+           Description="The engine is idling (throttle is released)" />
+    <Param UID="BIT_IDLE_CL"
+           DispName="Idle Speed Feedback"
+           Description="???" />
+    <Param UID="BIT_IDLE_CUT"
+           DispName="Idling Fuel Cutoff"
+           Description="???" />
+    <Param UID="BIT_NEUTRAL"
+           DispName="Neutral Gear"
+           Description="The neutral gear is engaged. (Pin 18 switched to GND)" />
+    <Param UID="BIT_POW_ENR"
+           DispName="Power Enrichment Enable"
+           Description="Applied when putting a continuous load on the engine (more fuel in the Air/Fuel mix)" />
+    <Param UID="BIT_PROT_CUT"
+           DispName="Over Speed Fuel Cutoff"
+           Description="Over Speed Fuel Cutoff to protect the engine from too high RPM." />
+    <Param UID="BIT_RUNNING"
+           DispName="Engine Running"
+           Description="The engine is running" />
+    <Param UID="BIT_STROKE"
+           DispName="Cylinder Stroke Detection"
+           Description="The cylinder stroke detection (CID)
+                        When the intake valve suddenly opens, the manifold pressure (MAP) sensor detects a sharp pressure drop (about 1 kPa).
+                        This allows to detect the position of the cylinder.
+                        This flag should be ON while the motor is running." />
+    <Param UID="BIT_TILT"
+           DispName="Side Stand Switch"
+           Description="Fuel injection is cut off when the side-stand switch is active. (Pin 16 switched to GND)" />
+    <Param UID="BIT_WIDE_GEAR"
+           DispName="Wide Tooth Detection"
+           Description="On the fly wheel of the magnetor there is a wide tooth.
+                        This must be detected to get the exact position of the crank shaft.
+                        If this flag is OFF while the motor is running check the crank shaft sensor." />
+    <Param UID="COOL_TEMP_Y"
+           DispName="Coolant Temperature"
+           Description="Cylinder Temperature (Engine Head Temperature (EHT) sensor) or Coolant Temperature" />
+    <Param UID="FPULSEW_Y"
+           DispName="Injection Time"
+           Description="Length of time that fuel is injected (Fuel Pulse Width: longer = more fuel)" />
+    <Param UID="IACV_CORR_Y"
+           DispName="IACV Correction"
+           Description="Idle Air Control Valve Stepper Motor feedback correction (-128 ... +127 steps)" />
+    <Param UID="IACV_POS_Y"
+           DispName="IACV Position"
+           Description="The position of the Idle Air Control Valve Stepper Motor (0 ... 255)" />
+    <Param UID="IAT_Y"
+           DispName="Intake Air Temperature"
+           Description="Intake manifold air temperature" />
+    <Param UID="IDLE_TARG_Y"
+           DispName="Idle Speed Target"
+           Description="Pre-programed desired idle engine speed" />
+    <Param UID="LTFT_Y"
+           DispName="Long Term Fuel Trim"
+           Description="Long Term Fuel Trim Correction Factor (BLM = Block Learn Multiplier)
+                        Ideal value is 100%. Eg 110% = more fuel, 90% = less fuel." />
+    <Param UID="MAP_Y"
+           DispName="MAP Pressure"
+           Description="Manifold pressure from the Manifold Absolute Pressure (MAP) sensor" />
+    <Param UID="O2_VOLT_Y"
+           DispName="O2 Sensor Voltage 1"
+           Description="The voltage from the O2 (lambda) sensor. (high = rich = no oxygen in exhaust, low = lean = oxygen present)
+                        Initially high while sensor is heating up.
+                        When the engine is running properly in Closed Loop, the O2 voltage should always be alternating between 100 mV and 900 mV." />
+    <Param UID="RPM_Y"
+           DispName="Engine Speed"
+           Description="The current speed of the engine" />
+    <Param UID="SPRKADV_Y"
+           DispName="Spark Advance Angle"
+           Description="Dynamically advance or retard the spark at idle speed to get a smooth operation. Unit = Crank Angle." />
+    <Param UID="STFT_Y"
+           DispName="Short Term Fuel Trim"
+           Description="Short term fuel feedback correction factor" />
+    <Param UID="TPS_ABS_Y"
+           DispName="Throttle Position (abs)"
+           Description="The absolute throttle position (ignoring the throttle learning).
+                        0% means the throttle sensor measures 0 Volt." />
+    <Param UID="TPS_REL_Y"
+           DispName="Throttle Position (rel)"
+           Description="The relative throttle position (including the throttle learning)
+                        0% means the throttle is at the learned closed throttle position." />
+    <Param UID="TPS_ZERO_Y"
+           DispName="TPS Zero Position"
+           Description="The position of the TPS Sensor when the throttle is released (running idle)." />
+    <Param UID="TR_SPEED_Y"
+           DispName="Transient Speed"
+           Description="The meaning of this value is unknown." />
+    <Param UID="VBAT_Y"
+           DispName="Battery Voltage"
+           Description="The voltage of the battery. This is measured at pin 13 behind the kill switch." />
+    <Param UID="VEH_SPEED_Y"
+           DispName="Vehicle Speed"
+           Description="The speed of the vehicle." />
+  </Parameters>
+</TranslateEcu>

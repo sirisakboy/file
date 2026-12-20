@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air / Fuel / Spark"
+           Translate="Hava-Yakıt-Kıvılcım" />
+    <Group English="Cylinder 1"
+           Translate="Silindir 1" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Main"
+           Translate="Ana Paramatreler" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="BARO_Y"
+           DispName="Ortam Hava Basıncı"
+           Description="Barometrik basınç.Bu normalde MAP sensöründen elde edilir." />
+    <Param UID="BIT_CLUTCH"
+           DispName="Debriyaj Müşiri"
+           Description="Debriyaj basılı. (Pin 27, GND'ye geçti)" />
+    <Param UID="BIT_FUEL_CL"
+           DispName="KapalıDöngüEtkin"
+           Description="Açık: Kapalı döngü, oksijen sensöründen gelen geri bildirime göre etkinleştirilir. \ NKapalı: Motor açık döngüde çalışıyor (O2 geri beslemesi yok) \ nMotor rölantide çalıştığında ve oksijen sensörü ısındığında bu ışık AÇIK olmalıdır ( yaklaşık bir dakika sonra)" />
+    <Param UID="BIT_IDLE"
+           DispName="MotorRölantide"
+           Description="Motor rölantide (gaz serbest bırakıldı)" />
+    <Param UID="BIT_IDLE_CL"
+           DispName="BoştaHızGeriBildirimi"
+           Description="Boşta geri bildirim aktif olduğunda ışık yanar" />
+    <Param UID="BIT_IDLE_CUT"
+           DispName="RölantideYakıtKesintisi"
+           Description="Gaz kelebeği kapatıldığında ve motor rölantideyken, yakıt tüketimini kontrol etmek için güç kapatılacak ve ışıklar yanacaktır." />
+    <Param UID="BIT_NEUTRAL"
+           DispName="Boş Vites"
+           Description="Boş vites devrede. (Pin 18, GND'ye geçti)" />
+    <Param UID="BIT_POW_ENR"
+           DispName="GüçZeng.Etkinleştir"
+           Description="Motora sürekli yük yüklerken uygulanır (Hava/Yakıt karışımında daha fazla yakıt)" />
+    <Param UID="BIT_PROT_CUT"
+           DispName="Aşırı Hız Yakıt Kesimi"
+           Description="Motoru çok yüksek RPM(Devir)'den korumak için Aşırı Hız Yakıt Kesimi." />
+    <Param UID="BIT_RUNNING"
+           DispName="Çalışan Motor"
+           Description="Motor Çalışıyor" />
+    <Param UID="BIT_STROKE"
+           DispName="Silindir Strok Tespiti"
+           Description="Silindir strok algılaması (CID)
+                        Emme valfi aniden açıldığında, manifold basıncı (MAP) sensörü keskin bir basınç düşüşü (yaklaşık 1 kPa) algılar.
+                        Bu, silindirin konumunu algılamayı sağlar.
+                        Bu işaret AÇIK olmalıdır motor çalışırken." />
+    <Param UID="BIT_TILT"
+           DispName="Yan Sehpa Müşiri"
+           Description="Yan ayak anahtarı aktif olduğunda yakıt enjeksiyonu kesilir. (Pin 16 GND'ye geçti)" />
+    <Param UID="BIT_WIDE_GEAR"
+           DispName="Geniş Diş Algılama"
+           Description="Manyetörün volanında geniş bir diş vardır.
+                        Krank milinin tam konumunu elde etmek için bu tespit edilmelidir.
+                        Motor çalışırken bu işaret KAPALI ise krank mili sensörünü kontrol edin." />
+    <Param UID="COOL_TEMP_Y"
+           DispName="Soğutucu Sıcaklığı"
+           Description="Silindir Sıcaklığı (Silindir Kapağı Sıcaklığı (EHT) sensörü) veya Soğutma Suyu Sıcaklığı" />
+    <Param UID="FPULSEW_Y"
+           DispName="Enjeksiyon Süresi"
+           Description="Yakıtın püskürtüldüğü süre (Yakıt Darbe Genişliği: daha uzun = daha fazla yakıt)" />
+    <Param UID="IACV_CORR_Y"
+           DispName="IACV Düzeltmesi"
+           Description="Rölanti Hava Kontrol Vanası Step Motor geri besleme düzeltmesi (-128 ... +127 kademe)" />
+    <Param UID="IACV_POS_Y"
+           DispName="IACV Pozisyonu"
+           Description="Rölanti Hava Kontrol Vanası Step Motorunun konumu (0 ... 255)" />
+    <Param UID="IAT_Y"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Emme manifoldu hava sıcaklığı" />
+    <Param UID="IDLE_TARG_Y"
+           DispName="Boşta Hız Hedefi"
+           Description="Önceden programlanmış istenen rölanti motor devri" />
+    <Param UID="LTFT_Y"
+           DispName="Uzun Vadeli Yakıt Ayarı"
+           Description="Uzun Vadeli Yakıt Ayar Düzeltme Faktörü (BLM = Blok Öğrenme Çarpanı)
+                        İdeal değer %100'dür. Örneğin %110 = daha fazla yakıt, %90 = daha az yakıt." />
+    <Param UID="MAP_Y"
+           DispName="Map Basıncı"
+           Description="Manifold Mutlak Basıncı (MAP) sensöründen gelen manifold basıncı" />
+    <Param UID="O2_VOLT_Y"
+           DispName="O2 Sensör Voltajı 1"
+           Description="O2 (lambda) sensöründen gelen voltaj. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksek.
+                        Motor Kapalı Döngüde düzgün çalıştığında, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir ." />
+    <Param UID="RPM_Y"
+           DispName="Motor hızı"
+           Description="Motorun mevcut hızı" />
+    <Param UID="SPRKADV_Y"
+           DispName="Kıvılcım İlerleme Açısı"
+           Description="Düzgün bir çalışma elde etmek için kıvılcımı rölanti hızında dinamik olarak ilerletin veya geciktirin. Birim = Krank Açısı." />
+    <Param UID="STFT_Y"
+           DispName="KısaVadeliYakıtDüzeltme"
+           Description="Kısa vadeli yakıt geri besleme düzeltme faktörü" />
+    <Param UID="TPS_ABS_Y"
+           DispName="Gaz Kel.Kon.Tps (abs)"
+           Description="Mutlak gaz kelebeği konumu (gaz kelebeği öğrenmesi göz ardı edilir).
+                        %, gaz kelebeği sensörünün 0 Volt ölçtüğü anlamına gelir." />
+    <Param UID="TPS_REL_Y"
+           DispName="Gaz Kelebeği Kon.(rel)"
+           Description="Göreceli gaz kelebeği konumu (gaz kelebeği öğrenimi dahil)
+                        %, gaz kelebeğinin öğrenilen kapalı gaz kelebeği konumunda olduğu anlamına gelir." />
+    <Param UID="TPS_ZERO_Y"
+           DispName="TPS Sıfır Konumu"
+           Description="Gaz bırakıldığında (boşta çalışırken) TPS Sensörünün konumu." />
+    <Param UID="TR_SPEED_Y"
+           DispName="Geçici Hız"
+           Description="Bu değerin anlamı bilinmemektedir." />
+    <Param UID="VBAT_Y"
+           DispName="Akü voltajı"
+           Description="Akünün voltajı. Bu, stop anahtarının arkasındaki pim 13'te ölçülür." />
+    <Param UID="VEH_SPEED_Y"
+           DispName="Araç hızı"
+           Description="Aracın hızı." />
+  </Parameters>
+</TranslateEcu>

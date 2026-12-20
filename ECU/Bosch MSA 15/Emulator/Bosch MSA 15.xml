@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" EcuModel="Bosch MSA 15 (Diesel)" MacroFile="">
+  <Help>
+    Into this file you must enter the captured data between ECU and Scantool.
+    You can capture data in Sniff Mode. (see Help)
+    Then you can modify this data byte by byte in the window 'ECU Emulator' to study the effect on the display of the scantool.
+
+    Attribute RxBytes = The command  bytes that HUD ECU Hacker receives from the scantool.
+    Text of Command   = The response bytes that HUD ECU Hacker sends to the scantool (emulating the ECU response).
+    
+    The RxBytes may end with XX (see: 83) which means that values and amount of the following bytes are ignored.
+
+    ATTENTION:
+    If a OBD2 command sends multiple responses for one command (see: 09 04) each response must be written into a separate line.
+
+    This file must only contain the payload bytes (displayed in parenthesis in the Trace pane).
+    HUD ECU Hacker will create complete packets with checksum from this data.
+  </Help>
+  <!-- Do not edit Config, KLine, CanBus manually. The values can be changed in the Emulator window with the button 'Configure'. -->
+  <Config Protocol="KW 1281">
+    <KLine Baudrate="9600" BusInit="FiveBaud" FiveBaud="0x01" Keywords="01 8A" EcuAddr="0x11" />
+    <CanBus />
+  </Config>
+  <Kw1281 CounterStart="1">
+    Normally the block counter starts with 1, while some ECU's start with 0.
+  </Kw1281>
+  <Commands>
+    <Command RxBytes="00">
+      F6 30 32 38 39 30 36 30 32 31 47 47 20 31 2C 39 6C 20 52 34 20 45 44 43 20
+      F6 20 20 30 30
+      F6 53 47 20 20 31 34 34 33
+      F6 00 00 04 14 BF
+    </Command>
+    <Command RxBytes="05">
+      FC 02 FD 23 04 F4 23 04 F4 1B 03 09 9B 02 1E 1E 02 1B 1E 04 EE 1F 04 F1 1F
+      FC 02 FD 23 04 F4 23 04 F4 1B 03 09 9B 02 1E 1E 02 1B 1E 04 EE 1F 04 F1 1F
+    </Command>
+    <Command RxBytes="06">
+      NoResponse
+    </Command>
+    <Command RxBytes="07">
+      FC 02 FD 23 04 F4 23 04 F4 1B 03 09 9B 02 1E 1E 02 1B 1E 04 EE 1F 04 F1 1F
+    </Command>
+    <Command RxBytes="09">
+      09
+    </Command>
+    <Command RxBytes="12">
+      F4 00 26 00 00 63 CC CC 00 2C FF
+    </Command>
+    <Command RxBytes="08 00">
+      FB 03 8B
+    </Command>
+    <Command RxBytes="08 01">
+      FB 00 13
+    </Command>
+    <Command RxBytes="08 02">
+      FB 00 01
+    </Command>
+    <Command RxBytes="08 03">
+      FB 03 2A
+    </Command>
+    <Command RxBytes="08 05">
+      FB 02 68
+    </Command>
+    <Command RxBytes="08 07">
+      FB 03 8B
+    </Command>
+    <Command RxBytes="08 08">
+      FB 02 EB
+    </Command>
+    <Command RxBytes="08 42">
+      FB 03 CE
+    </Command>
+    <Command RxBytes="08 43">
+      FB 03 CF
+    </Command>
+    <Command RxBytes="08 45">
+      FB 03 CF
+    </Command>
+    <Command RxBytes="08 46">
+      FB 01 5B
+    </Command>
+    <Command RxBytes="29 01">
+      E7 01 69 00 27 33 00 15 14 FC 05 09 5F
+    </Command>
+    <Command RxBytes="29 02">
+      E7 01 69 00 21 FF 00 10 49 40 05 09 5F
+    </Command>
+    <Command RxBytes="29 03">
+      E7 01 69 00 31 C8 AA 31 85 FF 17 66 0C
+    </Command>
+    <Command RxBytes="29 04">
+      E7 01 69 00 1B 16 BC 1B 16 80 17 66 ED
+    </Command>
+    <Command RxBytes="29 05">
+      E7 01 69 00 27 33 00 1B 16 80 05 09 5F
+    </Command>
+    <Command RxBytes="29 06">
+      E7 07 64 00 10 49 49 10 3F 00 08 0A FF
+    </Command>
+    <Command RxBytes="29 07">
+      E7 05 09 5E 11 20 20 05 09 FC 05 09 5F
+    </Command>
+    <Command RxBytes="29 08">
+      E7 01 69 00 27 33 56 27 33 00 27 33 A4
+    </Command>
+    <Command RxBytes="29 09">
+      E7 01 69 00 27 33 00 27 33 FF 11 20 20
+    </Command>
+    <Command RxBytes="29 0A">
+      E7 31 85 FF 12 FF 61 12 FF 60 21 FF 00
+    </Command>
+    <Command RxBytes="29 0B">
+      E7 01 69 00 12 FF 12 12 FF 60 17 66 EC
+    </Command>
+    <Command RxBytes="29 0C">
+      E7 10 FF 50 1F C7 C1 06 4C A6 05 09 5F
+    </Command>
+    <Command RxBytes="29 0D">
+      E7 33 06 80 33 06 80 33 06 80 11 20 20
+    </Command>
+    <Command RxBytes="29 0E">
+      E7 11 20 20 11 20 20 11 20 20 11 20 20
+    </Command>
+    <Command RxBytes="29 0F">
+      E7 01 69 00 27 33 00 23 27 00 27 33 56
+    </Command>
+    <Command RxBytes="29 10">
+      E7 02 C8 00 10 FF FF 10 03 00 06 4C A6
+    </Command>
+    <Command RxBytes="29 11">
+      E7 11 20 20 11 20 20 11 20 20 11 20 20
+    </Command>
+    <Command RxBytes="29 12">
+      E7 07 64 00 10 03 01 11 20 20 11 20 20
+    </Command>
+    <Command RxBytes="29 13">
+      E7 15 14 FC 15 14 FC 11 20 20 11 20 20
+    </Command>
+    <Command RxBytes="29 14">
+      E7 01 69 00 27 33 00 15 14 FC 21 FF 00
+    </Command>
+    <Command RxBytes="29 15">
+      E7 31 C8 AA 31 85 FF 17 66 0C 10 77 47
+    </Command>
+    <Command RxBytes="29 16">
+      E7 1B 16 BC 1B 16 80 17 66 ED 07 64 00
+    </Command>
+    <Command RxBytes="29 17">
+      E7 12 FF 12 12 FF 60 17 66 EC 12 FF 61
+    </Command>
+    <Command RxBytes="29 18">
+      E7 05 09 5E 05 09 FC 05 09 5F 08 0A FF
+    </Command>
+    <Command RxBytes="29 19">
+      E7 11 20 20 11 20 20 11 20 20 11 20 20
+    </Command>
+  </Commands>
+</Xml>

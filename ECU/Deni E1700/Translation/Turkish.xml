@@ -1,0 +1,260 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+To edit Right-To-Left languages like Persian use Oxygen XML Editor (https://getintopc.com)
+To translate HUD ECU Hacker into your language copy 'Template.xml' to 'Language.xml'
+where 'Language' is the english name of your language (e.g. 'Russian.xml')
+If the attribute 'Translate' is empty the english text will be displayed.
+Some characters are not allowed in XML files:
+Use   &lt;     instead of   <
+Use   &gt;     instead of   >
+Use   &amp;    instead of   &
+Use   &quot;   instead of   "
+-->
+<TranslateEcu Version="2">
+  <!-- Enter the translations for the user hints -->
+  <Hint Dashboard="" />
+  <!-- Enter the translations for the dashboard groups -->
+  <Dashboard>
+    <Group English="Air"
+           Translate="Hava" />
+    <Group English="Closed Loop"
+           Translate="Kapalı Döngü" />
+    <Group English="Engine"
+           Translate="Motor" />
+    <Group English="Fuel"
+           Translate="Yakıt" />
+    <Group English="Main"
+           Translate="Menü" />
+    <Group English="Spark"
+           Translate="Kıvılcım" />
+    <Group English="Unknown"
+           Translate="Bilinmeyen" />
+  </Dashboard>
+  <!-- Enter the translations for the DTC's into 'Display' -->
+  <FaultCodes>
+  </FaultCodes>
+  <!-- Enter the translations for the scan parameters into 'DispName' and 'Description' -->
+  <Parameters>
+    <Param UID="ACCEL_ASYNC_FUEL"
+           DispName="Hızlanma Eşzamansız Yakıt"
+           Description="Hızlanma Eşzamansız Yakıt Enjeksiyonu
+                        Gaz yavaşça açıldığında eşzamansız olarak eklenen yakıt miktarını gösterir.
+                        Çeviri: 加速异步油量" />
+    <Param UID="ACCEL_SYNC_FUEL"
+           DispName="Hızlanma Senk. Yakıt"
+           Description="Hızlanma Senkron Yakıt Enjeksiyonu
+                        Gaz yavaşça açıldığında aynı anda eklenen yakıt miktarını gösterir.
+                        Çevirisi 加速同步油量" />
+    <Param UID="AFR"
+           DispName="Hava yakıt oranı"
+           Description="Hava / Yakıt Oranı (14.7'de optimum)" />
+    <Param UID="ALTITUDE"
+           DispName="Rakım"
+           Description="Deniz seviyesinden yükseklik, Atmosfer Basıncı ve Emilen Hava Sıcaklığından hesaplanır." />
+    <Param UID="BARO"
+           DispName="Barom. Basınç"
+           Description="Barometrik (ortam atmosferik) basıncı.
+                        Bu normalde MAP sensöründen elde edilir." />
+    <Param UID="BIT_ACCEL"
+           DispName="Hızlanma"
+           Description="motor hızlanıyor" />
+    <Param UID="BIT_ASYNC_INJ"
+           DispName="Zaman uyumsuz Enj. Etkin"
+           Description="Asenkron Yakıt Enjeksiyonu
+                        Çeviri 异步喷油" />
+    <Param UID="BIT_CL_ALLOW"
+           DispName="K/D'ye İzin Verildi"
+           Description="Kapalı döngüye izin verilir" />
+    <Param UID="BIT_CL_ENABLE"
+           DispName="K/D Etkin"
+           Description="Kapalı döngü etkin" />
+    <Param UID="BIT_DECEL"
+           DispName="Yavaşlama"
+           Description="Motor yavaşlıyor" />
+    <Param UID="BIT_ENG_DRIVING"
+           DispName="Motor Sürüşü"
+           Description="Motor Sürüşü" />
+    <Param UID="BIT_ENG_IDLE"
+           DispName="Motor Rölantide"
+           Description="Motor Rölantide" />
+    <Param UID="BIT_JUDGE_CYL"
+           DispName="Kararlı Silindir"
+           Description="Anlamı bilinmiyor. Belki bu, silindir konumunun başarıyla belirlendiği anlamına gelir?
+                        Çeviri: 判缸. İlk Çince harf şu anlamlara gelebilir: yargıla, ayırt et, ayırt et, karar ver" />
+    <Param UID="BIT_LEARN_ALLOW"
+           DispName="Yakıt Öğren.İzinVerildi"
+           Description="Yakıt kendi kendine öğrenmeye izin verilir" />
+    <Param UID="BIT_MIL"
+           DispName="MIL Lambası"
+           Description="Arıza gösterge lambası yanıyor." />
+    <Param UID="BIT_NUM_TEETH"
+           DispName="Diş Sayısı"
+           Description="Anlamı bilinmiyor. Belki bu, krank mili sensöründeki diş sayımının başarılı olduğu anlamına gelir?
+                        Çeviri 判缸数" />
+    <Param UID="BIT_PRE_INJ"
+           DispName="Enjeksiyon Öncesi"
+           Description="Enjeksiyon öncesi. Kontak anahtarı açıldığında yakıt bir kez enjekte edilir.
+                        Çeviri 预喷油" />
+    <Param UID="BIT_THROT_HIGH"
+           DispName="Gaz Yüksek"
+           Description="Gaz kelebeği %50'nin üzerinde" />
+    <Param UID="BIT_UNKNOWN_1"
+           DispName="Bilinmeyen Bayrak 1"
+           Description="'Gaz Yüksek' ile aynıdır ancak motor kapalıyken tersine çevrilir" />
+    <Param UID="BIT_UNKNOWN_5"
+           DispName="Bilinmeyen Bayrak 5"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_6"
+           DispName="Bilinmeyen Bayrak 6"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_7"
+           DispName="Bilinmeyen Bayrak 7"
+           Description="" />
+    <Param UID="BIT_UNKNOWN_8"
+           DispName="Bilinmeyen Bayrak 8"
+           Description="" />
+    <Param UID="CAL_VER"
+           DispName="Kalibrasyon Sürümü"
+           Description="ECU Kalibrasyon Versiyonu" />
+    <Param UID="CAT_DELAY"
+           DispName="Katalizör Gecikmesi"
+           Description="Katalizörün erken yanmasını geciktiren ateşleme açısı
+                        Egzoz sıcaklığı çok yükseldiğinde, katalizörün aşırı ısınmasını önlemek için ateşleme açısı azaltılır.
+                        Çevirisi 触媒早燃推迟点火角" />
+    <Param UID="CAT_PROT_FACT"
+           DispName="KatalizörKorumaZeng."
+           Description="Calayst Koruma Zenginleştirme Faktörü
+                        Egzoz sıcaklığı çok yükseldiğinde, katalizörü aşırı ısınmadan korumak için daha fazla yakıt enjekte edilir.
+                        Çeviri 触媒保护加浓系数" />
+    <Param UID="COOL_TEMP"
+           DispName="Motor Sıcaklığı"
+           Description="Motor Kafası Sıcaklığı (EHT) veya Motor Soğutma Suyu Sıcaklığı (ECT)" />
+    <Param UID="COOL_TEMP_VOLT"
+           DispName="ECT Sensör Voltajı"
+           Description="Motor Sıcaklık Sensörü Voltajı" />
+    <Param UID="DECEL_FUEL_CUT"
+           DispName="Yavaşlama Yakıt Kesme"
+           Description="Hızlı yavaşlama yakıtı kesildi
+                        Çeviri: 急减速退出油量" />
+    <Param UID="DECEL_SYNC_FUEL"
+           DispName="Yavaşl.Senkr.Yakıt"
+           Description="Yavaşlama Senkron Yakıt Enjeksiyonu
+                        Gaz yavaşça bırakıldığında aynı anda azaltılan yakıt miktarını gösterir.
+                        Çevirisi 减速同步油量" />
+    <Param UID="DRIVE_CL_CORR"
+           DispName="K/D Düzeltme Sürüşü"
+           Description="Sürüş koşullarında kapalı döngü yakıt enjeksiyonu düzeltmesi" />
+    <Param UID="ECU_MODEL"
+           DispName="ECU Modeli"
+           Description="ECU modeli (E1700)" />
+    <Param UID="FPULSE_ASYNC"
+           DispName="Zaman Uyumsuz Enj.Süresi"
+           Description="Eşzamansız enjeksiyon darbe genişliği
+                        Çeviri: 异步喷油脉宽" />
+    <Param UID="FPULSEW"
+           DispName="Enjeksiyon Süresi"
+           Description="Yakıt enjektörünün yakıt püskürtmek için açtığı aralık.
+                        Yakıt Darbe Genişliği: daha uzun = daha fazla yakıt
+                        Çeviri:" />
+    <Param UID="FUEL_LEARN_DRIVE"
+           DispName="Yakıt Öğrenme Sürüşü"
+           Description="Sürüş koşullarında yakıt kendi kendine öğrenme düzeltmesi" />
+    <Param UID="FUEL_LEARN_IDLE"
+           DispName="Rol.Yakıt Öğrenme"
+           Description="Rölanti koşullarında yakıt kendi kendine öğrenme düzeltmesi" />
+    <Param UID="HARD_VER"
+           DispName="Donanım Sürümü"
+           Description="ECU Donanım Sürümü" />
+    <Param UID="IACV_FOLL_STEP"
+           DispName="IACV Adımları Takip"
+           Description="Birim adımlardır" />
+    <Param UID="IACV_LEARN"
+           DispName="IACV Öğrenme Değeri"
+           Description="Rölanti Hava Kontrol Vanası kendi kendine öğrenme ofseti (adımlarla)" />
+    <Param UID="IACV_LEARN_ALLOW"
+           DispName="IACV Öğrn.İzin Verildi"
+           Description="IACV kendi kendine öğrenme izin işareti
+                        IACV'den çeviri自学习允许标志" />
+    <Param UID="IACV_POS"
+           DispName="IACV Durum"
+           Description="Rölanti Havası Kontrol Valfi Kademe Motorunun konumu (0 ... 255)" />
+    <Param UID="IAT"
+           DispName="Emme Havası Sıcaklığı"
+           Description="Emme manifoldu hava sıcaklığı" />
+    <Param UID="IAT_VOLT"
+           DispName="IAT Sensör Voltajı"
+           Description="Emme manifoldu hava sıcaklık sensörü voltajı" />
+    <Param UID="IDLE_CL_CORR"
+           DispName="K/D Düzeltme Boşta"
+           Description="Rölanti koşullarında kapalı döngü yakıt enjeksiyonu düzeltmesi" />
+    <Param UID="LOAD_ENR_FACT"
+           DispName="Tam Yük Zeng.Faktörü"
+           Description="Tam Yük Zeng.Faktörü" />
+    <Param UID="MANU_DATE"
+           DispName="Üretim tarihi"
+           Description="Seri numarasının ilk 6 hanesi üretici tarihidir." />
+    <Param UID="MAP"
+           DispName="Giriş Basıncı"
+           Description="Manifold Mutlak Basıncı (MAP) sensöründen manifold basıncı" />
+    <Param UID="NEUTRAL_SW"
+           DispName="Boş Vites"
+           Description="Boş vitese geçilmiştir.
+                        NOT: Deni E1700'de boş vites anahtarı için bir pim yoktur. Yani bu her zaman sıfır olacak." />
+    <Param UID="O2_VOLT"
+           DispName="O2 Sensör Voltajı 1"
+           Description="O2 (lambda) sensöründen gelen voltaj. (yüksek = zengin = egzozda oksijen yok, düşük = zayıf = oksijen mevcut)
+                        Sensör ısınırken başlangıçta yüksek.
+                        Motor Kapalı Çevrimde düzgün çalışırken, O2 voltajı her zaman 100 mV ile 900 mV arasında değişmelidir." />
+    <Param UID="REAL_PRESS"
+           DispName="Gerçek Zamanlı Basınç"
+           Description="Gerçek Zamanlı Basınç.
+                        Çeviri: 实时压力" />
+    <Param UID="ROLL"
+           DispName="Denge Sensörü"
+           Description="Devrilme sensöründeki voltaj." />
+    <Param UID="RPM"
+           DispName="Motor Hızı"
+           Description="Motorun mevcut hızı(Devri)" />
+    <Param UID="SERIAL"
+           DispName="Seri Numarası"
+           Description="Seri numarası" />
+    <Param UID="SOFT_VER"
+           DispName="Yaz.Don. sürümü"
+           Description="ECU Donanım Yazılımı Sürümü" />
+    <Param UID="SPDWELL"
+           DispName="Kıvılcım Bekleme Süresi"
+           Description="Ateşleme bobininin enerji ile şarj olma süresi (daha uzun = daha güçlü kıvılcım)
+                        ECU bunu akü voltajına ve hızına göre hesaplar." />
+    <Param UID="SPRKADV"
+           DispName="Kıvılcım İlerleme Açısı"
+           Description="Düzgün bir çalışma elde etmek için kıvılcımı rölanti hızında dinamik olarak ilerletin veya geciktirin. Birim = Krank Açısı." />
+    <Param UID="THROT_OPEN_CHANGE"
+           DispName="TP Değişimi"
+           Description="Gaz kelebeği açma değişim oranı" />
+    <Param UID="THROT_OPEN_CHANGE2"
+           DispName="Throttle Change 2"
+           Description="This parameter is identical to parameter 'Throttle Change'." />
+    <Param UID="TPS"
+           DispName="TP Konumu"
+           Description="Gaz açma" />
+    <Param UID="TPS_UNK_2"
+           DispName="TP Bilinmeyen 2"
+           Description="Bu parametre gaz kelebeği ile ilgili gibi görünüyor. Anlamı bilinmiyor." />
+    <Param UID="TPS_UNK_3"
+           DispName="TP Bilinmeyen 3"
+           Description="Bu parametre gaz kelebeği ile ilgili gibi görünüyor. Anlamı bilinmiyor." />
+    <Param UID="TPS_VOLT"
+           DispName="TP Sensör Voltajı"
+           Description="Gaz kelebeği sensörünün voltajı" />
+    <Param UID="VBAT"
+           DispName="Akü Voltajı"
+           Description="Akünün voltajı." />
+    <Param UID="WARM_ENR_FACT"
+           DispName="Isınma Zeng.Faktörü"
+           Description="Isınma Zenginleştirme Faktörü" />
+    <Param UID="WORK_COND"
+           DispName="Çalışma şartı"
+           Description="Motorun mevcut çalışma durumu" />
+  </Parameters>
+</TranslateEcu>

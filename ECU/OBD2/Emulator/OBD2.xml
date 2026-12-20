@@ -1,0 +1,501 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="2" EcuModel="Autodetect (all OBD2 compliant ECU's)" MacroFile="">
+  <Help>
+    Into this file you must enter the captured data between ECU and Scantool.
+    You can capture data in Sniff Mode. (see Help)
+    Then you can modify this data byte by byte in the window 'ECU Emulator' to study the effect on the display of the scantool.
+
+    Attribute RxBytes = The command  bytes that HUD ECU Hacker receives from the scantool.
+    Text of Command   = The response bytes that HUD ECU Hacker sends to the scantool (emulating the ECU response).
+
+    The RxBytes may end with XX (see: 83) which means that values and amount of the following bytes are ignored.
+
+    ATTENTION:
+    If a OBD2 command sends multiple responses for one command (see: 09 04) each response must be written into a separate line.
+
+    This file must only contain the payload bytes (displayed in parenthesis in the Trace pane).
+    HUD ECU Hacker will create complete packets with checksum from this data.
+  </Help>
+  <!-- Do not edit Config, KLine, CanBus manually. The values can be changed in the Emulator window with the button 'Configure'. -->
+  <Config Protocol="ISO 14230">
+    <KLine Baudrate="10400" BusInit="Fast" EcuAddr="0x11" />
+    <CanBus />
+  </Config>
+  <Commands>
+    <Command RxBytes="01 00">
+      41 00 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 01">
+      41 01 81
+    </Command>
+    <Command RxBytes="01 02">
+      41 02 01 13
+    </Command>
+    <Command RxBytes="01 03">
+      41 03 02 00
+    </Command>
+    <Command RxBytes="01 04">
+      41 04 6A
+    </Command>
+    <Command RxBytes="01 05">
+      41 05 5B
+    </Command>
+    <Command RxBytes="01 06">
+      41 06 8B 84
+    </Command>
+    <Command RxBytes="01 07">
+      41 07 79 3D
+    </Command>
+    <Command RxBytes="01 08">
+      41 08 89 2C
+    </Command>
+    <Command RxBytes="01 09">
+      41 09 88 B2
+    </Command>
+    <Command RxBytes="01 0A">
+      41 0A 53
+    </Command>
+    <Command RxBytes="01 0B">
+      41 0B 52
+    </Command>
+    <Command RxBytes="01 0C">
+      41 0C 77 7F
+    </Command>
+    <Command RxBytes="01 0D">
+      41 0D 55
+    </Command>
+    <Command RxBytes="01 0E">
+      41 0E ED
+    </Command>
+    <Command RxBytes="01 0F">
+      41 0F 56
+    </Command>
+    <Command RxBytes="01 10">
+      41 10 33 54
+    </Command>
+    <Command RxBytes="01 11">
+      41 11 5C
+    </Command>
+    <Command RxBytes="01 12">
+      41 12 02
+    </Command>
+    <Command RxBytes="01 13">
+      41 13 03
+    </Command>
+    <Command RxBytes="01 14">
+      41 14 83 79
+    </Command>
+    <Command RxBytes="01 15">
+      41 15 3E 85
+    </Command>
+    <Command RxBytes="01 16">
+      41 16 5E 7C
+    </Command>
+    <Command RxBytes="01 17">
+      41 17 A6 7E
+    </Command>
+    <Command RxBytes="01 18">
+      41 18 A3 5E
+    </Command>
+    <Command RxBytes="01 19">
+      41 19 B2 7E
+    </Command>
+    <Command RxBytes="01 1A">
+      41 1A A6 70
+    </Command>
+    <Command RxBytes="01 1B">
+      41 1B A1 7E
+    </Command>
+    <Command RxBytes="01 1C">
+      7F 01 78
+      41 1C 06
+    </Command>
+    <Command RxBytes="01 1D">
+      41 1D 03
+    </Command>
+    <Command RxBytes="01 1E">
+      41 1E 00
+    </Command>
+    <Command RxBytes="01 1F">
+      41 1F 1B 7F
+    </Command>
+    <Command RxBytes="01 20">
+      41 20 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 21">
+      41 21 01 7F
+    </Command>
+    <Command RxBytes="01 22">
+      41 22 4E 7F
+    </Command>
+    <Command RxBytes="01 23">
+      41 23 09 7F
+    </Command>
+    <Command RxBytes="01 24">
+      41 24 83 7F 5B 7F
+    </Command>
+    <Command RxBytes="01 25">
+      41 25 4C 7F 97 7F
+    </Command>
+    <Command RxBytes="01 26">
+      41 26 9A 7F 98 7F
+    </Command>
+    <Command RxBytes="01 27">
+      41 27 96 7F 9B 7F
+    </Command>
+    <Command RxBytes="01 28">
+      41 28 94 7F 4F 7F
+    </Command>
+    <Command RxBytes="01 29">
+      41 29 93 7F 54 7F
+    </Command>
+    <Command RxBytes="01 2A">
+      41 2A 71 7F A1 7F
+    </Command>
+    <Command RxBytes="01 2B">
+      41 2B 80 7F A7 7F
+    </Command>
+    <Command RxBytes="01 2C">
+      41 2C 80
+    </Command>
+    <Command RxBytes="01 2D">
+      41 2D 70
+    </Command>
+    <Command RxBytes="01 2E">
+      41 2E 40
+    </Command>
+    <Command RxBytes="01 2F">
+      41 2F 78
+    </Command>
+    <Command RxBytes="01 30">
+      41 30 2A
+    </Command>
+    <Command RxBytes="01 31">
+      41 31 07 7F
+    </Command>
+    <Command RxBytes="01 32">
+      41 32 7A 7F
+    </Command>
+    <Command RxBytes="01 33">
+      41 33 66
+    </Command>
+    <Command RxBytes="01 34">
+      41 34 76 7F 64 7F
+    </Command>
+    <Command RxBytes="01 35">
+      41 35 4C 7F 97 7F
+    </Command>
+    <Command RxBytes="01 36">
+      41 36 9A 7F 98 7F
+    </Command>
+    <Command RxBytes="01 37">
+      41 37 96 7F 9B 7F
+    </Command>
+    <Command RxBytes="01 38">
+      41 38 94 7F 4F 7F
+    </Command>
+    <Command RxBytes="01 39">
+      41 39 93 7F 54 7F
+    </Command>
+    <Command RxBytes="01 3A">
+      41 3A 71 7F A1 7F
+    </Command>
+    <Command RxBytes="01 3B">
+      41 3B 80 7F A7 7F
+    </Command>
+    <Command RxBytes="01 3C">
+      41 3C 30 44
+    </Command>
+    <Command RxBytes="01 3D">
+      41 3D 22 15
+    </Command>
+    <Command RxBytes="01 3E">
+      41 3E 20 14
+    </Command>
+    <Command RxBytes="01 3F">
+      41 3F 28 84
+    </Command>
+    <Command RxBytes="01 40">
+      41 40 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 41">
+      41 41 00 0F FF 00
+    </Command>
+    <Command RxBytes="01 42">
+      41 42 38 7F
+    </Command>
+    <Command RxBytes="01 43">
+      41 43 01 7F
+    </Command>
+    <Command RxBytes="01 44">
+      41 44 81 7F
+    </Command>
+    <Command RxBytes="01 45">
+      41 45 55
+    </Command>
+    <Command RxBytes="01 46">
+      41 46 3B
+    </Command>
+    <Command RxBytes="01 47">
+      41 47 55
+    </Command>
+    <Command RxBytes="01 48">
+      41 48 55
+    </Command>
+    <Command RxBytes="01 49">
+      41 49 55
+    </Command>
+    <Command RxBytes="01 4A">
+      41 4A 55
+    </Command>
+    <Command RxBytes="01 4B">
+      41 4B 55
+    </Command>
+    <Command RxBytes="01 4C">
+      41 4C 54
+    </Command>
+    <Command RxBytes="01 4D">
+      41 4D 64 7F
+    </Command>
+    <Command RxBytes="01 4E">
+      41 4E 14 7F
+    </Command>
+    <Command RxBytes="01 4F">
+      41 4F 04 10 40 4D
+    </Command>
+    <Command RxBytes="01 51">
+      41 51 01
+    </Command>
+    <Command RxBytes="01 52">
+      41 52 E0
+    </Command>
+    <Command RxBytes="01 53">
+      41 53 10 E0
+    </Command>
+    <Command RxBytes="01 54">
+      41 54 10 E0
+    </Command>
+    <Command RxBytes="01 55">
+      41 55 8B 84
+    </Command>
+    <Command RxBytes="01 56">
+      41 56 79 3D
+    </Command>
+    <Command RxBytes="01 57">
+      41 57 89 2C
+    </Command>
+    <Command RxBytes="01 58">
+      41 58 88 B2
+    </Command>
+    <Command RxBytes="01 59">
+      41 59 09 7F
+    </Command>
+    <Command RxBytes="01 5A">
+      41 5A 54
+    </Command>
+    <Command RxBytes="01 5B">
+      41 5B 94
+    </Command>
+    <Command RxBytes="01 5C">
+      41 5C 64
+    </Command>
+    <Command RxBytes="01 5D">
+      41 5D 64 23
+    </Command>
+    <Command RxBytes="01 5E">
+      41 5E 01 23
+    </Command>
+    <Command RxBytes="01 5F">
+      41 5F 0E
+    </Command>
+    <Command RxBytes="01 60">
+      41 60 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 61">
+      41 61 9E
+    </Command>
+    <Command RxBytes="01 62">
+      41 62 8E
+    </Command>
+    <Command RxBytes="01 63">
+      41 63 4E 82
+    </Command>
+    <Command RxBytes="01 64">
+      41 64 8E C3 E1 D1 B5
+    </Command>
+    <Command RxBytes="01 65">
+      41 65 0F 05
+    </Command>
+    <Command RxBytes="01 66">
+      41 66 03 C3 E1 D1 B5
+    </Command>
+    <Command RxBytes="01 67">
+      41 67 03 C3 E1
+    </Command>
+    <Command RxBytes="01 68">
+      41 68 3F C3 F1 A3 E8 98 7A
+    </Command>
+    <Command RxBytes="01 69">
+      41 69 3F C3 F1 A3 E8 98 7A
+    </Command>
+    <Command RxBytes="01 6A">
+      41 6A 0F C3 E1 A2 B9
+    </Command>
+    <Command RxBytes="01 6B">
+      41 6B 0F E1 93 88 7A
+    </Command>
+    <Command RxBytes="01 6C">
+      41 6C 0F E1 C1 B9 B0
+    </Command>
+    <Command RxBytes="01 6D">
+      41 6D 3F 15 7F 1B 7F 7A 1E 7F 14 7F 73
+    </Command>
+    <Command RxBytes="01 6E">
+      41 6E 3F 15 7F 7F 7A 1E 7F 14 7F
+    </Command>
+    <Command RxBytes="01 6F">
+      41 6F 03 7F 6A
+    </Command>
+    <Command RxBytes="01 70">
+      41 70 3F 15 7F 1B 7F 44 7F 3F 7F 12
+    </Command>
+    <Command RxBytes="01 71">
+      41 71 3F 15 7F 1B 7F 21
+    </Command>
+    <Command RxBytes="01 72">
+      41 72 0F 5F 1B 4F 15
+    </Command>
+    <Command RxBytes="01 73">
+      41 73 03 5F 1B 4F 15
+    </Command>
+    <Command RxBytes="01 78">
+      41 78 0F 2F 7F 2A 7F 30 7F 28 7F
+    </Command>
+    <Command RxBytes="01 79">
+      41 79 7F 30 7F 28 7F 0F 2F 7F 2A
+    </Command>
+    <Command RxBytes="01 7F">
+      41 7F 07 08 7F 7F 7F 00 F3 26 59 00 3F F3 26
+    </Command>
+    <Command RxBytes="01 80">
+      41 80 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 83">
+      41 83 03 0C 7F 10 7F
+    </Command>
+    <Command RxBytes="01 84">
+      41 84 7F
+    </Command>
+    <Command RxBytes="01 87">
+      41 87 03 0C 7F 10 7F
+    </Command>
+    <Command RxBytes="01 A0">
+      41 A0 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 C0">
+      41 C0 FF FF FF FF
+    </Command>
+    <Command RxBytes="01 E0">
+      41 E0 FF FF FF FE
+    </Command>
+    <Command RxBytes="02 00 00">
+      42 00 00 F6 16 B0 00
+    </Command>
+    <Command RxBytes="02 01 00">
+      42 01 00 81
+    </Command>
+    <Command RxBytes="02 02 00">
+      42 02 00 01 13
+    </Command>
+    <Command RxBytes="02 03 00">
+      42 03 00 01 59
+    </Command>
+    <Command RxBytes="02 04 00">
+      42 04 00 37
+    </Command>   
+    <Command RxBytes="02 06 00">
+      42 06 00 16 32
+    </Command>
+    <Command RxBytes="02 07 00">
+      42 07 00 90 AA
+    </Command>
+    <Command RxBytes="02 0C 00">
+      42 0C 00 37 4F
+    </Command>
+    <Command RxBytes="02 0E 00">
+      42 0E 00 9D
+    </Command>
+    <Command RxBytes="02 0F 00">
+      42 0F 00 26
+    </Command>
+    <Command RxBytes="02 11 00">
+      42 11 00 9C
+    </Command>
+    <Command RxBytes="02 13 00">
+      42 13 00 33
+    </Command>
+    <Command RxBytes="02 14 00">
+      42 14 00 A3 39
+    </Command>
+    <Command RxBytes="03">
+      43 10 98 02 10 01 20
+      43 01 13 00 31 23 00
+      43 03 36 00 00 00 00
+    </Command>
+    <Command RxBytes="04">
+      44
+    </Command>
+    <Command RxBytes="05 01 01">
+      45 01 01 5A
+    </Command>
+    <Command RxBytes="05 02 01">
+      45 02 01 70
+    </Command>
+    <Command RxBytes="05 03 01">
+      45 03 01 92
+    </Command>
+    <Command RxBytes="05 04 01">
+      45 04 01 4A
+    </Command>
+    <Command RxBytes="05 05 01">
+      45 05 01 12 00 19
+    </Command>
+    <Command RxBytes="07">
+      47 01 71 00 00 00 00
+    </Command>
+    <Command RxBytes="09 00">
+      49 00 01 FF F0 00 00
+    </Command>
+    <Command RxBytes="09 02">
+      49 02 01 00 00 00 31
+      49 02 02 47 31 59 5A
+      49 02 03 32 33 4A 39
+      49 02 04 50 35 38 30
+      49 02 05 33 34 32 37
+    </Command>
+    <Command RxBytes="09 04">
+      49 04 01 42 4A 32 35
+      49 04 02 30 31 38 46
+      49 04 03 00 00 00 00
+      49 04 04 00 00 00 00
+    </Command>
+    <Command RxBytes="09 06">
+      49 06 01 00 00 F2 29
+    </Command>
+    <Command RxBytes="09 0A">
+      49 0A 01 45 43 4D 00 2D 45 6E 67 69 6E 65 20 43 6F 6E 74 72 6F 6C 00
+    </Command>
+    <Command RxBytes="3E">
+      7E
+    </Command>
+    <Command RxBytes="81">
+      C1 EF 8F
+    </Command>
+    <Command RxBytes="82">
+      C2
+    </Command>
+    <Command RxBytes="83 03 XX">
+      C3 03
+    </Command>
+  </Commands>
+</Xml>

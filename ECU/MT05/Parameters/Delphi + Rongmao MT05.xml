@@ -1,0 +1,728 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Delphi MT05, Delphi MT05.2, Rongmao MT05">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <KLine>
+        <Settings Protocol="Iso14230" BusInit="Fast" Baudrate="10400">
+            Protocol = "Iso9141", "Iso14230", "Kw1281" or "Honda".
+            Baudrate = most ECUs use 10400 or 9600 baud.
+            BusInit  = "None", "Fast", "FiveBaud" or "Honda" for the type of bus initialization.
+                       For a K-Line (VAG) adapter you can additionally chose between FastInit mode 1 and 2 in window 'Configure Adapter'.
+                       Some USB-RS232 adapter chips only work with mode 1 or mode 2. The timing with FastInit mode 2 is more precise.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries multiple combinations of ISO protocols, bus init modes, baudrates
+                       and physical / functional addresses until the ECU responds. (See Trace for details)
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Address ECU="0x11" Tester="0xF1" FiveBaud="0x33">
+            ECU      = This is the physical address on which the ECU listens. It is mostly between 0x10 and 0x17 for engine controllers.
+                       Set ECU address 0x33 to use functional addressing.
+                       The ECU address is not used with the ISO 9141, Kw1281 and Honda protocol.
+            Tester   = This is the address of the tester (HUD ECU Hacker)
+                       The tester address is not used with the Kw1281 and Honda protocol.
+            FiveBaud = This address is sent with 5 baud to the ECU if BusInit = "FiveBaud" is selected.
+                       The 5-Baud address is ignored by chinese ELM327 fake clones.
+        </Address>
+        <TimingHUD DelayP3="0" DelayP4="0">
+            DelayP3 instructs HUD ECU Hacker to make a pause after receiving an ECU response, before sending the next command.
+                    This is only needed for slow ECU's if you see multiple Timeout errors. (ISO 9141 and ISO 14239 recommend 50 ms)
+            DelayP4 instructs HUD ECU Hacker to make a pause after EACH byte that is sent to the ECU !
+                    This makes data transfer very slow. But some ECU's (e.g. Bosch) require it. (ISO 9141 and ISO 14239 recommend 5 ms)
+            The MT05 does not need any delay. This allows scanning at maximum speed.
+        </TimingHUD>
+        <TimingECU Params="00 02 00 14 00">
+            These are the parameters for 'Access Timing Parameters' and sub command 'setTimingParametersToGivenValues'.
+            This is an optional ISO 14230 command which configures the timing in the ECU.
+            There must be 5 bytes which mean: P2 min, P2 max, P3 min, P3 max, P4 min
+            Example: Params = '00 02 00 14 00' will send the command 87 11 F1 ( 83 03 00 02 00 14 00 ) 25
+            For more details see ISO 14230 specification.
+            The MT05 uses an unneccessarily long pause P2 min of 46 ms. Hereby it is removed and scanning becomes a bit faster.
+        </TimingECU>
+    </KLine>
+    <Main ShowUnknown="false">
+        <VerifyParams>
+            <!--
+                The ISO protocols do not define a unique rule how the ECU responds a command.
+                The first data byte (service) of the command is always OR-ed with 0x40 and sent back in the response.
+                But how many of the following data bytes of the command are sent back in the response depends on the command.
+                Example: Command = 21 01, Response = 61 01 XX YY, so HUD ECU Hacker must verify one additional data byte after the service byte 21.
+                The service byte and the additional verified bytes are removed from the response.
+                If a command is missing in this section HUD ECU Hacker will only verify the service byte. (Default is Verify="1")
+            -->
+            <Command Service="01" Verify="2">OBD2 Service 01: Show current data</Command>
+            <Command Service="02" Verify="3">OBD2 Service 02: Show freeze frame data</Command>
+            <Command Service="05" Verify="3">OBD2 Service 05: Test results, oxygen sensor monitoring</Command>
+            <Command Service="09" Verify="2">OBD2 Service 09: Request vehicle information</Command>
+            <Command Service="10" Verify="2">Service 10: Start Diagnostic Session</Command>
+            <Command Service="14" Verify="2">Service 14: Clear DTC</Command>
+            <Command Service="1A" Verify="2">Service 1A: Read ECU ID (not supported by the MT05)</Command>
+            <Command Service="21" Verify="2">Service 21: Read Data by Local Id</Command>
+            <Command Service="22" Verify="3">Service 22: Read Data by Common Id (not supported by the MT05)</Command>
+            <Command Service="27" Verify="2">Service 27: Security Access</Command>
+            <Command Service="30" Verify="3">Service 30: IO Control by Local Id</Command>
+            <Command Service="31" Verify="2">Service 31: Start Routine by Local ID</Command>
+            <Command Service="38" Verify="4">Service 38: Start Routine by Address</Command>
+            <Command Service="3D" Verify="4">Service 3D: Write Memory by Address</Command>
+            <Command Service="83" Verify="2">Service 83: Access Timing Parameters</Command>
+        </VerifyParams>
+        <DTC Clear="14 00 00">
+            The vendor specific command for clearing DTC codes.
+        </DTC>
+        <Eeprom Reset="30 8B 00">
+            Command to reset the self-learning data in the ECU.
+        </Eeprom>
+        <Security Key="84 74">
+            The ECU requests a security key to start a "Diagnostic Session" which is required to access the flash memory.
+        </Security>
+        <DataSlewing ByteCount="2" ByteOrder="HL">
+            <!-- ByteCount and ByteOrder define how the ECU expects the raw slew values transmitted in VAL -->
+            <Commands SetAbs="30 SID 07 VAL" SetDelta="30 SID 80 VAL" DeltaNeg="30 SID 81 VAL" TurnOff="30 SID 00" GetValue="">
+                These commands control data slewing in the ECU.
+                SetAbs:    Set an absolute slew value (e.g. Set Target Idle Speed = 2500 rpm)
+                SetDelta:  Add the slew value to the current value of the parameter (e.g. +300 rpm)
+                DeltaNeg:  Some ECU's provide a separate command to send negative delta values (e.g. -300 rpm)
+                TurnOff:   Turn data slewing off for the value of this parameter (button "Reset all presets in ECU")
+                GetValue:  Get the current slew value from the ECU to be displayed in the window 'Data Slewing'.
+                If the ECU does not support a command it must stay empty.
+                SID = Slew ID, VAL = Slew Value (calculated by the 'FormulaSet' below)
+            </Commands>
+            <Parameters>
+                <!--
+                    SlewID:  The one-byte identifier which the ECU uses internally to identify this slew parameter.
+                    UID:     The UID which defines the display name and description in English.xml
+                             If this is the UID of a parameter (RxParam), the current value of this parameter is displayed in the
+                             window 'Data Slewing', otherwise the command in 'GetValue' is sent to obtain the current slew value.
+
+                    Display: Defines what is displayed in column 'ECU Value' in the Data Slewing window:
+                    Display = 'GetValue':  Display the ECU response of command 'GetValue' defined above.
+                    Display = 'SetValue':  Display the ECU response of command 'SetAbs' and 'SetDelta' defined above.
+                    Display = 'ScanParam': Display the value of the scan parameter with the same UID as the slew parameter.
+                    Display = 'None':      The ECU does not give any feedback, so the current ECU value cannot be displayed.
+
+                    Type = 'Value':
+                        In this mode the user can enter a slew value in the window 'Data Slewing' which is sent to the ECU.
+                        FormulaSet: A formula which converts the user input (e.g. 2500 rpm) into the slew value VAL.
+                        Min:        The minimum user input allowed for setting this parameter.
+                        Max:        The maximum user input allowed for setting this parameter.
+                        Unit:       The unit to be displayed.
+                                    This is not required if UID is a parameter of type 'Signed' or 'Unsigned'.
+                        Digits:     The digits after decimal point.
+                                    This is not required if UID is a parameter of type 'Signed' or 'Unsigned'.
+                        FormulaGet: A formula which converts the response from the ECU (command in 'GetValue') into a display value.
+                                    This is not required if UID is a parameter of type 'Signed' or 'Unsigned' or 'BitFlags'.
+
+                    Type = 'Switch':
+                        In this mode the user can switch a slew value (e.g. Turning the fan on / off)
+                        ValueOn:  The raw value which is sent to the ECU to turn the slew value on.  (mandatory)
+                        ValueOff: The raw value which is sent to the ECU to turn the slew value off. (optional if command 'TurnOff' is supported)
+                -->
+                <Param Type="Value"  SlewID="0x80" Display="ScanParam" FormulaSet="$Val*8"    Min="0"   Max="12"    UID="SPDWELL" />
+                <Param Type="Value"  SlewID="0x81" Display="ScanParam" FormulaSet="$Val*2"    Min="-20" Max="60"    UID="SAESTA" />
+                <Param Type="Value"  SlewID="0x82" Display="ScanParam" FormulaSet="$Val"      Min="0"   Max="270"   UID="VMAPRANG" />
+                <Param Type="Value"  SlewID="0x83" Display="ScanParam" FormulaSet="$Val"      Min="0"   Max="16000" UID="IARDRPM" />
+                <Param Type="Value"  SlewID="0x84" Display="ScanParam" FormulaSet="$Val*16"   Min="0"   Max="31"    UID="AFFNLAFR" />
+                <Param Type="Value"  SlewID="0x85" Display="ScanParam" FormulaSet="$Val*2.56" Min="0"   Max="199"   UID="FVE1" />
+                <Param Type="Value"  SlewID="0x86" Display="ScanParam" FormulaSet="$Val*2.56" Min="0"   Max="199"   UID="FVE2" />
+                <Param Type="Value"  SlewID="0x87" Display="ScanParam" FormulaSet="$Val"      Min="0"   Max="255"   UID="IACVDSMP" />
+                <Param Type="Value"  SlewID="0x88" Display="ScanParam" FormulaSet="$Val/6.25" Min="0"   Max="100"   UID="FPPDC" />
+                <!-- The following are diagnostic tests for hardware components -->
+                <Param Type="Switch" SlewID="0x8C" Display="None" ValueOn="1" UID="SLEW_SPARK" />
+                <Param Type="Switch" SlewID="0x8D" Display="None" ValueOn="1" UID="SLEW_INJECTOR" />
+                <Param Type="Switch" SlewID="0x8E" Display="None" ValueOn="1" UID="SLEW_IACV" />
+                <Param Type="Switch" SlewID="0x8F" Display="None" ValueOn="1" UID="SLEW_FUELPUMP" />
+            </Parameters>
+        </DataSlewing>
+        <!-- These enumerations are used in <RxParam Type="Enum"> -->
+        <Enums />
+        <Lookups>
+            <!-- These are used for non-linear relations where a formula does not exist -->
+        </Lookups>
+        <!-- Vendor specific MT05 commands (Proprietary Delphi data packet for ultra fast scanning, not OBD2 compatible) -->
+        <Vendor>
+            <!--
+                The command 21 01 is composed of 21 (Read Data By Local Id) and 01 (Subfunction) which
+                returns a packet of 0x64 = 100 bytes which are parsed into the below parameters.
+                Delco calls this the "Mode 1 Message".
+            -->
+            <Command TxBytes="21 01" RxPacketSize="100" NotSupported="The ECU is neither a Delphi MT05 / MT05.2 nor a Rongmao MT05.">
+                <RxParam ByteOffset="0x00" ByteCount="2" Type="Unsigned" Formula="$Val/32768" Digits="3" UID="VAFCMULT">
+                    PCHUD Display 0x00 as 0.00  (PCHUD ignores the low byte)
+                    PCHUD Display 0x80 as 1.00
+                    PCHUD Display 0xFF as 1.99
+                </RxParam>
+                <RxParam ByteOffset="0x02" ByteCount="2" Type="Unsigned" Formula="$Val/2048" Digits="2" UID="AFFNLAFR">
+                    PCHUD Display 0x0000 as  0.00
+                    PCHUD Display 0x8000 as 16.00
+                    PCHUD Display 0xFFFF as 32.00
+                </RxParam>
+                <RxParam ByteOffset="0x04" ByteCount="2" Type="Unsigned" Formula="$Val/2048" Digits="2" UID="AFTAFR">
+                    PCHUD Display 0x0000 as  0.00
+                    PCHUD Display 0x8000 as 16.00
+                    PCHUD Display 0xFFFF as 32.00
+                </RxParam>
+                <RxParam ByteOffset="0x06" ByteCount="2" Type="Unsigned" Formula="$Val/32768" Digits="3" UID="FBLMCOR1">
+                    PCHUD Display 0x0000 as 0.000
+                    PCHUD Display 0x8002 as 0.999
+                    PCHUD Display 0x8003 as 1.000
+                    PCHUD Display 0xFFFF as 1.999
+                </RxParam>
+                <RxParam ByteOffset="0x08" ByteCount="2" Type="Unsigned" Formula="$Val/32768" Digits="3" UID="FBLMCOR2">
+                    PCHUD Display 0x0000 as 0.000
+                    PCHUD Display 0x8002 as 0.999
+                    PCHUD Display 0x8003 as 1.000
+                    PCHUD Display 0xFFFF as 1.999
+                </RxParam>
+                <RxParam ByteOffset="0x0A" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °C" UID="FCATCYL1">
+                    PCHUD Display 0x0000 as    0.0 °C
+                    PCHUD Display 0x7FFF as  256.0 °C
+                    PCHUD Display 0x8000 as -256.0 °C
+                    PCHUD Display 0xFFFF as   -0.0 °C
+                </RxParam>
+                <RxParam ByteOffset="0x0C" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °C" UID="FCATCYL2">
+                    PCHUD Display 0x0000 as    0.0 °C
+                    PCHUD Display 0x7FFF as  256.0 °C
+                    PCHUD Display 0x8000 as -256.0 °C
+                    PCHUD Display 0xFFFF as   -0.0 °C
+                </RxParam>
+                <RxParam ByteOffset="0x0E" ByteCount="2" Type="Signed" UID="FCLCINT1">
+                    PCHUD Display 0x0000 as  0
+                    PCHUD Display 0x7FFF as  32767
+                    PCHUD Display 0x8000 as -32767
+                    PCHUD Display 0xFFFF as -1
+                </RxParam>
+                <RxParam ByteOffset="0x10" ByteCount="2" Type="Signed" UID="FCLCINT2">
+                    PCHUD Display 0x0000 as  0
+                    PCHUD Display 0x7FFF as  32767
+                    PCHUD Display 0x8000 as -32767
+                    PCHUD Display 0xFFFF as -1
+                </RxParam>
+                <RxParam ByteOffset="0x12" ByteCount="2" Type="Signed" Formula="$Val/1024" Digits="2" Unit=" %" UID="FCLCMUL1">
+                    PCHUD Display 0x0000 as   0.000 %
+                    PCHUD Display 0x7FFF as  31.999 %
+                    PCHUD Display 0x8000 as -32.000 %
+                    PCHUD Display 0xFFFF as  -0.001 %
+                </RxParam>
+                <RxParam ByteOffset="0x14" ByteCount="2" Type="Signed" Formula="$Val/1024" Digits="2" Unit=" %" UID="FCLCMUL2">
+                    PCHUD Display 0x0000 as   0.000 %
+                    PCHUD Display 0x7FFF as  31.999 %
+                    PCHUD Display 0x8000 as -32.000 %
+                    PCHUD Display 0xFFFF as  -0.001 %
+                </RxParam>
+                <RxParam ByteOffset="0x16" ByteCount="2" Type="Unsigned" UID="FCNO">
+                    PCHUD Display 0x0000 as     0
+                    PCHUD Display 0xFFFF as 65535
+                </RxParam>
+                <RxParam ByteOffset="0x18" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Unit=" %" UID="FPPDC">
+                    PCHUD Display 0x0000 as   0 %
+                    PCHUD Display 0x8000 as 100 %
+                    PCHUD Display 0xFFFF as 199 %
+                </RxParam>
+                <RxParam ByteOffset="0x1A" ByteCount="2" Type="Unsigned" Formula="$Val/64" Digits="2" Unit=" ms" UID="FPWVC1">
+                    PCHUD Display 0x0000 as    0.00 ms
+                    PCHUD Display 0x8000 as  512.00 ms
+                    PCHUD Display 0xFFFF as 1023.98 ms
+                </RxParam>
+                <RxParam ByteOffset="0x1C" ByteCount="2" Type="Unsigned" Formula="$Val/64" Digits="2" Unit=" ms" UID="FPWVC2">
+                    PCHUD Display 0x0000 as    0.00 ms
+                    PCHUD Display 0x8000 as  512.00 ms
+                    PCHUD Display 0xFFFF as 1023.98 ms
+                </RxParam>
+                <RxParam ByteOffset="0x1E" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Digits="1" Unit=" %" UID="FVE1">
+                    PCHUD Display 0x0000 as   0.00 %
+                    PCHUD Display 0x8000 as 100.00 %
+                    PCHUD Display 0xFFFF as 200.00 %
+                </RxParam>
+                <RxParam ByteOffset="0x20" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Digits="1" Unit=" %" UID="FVE2">
+                    PCHUD Display 0x0000 as   0.00 %
+                    PCHUD Display 0x8000 as 100.00 %
+                    PCHUD Display 0xFFFF as 200.00 %
+                </RxParam>
+                <RxParam ByteOffset="0x22" ByteCount="1" Type="Unsigned" UID="IACVDSMP">
+                    PCHUD Display 0x00 as   0
+                    PCHUD Display 0xFF as 255
+                </RxParam>
+                <RxParam ByteOffset="0x23" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Digits="2" Unit=" %" UID="IAINTEGOFST">
+                    PCHUD Display 0x0000 as   0.00 %
+                    PCHUD Display 0x8000 as 100.00 %
+                    PCHUD Display 0xFFFF as 200.00 %
+                </RxParam>
+                <RxParam ByteOffset="0x25" ByteCount="2" Type="Unsigned" Formula="$Val/4" Unit=" rpm" UID="IARDRPM">
+                    PCHUD Display 0x0000 as     0 rpm
+                    PCHUD Display 0x8000 as  8192 rpm
+                    PCHUD Display 0xFFFF as 16384 rpm
+                </RxParam>
+                <RxParam ByteOffset="0x27" ByteCount="2" Type="Unsigned" Formula="$Val/4" Unit=" rpm" UID="IARPMERR">
+                    PCHUD Display 0x0000 as     0 rpm
+                    PCHUD Display 0x8000 as  8192 rpm
+                    PCHUD Display 0xFFFF as 16384 rpm
+                </RxParam>
+                <RxParam ByteOffset="0x29" ByteCount="2" Type="FaultCurr" UID="MALFCURR" />
+                <RxParam ByteOffset="0x2B" ByteCount="2" Type="FaultHist" UID="MALFHIST" />
+                <RxParam ByteOffset="0x2D" ByteCount="2" Type="Time" UID="RUNTIME">
+                    PCHUD Display 0x0000 as 00:00:00
+                    PCHUD Display 0x0041 as 00:01:05  (= 65 seconds)
+                </RxParam>
+                <RxParam ByteOffset="0x2F" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °CA" UID="SAESTA">
+                    PCHUD Display 0x0000 as    0.0 °CA
+                    PCHUD Display 0x7FFF as  256.0 °CA
+                    PCHUD Display 0x8000 as -256.0 °CA
+                    PCHUD Display 0xFFFF as   -0.0 °CA
+                </RxParam>
+                <RxParam ByteOffset="0x31" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °CA" UID="SAGLOBAL1">
+                    PCHUD Display 0x0000 as    0.0 °CA
+                    PCHUD Display 0x7FFF as  256.0 °CA
+                    PCHUD Display 0x8000 as -256.0 °CA
+                    PCHUD Display 0xFFFF as   -0.0 °CA
+                </RxParam>
+                <RxParam ByteOffset="0x33" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °CA" UID="SAIDLDYN">
+                    PCHUD Display 0x0000 as    0.0 °CA
+                    PCHUD Display 0x7FFF as  256.0 °CA
+                    PCHUD Display 0x8000 as -256.0 °CA
+                    PCHUD Display 0xFFFF as   -0.0 °CA
+                </RxParam>
+                <RxParam ByteOffset="0x35" ByteCount="2" Type="Unsigned" Formula="$Val/64" Digits="2" Unit=" ms" UID="SPDWELL">
+                    PCHUD Display 0x0000 as    0.00 ms
+                    PCHUD Display 0x8000 as  512.00 ms
+                    PCHUD Display 0xFFFF as 1023.98 ms
+                </RxParam>
+                <RxParam ByteOffset="0x37" ByteCount="1" Type="BitFlags" >
+                    <Bit0 UID="B_FUELCOFF" />
+                    <Bit1 UID="B_FCOCRFLD" />
+                    <Bit2 UID="B_DFCOCMET" />
+                    <Bit3 UID="B_DFCOENBL" />
+                    <Bit4 UID="B_DFCOEENBL" />
+                    <Bit5 UID="B_FCOHRPM" />
+                    <Bit6 UID="B_VRLVENBL" />
+                    <Bit7 UID="B_FCLREST2" />
+                </RxParam>
+                <RxParam ByteOffset="0x38" ByteCount="1" Type="BitFlags" >
+                    <Bit0 UID="B_FCLCEN1" />
+                    <Bit1 UID="B_PPDSEBL" />
+                    <Bit2 UID="B_FPENABL" />
+                    <Bit3 UID="B_FTRNSAES" />
+                    <Bit4 UID="B_FTRNSDES" />
+                    <Bit5 UID="B_FTRNSAEDCLOAD" />
+                    <Bit6 UID="B_FTRNSDEINLOAD" />
+                    <Bit7 UID="B_FCLCEN2" />
+                </RxParam>
+                <RxParam ByteOffset="0x39" ByteCount="1" Type="BitFlags" >
+                    <Bit0 UID="B_FO2STAT1" />
+                    <Bit1 UID="B_FCLREST1" />
+                    <Bit2 UID="B_FOSHTREN" />
+                    <Bit3 UID="B_FO2REDY1" />
+                    <Bit4 UID="B_IACVMODE0" />
+                    <Bit5 UID="B_IAMTRLOST" />
+                    <Bit6 UID="B_IACMVIHB" />
+                    <Bit7 UID="B_VIGNS" />
+                </RxParam>
+                <RxParam ByteOffset="0x3A" ByteCount="1" Type="BitFlags" >
+                    <Bit0 UID="B_CYCSENBL" />
+                    <Bit1 UID="B_VCSINSYN" />
+                    <Bit2 UID="B_IDLCONM" />
+                    <Bit3 UID="B_FPESTAT" />
+                    <Bit4 UID="B_FPEAFREN" />
+                    <Bit5 UID="B_PNSWITCH" />
+                    <Bit6 UID="B_DIAGSWTCH" />
+                    <Bit7 UID="B_MILSTATUS" />
+                </RxParam>
+                <RxParam ByteOffset="0x3B" ByteCount="1" Type="BitFlags" >
+                    <Bit0 UID="B_VAFCMET" />
+                    <Bit1 UID="B_VBAROCMET" />
+                    <Bit2 UID="B_VCSINSYNSPRK" />
+                    <Bit3 UID="B_SATITRIG" />
+                    <Bit4 UID="B_CATLOENB" />
+                    <Bit5 UID="B_ENGSTATE3" />
+                    <Bit6 UID="B_NISTBLIDLE" />
+                    <Bit7 UID="B_FO2REDY2" />
+                </RxParam>
+                <RxParam ByteOffset="0x3C" ByteCount="1" Type="Unsigned" UID="TERRCNT">
+                    PCHUD Display 0x00 as   0
+                    PCHUD Display 0xFF as 255
+                </RxParam>
+                <RxParam ByteOffset="0x3D" ByteCount="1" Type="Unsigned" UID="VAFCCLNUM">
+                    PCHUD Display 0x00 as   0
+                    PCHUD Display 0xFF as 255
+                </RxParam>
+                <RxParam ByteOffset="0x3E" ByteCount="2" Type="Unsigned" Formula="$Val/128" Unit=" km/h" UID="VAFRRAW1">
+                    PCHUD Display 0x0000 as     0
+                    PCHUD Display 0xFFFF as 65535
+                </RxParam>
+                <RxParam ByteOffset="0x40" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Unit=" %" UID="VAFRRAW2">
+                    PCHUD Display 0x0000 as   0%
+                    PCHUD Display 0xFFFF as 100%
+                </RxParam>
+                <RxParam ByteOffset="0x42" ByteCount="2" Type="Unsigned" Formula="$Val/256" Digits="1" Unit=" kPa" UID="VBARO">
+                    PCHUD Display 0x0000 as   0.0 kPa
+                    PCHUD Display 0x8000 as 128.0 kPa
+                    PCHUD Display 0xFFFF as 256.0 kPa
+                </RxParam>
+                <RxParam ByteOffset="0x44" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °C" UID="VCLTS">
+                    PCHUD Display 0x0000 as    0.0 °C
+                    PCHUD Display 0x7FFF as  256.0 °C
+                    PCHUD Display 0x8000 as -256.0 °C
+                    PCHUD Display 0xFFFF as   -0.0 °C
+                </RxParam>
+                <RxParam ByteOffset="0x46" ByteCount="2" Type="Unsigned" UID="VCSFC">
+                    PCHUD Display 0x0000 as     0
+                    PCHUD Display 0xFFFF as 65535
+                </RxParam>
+                <RxParam ByteOffset="0x48" ByteCount="2" Type="Unsigned" UID="VCSPC">
+                    PCHUD Display 0x0000 as     0
+                    PCHUD Display 0xFFFF as 65535
+                </RxParam>
+                <RxParam ByteOffset="0x4A" ByteCount="2" Type="Signed" Formula="$Val/128" Digits="1" Unit=" °C" UID="VIAT">
+                    PCHUD Display 0x0000 as    0.0 °C
+                    PCHUD Display 0x7FFF as  256.0 °C
+                    PCHUD Display 0x8000 as -256.0 °C
+                    PCHUD Display 0xFFFF as   -0.0 °C
+                </RxParam>
+                <RxParam ByteOffset="0x4C" ByteCount="2" Type="Unsigned" Formula="$Val/2048" Digits="1" Unit=" V" UID="VIGN">
+                    PCHUD Display 0x0000 as  0.0 V
+                    PCHUD Display 0xFFFF as 32.0 V
+                </RxParam>
+                <RxParam ByteOffset="0x4E" ByteCount="2" Type="Unsigned" Formula="$Val/256" Digits="1" Unit=" kPa" UID="VMAP">
+                    PCHUD Display 0x0000 as   0.0 kPa
+                    PCHUD Display 0x8000 as 128.0 kPa
+                    PCHUD Display 0xFFFF as 256.0 kPa
+                </RxParam>
+                <RxParam ByteOffset="0x50" ByteCount="2" Type="Unsigned" Formula="$Val/256" Digits="1" Unit=" kPa" UID="VMAPALTC">
+                    PCHUD Display 0x0000 as   0.0 kPa
+                    PCHUD Display 0x8000 as 128.0 kPa
+                    PCHUD Display 0xFFFF as 256.0 kPa
+                </RxParam>
+                <RxParam ByteOffset="0x52" ByteCount="2" Type="Unsigned" Formula="$Val/256" Digits="1" Unit=" kPa" UID="VMAPEXP">
+                    PCHUD Display 0x0000 as   0.0 kPa
+                    PCHUD Display 0x8000 as 128.0 kPa
+                    PCHUD Display 0xFFFF as 256.0 kPa
+                </RxParam>
+                <RxParam ByteOffset="0x54" ByteCount="2" Type="Unsigned" Formula="$Val/64" Unit=" °CA" UID="VMAPRANG">
+                    PCHUD Display 0x0000 as    0 °CA
+                    PCHUD Display 0x8000 as  512 °CA
+                    PCHUD Display 0xFFFF as 1024 °CA
+                </RxParam>
+                <RxParam ByteOffset="0x56" ByteCount="2" Type="Unsigned" Formula="$Val/64" Unit=" mV" UID="VO2">
+                    PCHUD Display 0x0000 as    0.00 mV
+                    PCHUD Display 0x8000 as  512.00 mV
+                    PCHUD Display 0xFFFF as 1023.98 mV
+                </RxParam>
+                <RxParam ByteOffset="0x58" ByteCount="2" Type="Unsigned" Formula="$Val/4" Unit=" rpm" UID="VRPM">
+                    PCHUD Display 0x0000 as     0 rpm
+                    PCHUD Display 0x8000 as  8192 rpm
+                    PCHUD Display 0xFFFF as 16384 rpm
+                </RxParam>
+                <RxParam ByteOffset="0x5A" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Digits="1" Unit=" %" UID="VTHROT">
+                    PCHUD Display 0x0000 as   0.00 %
+                    PCHUD Display 0x8000 as 100.00 %
+                    PCHUD Display 0xFFFF as 200.00 %
+                </RxParam>
+                <RxParam ByteOffset="0x5C" ByteCount="2" Type="Unsigned" Formula="$Val/327.68" Digits="1" Unit=" %" UID="VTHROTIA">
+                    PCHUD Display 0x0000 as   0.00 %
+                    PCHUD Display 0x8000 as 100.00 %
+                    PCHUD Display 0xFFFF as 200.00 %
+                </RxParam>
+                <RxParam ByteOffset="0x5E" ByteCount="2" Type="Unsigned" Formula="$Val/13107" Digits="3" Unit=" V" UID="VTHROTRAW">
+                    PCHUD Display 0x0000 as 0.0 V
+                    PCHUD Display 0xFFFF as 5.0 V
+                    The throttle sensor is connected to +5V -> 0xFFFF / 5 = 13107
+                    The voltage varies between 0,8V (min) and 4,4V (max)
+                </RxParam>
+                <RxParam ByteOffset="0x60" ByteCount="2" Type="Time" UID="PRUNTIME">
+                    PCHUD Display 0x0000 as 00:00:00
+                    PCHUD Display 0x0041 as 00:01:05  (= 65 seconds)
+                </RxParam>
+                <RxParam ByteOffset="0x62" ByteCount="2" Type="Unsigned" Formula="$Val/64" Unit=" mV" UID="VO2B">
+                    PCHUD Display 0x0000 as    0.00 mV
+                    PCHUD Display 0x8000 as  512.00 mV
+                    PCHUD Display 0xFFFF as 1023.98 mV
+                </RxParam>
+                <RxParam Type="Calculated" UID="ALTITUDE" Formula ="CalcAltitude($VBARO, $VIAT)" Unit=" m" >
+                    HUD ECU Hacker calculates the altitude above sea level from the atmospheric air pressure and the intake air temperature
+                </RxParam>
+            </Command>
+
+            <Command TxBytes="21 03" RxPacketSize="0x04" Read="Once">
+                <RxParam ByteOffset="0x00" ByteCount="4" Type="Unsigned" UID="PRODUCT1">
+                    Delphi EndModel Product Number
+                </RxParam>
+            </Command>
+
+            <Command TxBytes="21 04" RxPacketSize="0x04" Read="Once">
+                <RxParam ByteOffset="0x00" ByteCount="4" Type="Unsigned" UID="PRODUCT2">
+                    Delphi BaseModel Product Number
+                </RxParam>
+            </Command>
+
+            <Command TxBytes="21 FF" RxPacketSize="0x04" Read="Once" ByteOrder="LH">
+                <RxParam ByteOffset="0x00" ByteCount="4" Type="Unsigned" UID="IGNCOUNT">
+                    The response to command 21 01 sends the high byte first.
+                    The response to command 21 FF sends the low byte first.
+                </RxParam>
+            </Command>
+
+            <!-- Not supported by Rongmao MT05 -->
+            <Command TxBytes="23 C0 50 00 0A" RxPacketSize="10" Read="Once">
+                <RxParam ByteOffset="0x00" ByteCount="8" Type="Ascii" UID="CALIBVER">
+                    Only the calibration version can be read here. For Software and Bootloader version Security Access is required.
+                </RxParam>
+            </Command>
+
+            <Command TxBytes="18 00 00 00" ByteOrder="LH" RxPacketSize="Varying" ScanInterval="1000" >
+                <RxParam Type="DtcCodes" UID="DTC_VENDOR">
+                    The vendor specific command for reading DTC codes.
+                </RxParam>
+            </Command>
+        </Vendor>
+        <!--
+            ODB2 Commands (MT05.2 only)
+            The OBD2 compliance of the MT05.2 is basic.
+            Some commands are reported to be implemented but they are fake because they always return zero.
+            Fake commands are: "Distance run with MIL on", "Time run with MIL on".
+            And "Vehicle Speed" will only return a valid value if the vehicle has a speed sensor.
+            The following commands will all be skipped if the ECU does not return a valid response for command 01 00.
+            You can enable the disabled commands, but scanning will become significantly slower.
+            To see the new commands in the Dashboard you must check the checkbox "Edit Mode" and move them into a group.
+        -->
+        <OBD2 Disabled="false">
+            <!-- The following PID's will be imported from 'Autodetect OBD2.xml' -->
+            <!-- Most commands are disabled because the information is already contained in the vendor specific data -->
+            <Import Service="01" PIDs="03 04 06 07 08 09 0D 21 4D" Disabled="true" />
+            <Import Service="01" PIDs="13 1C 7F" Disabled="false" />
+            <!-- The Delphi MT05.2 does not store a unique Vehicle ID -->
+            <Import Service="09" PIDs="02"       Disabled="true"  />
+            <Import Service="09" PIDs="04 06"    Disabled="false" />
+
+            <!-- The command 03 works. It reads three stored DTC error codes at once
+                 The MT05 shows the historic fault code here -->
+            <Command TxBytes="03" RxPacketSize="MultiResp" ScanInterval="1000" Disabled="true">
+                <RxParam Type="DtcCodes" UID="DTC_STORED">
+                    The OBD2 command for reading stored DTC codes.
+                </RxParam>
+            </Command>
+            <!-- The command 07 works. It reads three pending DTC error codes at once
+                 The MT05 shows the historic fault code here -->
+            <Command TxBytes="07" RxPacketSize="MultiResp" ScanInterval="1000" Disabled="true">
+                <RxParam Type="DtcCodes" UID="DTC_PENDING">
+                    The OBD2 command for reading pending DTC codes.
+                </RxParam>
+            </Command>
+        </OBD2>
+    </Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Air" Left="545" Top="280" Witdh="Small">
+            <Param UID="B_VBAROCMET" Color="Blue" />
+            <Param UID="IACVDSMP" />
+            <Param UID="IAINTEGOFST" />
+            <Param UID="B_IACVMODE0" Color="Blue" />
+            <Param UID="B_IAMTRLOST" Color="Red" />
+            <Param UID="B_IACMVIHB" Color="Red" />
+            <Param UID="B_CYCSENBL" Color="Blue" />
+            <Param UID="B_VCSINSYN" Color="Blue" />
+            <Param UID="ALTITUDE" />
+            <Param UID="VIAT" Flags="8" AlarmBelow="0.000" />
+            <Param UID="VBARO" />
+            <Param UID="VMAP" />
+            <Param UID="VMAPALTC" />
+            <Param UID="VMAPEXP" />
+            <Param UID="VMAPRANG" />
+            <Param UID="VCSFC" />
+            <Param UID="VCSPC" />
+            <Param UID="B_VAFCMET" Color="Blue" />
+            <Param UID="VAFCMULT" />
+            <Param UID="VAFCCLNUM" />
+        </Group>
+        <Group Title="Cylinder 1" Left="275" Top="5" Witdh="Small">
+            <Param UID="VO2" Color="Blue" Flags="1" />
+            <Param UID="B_FO2REDY1" Color="Blue" />
+            <Param UID="FPWVC1" Color="Magenta" Flags="5" MaxValue="30.000" />
+            <Param UID="FCATCYL1" Flags="8" AlarmBelow="0.000" />
+            <Param UID="B_FCLCEN1" Color="Blue" />
+            <Param UID="B_FCLREST1" Color="Blue" />
+            <Param UID="FCLCINT1" />
+            <Param UID="FCLCMUL1" />
+            <Param UID="FBLMCOR1" />
+            <Param UID="FVE1" />
+            <Separator />
+            <Param UID="B_FO2STAT1" Color="Blue" />
+        </Group>
+        <Group Title="Cylinder 2" Left="545" Top="5" Witdh="Small">
+            <Param UID="VO2B" Color="Blue" Flags="1" />
+            <Param UID="B_FO2REDY2" Color="Blue" />
+            <Param UID="FPWVC2" Color="Magenta" Flags="5" MaxValue="30.000" />
+            <Param UID="FCATCYL2" Flags="8" AlarmBelow="0.000" />
+            <Param UID="B_FCLCEN2" Color="Blue" />
+            <Param UID="B_FCLREST2" Color="Blue" />
+            <Param UID="FCLCINT2" />
+            <Param UID="FCLCMUL2" />
+            <Param UID="FBLMCOR2" />
+            <Param UID="FVE2" />
+            <Separator />
+            <Param UID="B_FOSHTREN" Color="Blue" />
+        </Group>
+        <Group Title="Fuel" Left="275" Top="280" Witdh="Small">
+            <Param UID="B_FPENABL" Color="Green" />
+            <Param UID="FPPDC" />
+            <Param UID="AFTAFR" />
+            <Param UID="AFFNLAFR" />
+            <Param UID="B_FPEAFREN" Color="Blue" />
+            <Param UID="B_FPESTAT" Color="Blue" />
+            <Param UID="B_FTRNSAES" Color="Blue" />
+            <Param UID="B_FTRNSAEDCLOAD" Color="Blue" />
+            <Param UID="B_FTRNSDES" Color="Blue" />
+            <Param UID="B_FTRNSDEINLOAD" Color="Blue" />
+            <Param UID="B_FCOCRFLD" Color="Blue" />
+            <Param UID="B_DFCOENBL" Color="Blue" />
+            <Param UID="B_DFCOEENBL" Color="Blue" />
+            <Param UID="B_DFCOCMET" Color="Blue" />
+            <Param UID="B_FUELCOFF" Color="Blue" />
+            <Param UID="VAFRRAW2" />
+            <Param UID="B_PPDSEBL" Color="Blue" />
+            <Param UID="FCNO" />
+        </Group>
+        <Group Title="Main" Left="5" Top="5" Witdh="Small">
+            <Param UID="DTC_MUXER" />
+            <Param UID="B_MILSTATUS" Color="Red" />
+            <Param UID="VIGN" Color="Yellow" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Param UID="VCLTS" Color="Orange" Flags="31" MinValue="0.000" MaxValue="100.000" AlarmBelow="0.000" AlarmAbove="90.000" />
+            <Param UID="B_VIGNS" Color="Blue" />
+            <Param UID="IGNCOUNT" />
+            <Param UID="B_ENGSTATE3" Color="Green" />
+            <Param UID="RUNTIME" />
+            <Param UID="PRUNTIME" />
+            <Param UID="VRPM" Color="Blue" Flags="5" MaxValue="9000.000" />
+            <Param UID="IARDRPM" />
+            <Param UID="IARPMERR" />
+            <Param UID="B_IDLCONM" Color="Blue" />
+            <Param UID="B_NISTBLIDLE" Color="Blue" />
+            <Param UID="VAFRRAW1" Color="Yellow" Flags="7" MinValue="0.000" MaxValue="150.000" />
+            <Param UID="B_FCOHRPM" Color="Blue" />
+            <Param UID="VTHROT" Color="Blue" Flags="5" MaxValue="100.000" />
+            <Param UID="VTHROTIA" />
+            <Param UID="VTHROTRAW" />
+            <Separator />
+            <Param UID="B_VRLVENBL" Color="Blue" />
+            <Param UID="B_PNSWITCH" Color="Blue" />
+            <Param UID="B_DIAGSWTCH" Color="Blue" />
+            <Param UID="TERRCNT" Flags="16" AlarmAbove="0.000" />
+            <Separator />
+            <Param UID="CALIBVER" />
+            <Param UID="PRODUCT1" />
+            <Param UID="PRODUCT2" />
+        </Group>
+        <Group Title="OBD 2" Left="815" Top="145" Witdh="Small">
+            <Param UID="OBD_STD" />
+            <Param UID="O2_AVAIL_13" />
+            <Param UID="CAL_ID" />
+            <Param UID="CVN" />
+            <Param UID="TOT_RUN" />
+        </Group>
+        <Group Title="Spark" Left="815" Top="5" Witdh="Small">
+            <Param UID="SAGLOBAL1" />
+            <Param UID="SAESTA" />
+            <Param UID="SPDWELL" />
+            <Param UID="SAIDLDYN" />
+            <Param UID="B_VCSINSYNSPRK" Color="Blue" />
+            <Param UID="B_SATITRIG" Color="Blue" />
+            <Param UID="B_CATLOENB" Color="Blue" />
+        </Group>
+        <Unused Left="815" Top="255" />
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+        <Preset Name="Carbon Canister" Selected="B_ENGSTATE3,B_IDLCONM,VTHROT,VRPM,VMAPALTC,FCNO,VAFRRAW2" />
+        <Preset Name="IACV and Idle" Selected="VTHROT,IARDRPM,VRPM,B_ENGSTATE3,B_FO2STAT1,B_FCLCEN1,B_IACVMODE0,IACVDSMP,IAINTEGOFST,SAESTA,AFFNLAFR,FPWVC1,SPDWELL,VCLTS" />
+        <Preset Name="Main Parameters" Selected="B_VIGNS,B_ENGSTATE3,VIGN,VTHROT,VRPM,VMAP,B_IACVMODE0,VCLTS,FPWVC1,FPWVC2" />
+        <Preset Name="Oxygen Sensors" Selected="B_ENGSTATE3,VRPM,B_FOSHTREN,B_FO2REDY1,VO2,B_FO2STAT1,B_FCLCEN1,VO2B,B_FCLCEN2" />
+    </Graph>
+</Xml>

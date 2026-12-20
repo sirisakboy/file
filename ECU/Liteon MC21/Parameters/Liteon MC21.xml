@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="19" EcuModel="Liteon MC21, Delphi MC21">
+    <Help>
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +    Do never edit the original file. For modifications make you own copy first.                      +
+        +    Any changes on the original file will be overwritten with the next update of HUD ECU Hacker.     +
+        +    This file makes HUD ECU Hacker very flexible and user-configurable.                              +
+        +    But this file also empowers you to screw up everything if you enter invalid data here.           +
+        +    If you made a change here and it did not have the expected effect, revert it immediately.        +
+        + ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION ATTENTION +
+        +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+        -----------------------------------------------------------------------------------------------------------------
+        Open this file with Notepad++ (www.notepad-plus-plus.org) and enable 'Word wrap' in Menu 'View'
+        It is strongly recommended that you create a copy of this file rather than editing it directly.
+        The XML nodes 'CanBus', 'KLine', and 'Main' must be edited manually.
+        The XML nodes 'Dashboard' and 'Graph' are written automatically after editing them in the GUI.
+        If you have any corrections, please contact elmue@gmx.de
+        If you have created a new file for another vehicle, please send it to elmue@gmx.de
+        -----------------------------------------------------------------------------------------------------------------
+        Hexadecimal values must start with "0x".
+
+        ------ Attributes for Main node -------
+
+        ShowUnknown:  If 'true' analyzes ECU data and logfile data for changes in unknown parameters.
+                      If you enable the checkbox 'Edit Mode' in the dashboard you see all Bitflags which are not assigned to a parameter.
+                      If you play a logfile you see warnings in the Trace Pane if bytes change which are not assigned to a parameter.
+
+        ---- Attributes for Command nodes -----
+
+        TxBytes:      The payload bytes which are sent to the ECU.
+        Group:        Honda auto-detect mode activates only one command of a group if the ECU supports it.
+                      Multiple commands of the same group are allowed to have parameters with the same UID.
+        RxPacketSize: The expected count of payload bytes in the response packet (not including service confirmation and verify bytes).
+                      'MultiResp'  : For OBD2 or KW1281 commands which send multiple responses.
+                      'MultiCount' : For OBD2 commands which send multiple responses and first byte of each response is a counter.
+                      'Varying'    : Allows responses of variable length.
+        Read:         'Once'       : The command is executed only once. Used for constant parameters (Serial number, Firmware version,...).
+                                     In case of an error 5 attempts are made to execute the command.
+                      'TryOnce'    : Same as 'Once' but in case of error only one attempt is made.
+                      'AdaptVolt'  : The command reads the vehicle voltage from an Elm327 or J2534 adapter
+        Disabled:     'true'       : The command and it's parameters will not be loaded. Some OBD2 commands are disabled
+                                     because they are not very interesting and make scanning very slow.
+        ScanInterval: An optional interval in ms to define how often the command is scanned.
+        TxSequence:   CAN Raw only: If TxBytes contains 'XX', these bytes will be inserted and multiple commands are sent to the ECU.
+        TxCanID:      CAN Raw only: ID    for sending this command. (only required if differs from 'CanBus' -- CmdID)
+        RxCanID:      CAN Raw only: ID(s) for receiving response.   (only required if differs from 'CanBus' -- RespID)
+        NotSupported: An error message which aborts scanning if the command is not supported by the ECU.
+
+        ---- Attributes for RxParam nodes -----
+
+        Type: 'Unsigned'  : An unsigned value of one byte or two bytes
+              'Signed'    : A  signed   value of one byte or two bytes. Values from 0x80 to 0xFF (0x8000 to 0xFFFF) are negative.
+              'Time'      : A value in seconds is displayed as HH:MM:SS. Other values can be converted into seconds with a formula.
+              'Date'      : An ASCII string is parsed with attribute 'Parse' and displayed as date.
+              'Hex'       : A value which is displayed as hexadecimal
+              'BitFlags'  : Each bit in the byte is displayed as an individual On/Off parameter
+              'BitChars'  : Each bit in the byte is displayed as a character (passed in 'Chars') if the bit is set
+              'BitEnable' : Each bit in the byte enables/disables another parameter (UID list passed in 'Enable')
+              'FaultCurr' : Current  malfunction code. Defined in Translation\English.xml
+              'FaultHist' : Historic malfunction code. Defined in Translation\English.xml
+              'FaultFrez' : Feeze Frame DTC.           Defined in Translation\English.xml
+              'Enum'      : Assigns a meaning to each value. Allows to extract multiple parameters out of one byte.
+              'Ascii'     : Each Rx byte is interpreted as an ASCII character. Bytes outside 0x20 ... 0x7E are skipped.
+              'Calculated': A mathematical parameter which is calculated from other parameters by a formula.
+              'MultiAscii': OBD2 only: ECU sends one or multiple response packets with ASCII data with an intermediate pause.
+              'MultiHex'  : OBD2 only: ECU sends one or multiple response packets with Hex   data with an intermediate pause.
+              'Variable'  : Creates a $Variable which can be used in the formulas of other parameters
+              'DtcCodes'  : The vendor or OBD2 command reads multiple DTC's at once.
+              'DtcFlags'  : CAN Raw only: A single bit in the byte which is set represents a DTC code.
+              'Check'     : Check that one or multiple bytes in the ECU response have a fix expected value.
+              'JoinAscii' : Concats all display values from the parameters in 'Input' and cuts out 'ByteCount' characters staring at 'Offset'.
+
+        ByteCount:   Must be a value between 1 and 4.
+        ByteOffset:  The offset of the byte(s) in the data packet which the ECU sends.
+        ByteOrder:   May be 'HL' (high byte first = default) or 'LH' (low byte first). May be used in 'Command' or 'RxParam'.
+        UID:         Do not modify the UID! If you add a new parameter the UID must also be added to Translation\English.xml
+        DispName:    The display name (max 25 characters)        Defined in Translation\English.xml
+        Description: The description ("\n" creates a line break) Defined in Translation\English.xml
+        Formula:     The ECU' raw value is calculated to get the display value. e.g. $Val / 21.333
+        StrFormat:   The display string can be formatted with C# String commands e.g. $Str.TrimStart('0')
+        Lookup:      The display value is looked up in a table. Intermediate values are interpolated. (only for type "Signed", "Unsigned", "Variable")
+        Digits:      The result is rounded to X digits behind the decimal point. Must be 0,1,2 or 3.
+        Unit:        The measure unit. The units "°C", "km", "km/h" will be converted to imperial units (USA) if the user choses this.
+        Chars:       Passes 2..8 comma separated characters for each bit to parameter type 'BitChars'.
+        Enable:      Passes 1..8 comma separated UID's for each bit to parameter type 'BitEnable'.
+        Default:     The default value (double) for the variable of parameter type 'Variable'.
+        SlewUID:     The slew parameter which is assigned to this scan parameter. Shows the wrench icon.
+        Inverted:    The value of a parameter with type 'BitFlags' is displayed inverted.
+        DispVals:    Two optional comma separated strings for values OFF and ON in the parameter BitFlags.
+        Invalid:     Defines an integer raw value for parameters of type 'Signed' or 'Unsigned' that is displayed as "N/A".
+        Hidden:      If "true", the parameter is not displayed in the dashboard nor datagrid.
+    </Help>
+    <KLine>
+        <Settings Protocol="Iso14230" BusInit="Fast" Baudrate="9600">
+            Protocol = "Iso9141", "Iso14230", "Kw1281" or "Honda".
+            Baudrate = most ECUs use 10400 or 9600 baud.
+            BusInit  = "None", "Fast", "FiveBaud" or "Honda" for the type of bus initialization.
+                       For a K-Line (VAG) adapter you can additionally chose between FastInit mode 1 and 2 in window 'Configure Adapter'.
+                       Some USB-RS232 adapter chips only work with mode 1 or mode 2. The timing with FastInit mode 2 is more precise.
+
+            Protocol = "Auto": In this mode HUD ECU Hacker tries multiple combinations of ISO protocols, bus init modes, baudrates
+                       and physical / functional addresses until the ECU responds. (See Trace for details)
+                       The other parameters will be ignored in auto detection mode.
+                       If auto-detect mode does not work, you must enter valid values here.
+        </Settings>
+        <Address ECU="0x10" Tester="0xF1" FiveBaud="0x33">
+            ECU      = This is the physical address on which the ECU listens. It is mostly between 0x10 and 0x17 for engine controllers.
+                       Set ECU address 0x33 to use functional addressing.
+                       The ECU address is not used with the ISO 9141, Kw1281 and Honda protocol.
+            Tester   = This is the address of the tester (HUD ECU Hacker)
+                       The tester address is not used with the Kw1281 and Honda protocol.
+            FiveBaud = This address is sent with 5 baud to the ECU if BusInit = "FiveBaud" is selected.
+                       The 5-Baud address is ignored by chinese ELM327 fake clones.
+        </Address>
+        <TimingHUD DelayP3="0" DelayP4="0">
+            DelayP3 instructs HUD ECU Hacker to make a pause after receiving an ECU response, before sending the next command.
+                    This is only needed for slow ECU's if you see multiple Timeout errors. (ISO 9141 and ISO 14239 recommend 50 ms)
+            DelayP4 instructs HUD ECU Hacker to make a pause after EACH byte that is sent to the ECU !
+                    This makes data transfer very slow. But some ECU's (e.g. Bosch) require it. (ISO 9141 and ISO 14239 recommend 5 ms)
+            The MC21 does not need any delay. This allows scanning at maximum speed.
+        </TimingHUD>
+    </KLine>
+    <Main ShowUnknown="false">
+        <VerifyParams>
+            <!--
+                The ISO protocols do not define a unique rule how the ECU responds a command.
+                The first data byte (service) of the command is always OR-ed with 0x40 and sent back in the response.
+                But how many of the following data bytes of the command are sent back in the response depends on the command.
+                Example: Command = 21 01, Response = 61 01 XX YY, so HUD ECU Hacker must verify one additional data byte after the service byte 21.
+                The service byte and the additional verified bytes are removed from the response.
+                If a command is missing in this section HUD ECU Hacker will only verify the service byte. (Default is Verify="1")
+            -->
+            <Command Service="10" Verify="2">Service 10: Start Diagnostic Session</Command>
+            <Command Service="14" Verify="2">Service 14: Clear DTC</Command>
+            <Command Service="1A" Verify="2">Service 1A: Read ECU ID (not supported by the MT05)</Command>
+            <Command Service="21" Verify="2">Service 21: Read Data by Local Id</Command>
+            <Command Service="22" Verify="3">Service 22: Read Data by Common Id</Command>
+            <Command Service="27" Verify="2">Service 27: Security Access</Command>
+            <Command Service="30" Verify="3">Service 30: IO Control by Local Id</Command>
+            <Command Service="31" Verify="2">Service 31: Start Routine by Local ID</Command>
+            <Command Service="38" Verify="4">Service 38: Start Routine by Address</Command>
+            <Command Service="3D" Verify="4">Service 3D: Write Memory by Address</Command>
+            <Command Service="83" Verify="2">Service 83: Access Timing Parameters</Command>
+        </VerifyParams>
+        <DTC Clear="">
+            The MC21 does not have a command to clear fault codes because it shows no historic faults.
+        </DTC>
+        <Security Key="AD AF FD A9">
+            The ECU requests a security key to access the flash memory.
+        </Security>
+        <!-- These enumerations are used in <RxParam Type="Enum"> -->
+        <Enums>
+            <Enum Name="EcuModel">
+                <Item Value="1" Display="168B" />
+                <Item Value="2" Display="MC21" />
+            </Enum>
+            <!-- FaultCodes see Translation\English.xml -->
+        </Enums>
+        <Lookups>
+            <!-- These are used for non-linear relations where a formula does not exist -->
+        </Lookups>
+        <!-- Vendor specific MC21 commands (Proprietary Delphi data packet for ultra fast scanning, not OBD2 compatible) -->
+        <Vendor>
+            <Command TxBytes="1A 57" RxPacketSize="4" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="4" Type="Unsigned" UID="SOFT_VER" />
+            </Command>
+            <Command TxBytes="1A 58" RxPacketSize="4" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="4" Type="Unsigned" UID="HARD_VER" />
+            </Command>
+            <Command TxBytes="1A 59" RxPacketSize="4" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="4" Type="Unsigned" UID="CAL_VER" />
+            </Command>
+            <Command TxBytes="1A 5D" RxPacketSize="2" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Unsigned" UID="CUST_ID" />
+            </Command>
+            <Command TxBytes="1A 5E" RxPacketSize="2" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="2" Type="Hex" UID="ECU_HEX" />
+            </Command>
+            <Command TxBytes="1A 5F" RxPacketSize="1" Read="Once">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Enum" >
+                    <Enum UID="ECU_MODEL" Name="EcuModel" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="22 00 03" RxPacketSize="1">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitFlags" UID="ENGINE_STATUS">
+                    <Bit0 UID="B_STATUS_STALL" />
+                    <Bit1 UID="B_STATUS_CRANK" />
+                    <Bit2 UID="B_STATUS_IDLE" />
+                    <Bit3 UID="B_UNKNOWN_01" />
+                    <Bit6 UID="B_UNKNOWN_02" />
+                    <Bit7 UID="B_STATUS_RUN" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="22 00 4C" RxPacketSize="1" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" UID="INJ_ANGLE" Unit=" °CA" />
+            </Command>
+            <Command TxBytes="22 00 6B" RxPacketSize="1" Disabled="false">
+                <RxParam ByteOffset="0" ByteCount="1" Type="BitFlags" UID="FUEL_MODE">
+                    <Bit3 UID="B_SEQU_MODE" />
+                </RxParam>
+            </Command>
+            <Command TxBytes="22 FF 00" RxPacketSize="93" NotSupported="The ECU is not a Liteon MC21.">
+                <RxParam ByteOffset="0"  ByteCount="2" Type="Unsigned" UID="EXP_MAP1"      Formula="$Val/256"  Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="2"  ByteCount="2" Type="Unsigned" UID="EXP_MAP2"      Formula="$Val/256"  Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="4"  ByteCount="1" Type="Unsigned" UID="MAP_IDX1"      Formula="($Val +38) /2.56" Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="5"  ByteCount="1" Type="Unsigned" UID="MAP_IDX2"      Formula="($Val +38) /2.56" Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="6"  ByteCount="2" Type="Unsigned" UID="FILT_MAP1"     Formula="$Val/256"  Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="8"  ByteCount="2" Type="Unsigned" UID="FILT_MAP2"     Formula="$Val/256"  Digits="2" Unit=" kPa" />
+                <RxParam ByteOffset="10" ByteCount="1" Type="Unsigned" UID="AFLC_MULT1"    Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="11" ByteCount="1" Type="Unsigned" UID="AFLC_MULT2"    Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="12" ByteCount="1" Type="Unsigned" UID="TPS_IDX"       Formula="$Val*5/255" Unit=" V" Digits="2" />
+                <RxParam ByteOffset="13" ByteCount="1" Type="Unsigned" UID="TOIL_PHYS"     Formula="$Val -28"  Unit=" °C" />
+                <RxParam ByteOffset="14" ByteCount="1" Type="Unsigned" UID="IAT_IDX"       Formula="$Val -28"  Unit=" °C" />
+                <RxParam ByteOffset="15" ByteCount="1" Type="Unsigned" UID="BARO"          Unit=" kPa" />
+                <RxParam ByteOffset="16" ByteCount="1" Type="Unsigned" UID="VBATT"         Formula="$Val/10" Digits="1" Unit=" V" />
+                <RxParam ByteOffset="17" ByteCount="1" Type="Unsigned" UID="MOTOR_STEP" />
+                <RxParam ByteOffset="18" ByteCount="2" Type="Unsigned" UID="O2_VOLT"       Formula="$Val*5000/1023" Unit=" mV" >
+                    Yes, Delphi is really so stupid to define a voltage range from 0 Volt to 321 Volt for the oxygen sensor!!!
+                </RxParam>
+                <RxParam ByteOffset="20" ByteCount="1" Type="Unsigned" UID="IAC_COM_DUTY"  Formula="$Val/2.56" Unit=" %" Digits="1" />
+                <RxParam ByteOffset="21" ByteCount="1" Type="Unsigned" UID="CLC"           Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="22" ByteCount="1" Type="Unsigned" UID="BLM"           Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="23" ByteCount="1" Type="Unsigned" UID="BLM_CELL" />
+                <RxParam ByteOffset="24" ByteCount="2" Type="Unsigned" UID="RPM"           Formula="$Val &lt;= 171 ? 0 : $Val" Unit=" rpm" />
+                <RxParam ByteOffset="26" ByteCount="1" Type="Unsigned" UID="IDLE_DES_RPM"  Formula="$Val*8"     Unit=" rpm" />
+                <RxParam ByteOffset="27" ByteCount="1" Type="Unsigned" UID="S_A"           Formula="$Val -128"  Unit=" °CA" />
+                <RxParam ByteOffset="28" ByteCount="2" Type="Unsigned" UID="CMD_PW1"       Formula="$Val/187.5" Unit=" ms" Digits="3" />
+                <RxParam ByteOffset="30" ByteCount="2" Type="Unsigned" UID="CMD_PW2"       Formula="$Val/187.5" Unit=" ms" Digits="3" />
+                <RxParam ByteOffset="32" ByteCount="1" Type="Unsigned" UID="AFR_TARG"      Formula="$Val/10"    Digits="1" />
+                <RxParam ByteOffset="33" ByteCount="2" Type="Unsigned" UID="AFR_NGK_FILT"  Formula="$Val/2560"  Digits="1" />
+                <RxParam ByteOffset="35" ByteCount="2" Type="Time"     UID="RUNTIME" />
+                <RxParam ByteOffset="37" ByteCount="2" Type="Unsigned" UID="FINAL_VE1"     Formula="$Val/2.55"  Unit=" %"  Digits="1" />
+                <RxParam ByteOffset="39" ByteCount="2" Type="Unsigned" UID="FINAL_VE2"     Formula="$Val/2.55"  Unit=" %"  Digits="1" />
+                <RxParam ByteOffset="41" ByteCount="2" Type="Unsigned" UID="CALC_DWELL1"   Formula="$Val/187.5" Unit=" ms" Digits="3" />
+                <RxParam ByteOffset="43" ByteCount="2" Type="Unsigned" UID="CALC_DWELL2"   Formula="$Val/187.5" Unit=" ms" Digits="3" />
+                <RxParam ByteOffset="45" ByteCount="1" Type="Unsigned" UID="PASS_COUNT" />
+                <RxParam ByteOffset="46" ByteCount="1" Type="Unsigned" UID="FAIL_COUNT" />
+                <RxParam ByteOffset="47" ByteCount="2" Type="Unsigned" UID="MAP_CID_THRES" Formula="$Val/587.52" Unit=" kPa" Digits="2" />
+                <RxParam ByteOffset="49" ByteCount="1" Type="Unsigned" UID="CO_ADJ_MULT"   Formula="$Val/128"    Digits="2" />
+                <RxParam ByteOffset="50" ByteCount="1" Type="BitFlags" UID="IDLE_FLAGS">
+                    <Bit0 UID="B_IDLE_RPM_ADJ" />
+                </RxParam>
+                <RxParam ByteOffset="51" ByteCount="1" Type="BitFlags" UID="AF_CORR_FLAGS">
+                    <Bit0 UID="B_UNKNOWN_03" />
+                    <Bit1 UID="B_UNKNOWN_04" />
+                    <Bit2 UID="B_ENBL_COND_MET" />
+                    <Bit4 UID="B_UNKNOWN_05" />
+                    <Bit5 UID="B_UNKNOWN_06" />
+                    <Bit7 UID="B_UNKNOWN_07" />
+                </RxParam>
+                <RxParam ByteOffset="52" ByteCount="1" Type="BitFlags" UID="SPARK_FLAGS">
+                    <Bit0 UID="B_UNKNOWN_08" />
+                </RxParam>
+                <RxParam ByteOffset="53" ByteCount="1" Type="BitFlags" UID="FUEL_FLAGS">
+                    <Bit1 UID="B_CLC_EN" />
+                    <Bit3 UID="B_UNKNOWN_09" />
+                    <Bit4 UID="B_O2_DIGITAL" />
+                    <Bit5 UID="B_UNKNOWN_10" />
+                    <Bit6 UID="B_UNKNOWN_11" />
+                    <Bit7 UID="B_UNKNOWN_12" />
+                </RxParam>
+                <RxParam ByteOffset="54" ByteCount="1" Type="BitFlags" UID="FUEL1_FLAGS">
+                    <Bit0 UID="B_DFCO_EN" />
+                    <Bit2 UID="B_OSFCO_EN" />
+                    <Bit4 UID="B_PE_EN" />
+                </RxParam>
+                <RxParam ByteOffset="55" ByteCount="1" Type="BitFlags" UID="MODE1_FLAGS">
+                    <Bit1 UID="B_NEUTRAL_SW" />
+                    <Bit6 UID="B_CUT_SW" />
+                    <Bit7 UID="B_UNKNOWN_13" />
+                </RxParam>
+                <RxParam ByteOffset="56" ByteCount="1" Type="BitFlags" UID="FUEL2_FLAGS">
+                    <Bit0 UID="B_UNKNOWN_14" />
+                    <Bit2 UID="B_UNKNOWN_15" />
+                    <Bit3 UID="B_UNKNOWN_16" />
+                    <Bit4 UID="B_UNKNOWN_17" />
+                    <Bit5 UID="B_UNKNOWN_18" />
+                    <Bit6 UID="B_UNKNOWN_19" />
+                    <Bit7 UID="B_UNKNOWN_20" />
+                </RxParam>
+                <RxParam ByteOffset="57" ByteCount="1" Type="BitFlags" UID="FUEL3_FLAGS">
+                    <Bit0 UID="B_UNKNOWN_21" />
+                    <Bit2 UID="B_UNKNOWN_22" />
+                </RxParam>
+                <RxParam ByteOffset="58" ByteCount="1" Type="BitFlags" UID="SEQU_FLAGS">
+                    <Bit0 UID="B_SEQU_EN" />
+                    <Bit1 UID="B_UNKNOWN_23" />
+                    <Bit2 UID="B_UNKNOWN_24" />
+                    <Bit3 UID="B_EVT_ID_EN" />
+                    <Bit4 UID="B_UNKNOWN_25" />
+                    <Bit5 UID="B_UNKNOWN_26" />
+                </RxParam>
+                <RxParam ByteOffset="59" ByteCount="1" Type="BitFlags" UID="IAC_FLAGS">
+                    <Bit0 UID="B_UNKNOWN_27" />
+                    <Bit1 UID="B_UNKNOWN_28" />
+                </RxParam>
+                <RxParam ByteOffset="60" ByteCount="1" Type="Unsigned" UID="EEPROM" />
+                <RxParam ByteOffset="61" ByteCount="2" Type="Unsigned" UID="EST_MAP_CORR1" Formula="$Val/256"  Unit=" kPa" Digits="2" />
+                <RxParam ByteOffset="63" ByteCount="2" Type="Unsigned" UID="EST_MAP_CORR2" Formula="$Val/256"  Unit=" kPa" Digits="2" />
+                <RxParam ByteOffset="65" ByteCount="1" Type="Unsigned" UID="MAP_ANGLE1"    Formula="$Val*2"    Unit=" °CA" />
+                <RxParam ByteOffset="66" ByteCount="1" Type="Unsigned" UID="MAP_ANGLE2"    Formula="$Val*2"    Unit=" °CA" />
+                <RxParam ByteOffset="67" ByteCount="2" Type="Unsigned" UID="VE1"           Formula="$Val/2.55" Unit=" %" Digits="1" />
+                <RxParam ByteOffset="69" ByteCount="2" Type="Unsigned" UID="VE2"           Formula="$Val/2.55" Unit=" %" Digits="1" />
+                <RxParam ByteOffset="71" ByteCount="2" Type="Unsigned" UID="VE_SINGLE1"    Formula="$Val/2.55" Unit=" %" Digits="1" />
+                <RxParam ByteOffset="73" ByteCount="2" Type="Unsigned" UID="VE_SINGLE2"    Formula="$Val/2.55" Unit=" %" Digits="1" />
+                <RxParam ByteOffset="75" ByteCount="1" Type="Unsigned" UID="COLD_VE_IDLE1" Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="76" ByteCount="1" Type="Unsigned" UID="COLD_VE_IDLE2" Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="77" ByteCount="1" Type="Unsigned" UID="COLD_VE_RUN1"  Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="78" ByteCount="1" Type="Unsigned" UID="COLD_VE_RUN2"  Formula="$Val/128"  Digits="2" />
+                <RxParam ByteOffset="79" ByteCount="2" Type="Unsigned" UID="IDLE_RPM_ERR"  Formula="$Val -512" Unit=" rpm" />
+                <RxParam ByteOffset="81" ByteCount="1" Type="BitFlags" UID="MALF_FLAGS">
+                    <Bit0 UID="B_MIL_ON" />
+                    <Bit1 UID="B_DIAG_PIN" />
+                </RxParam>
+                <RxParam ByteOffset="82" ByteCount="1" Type="Unsigned" UID="IAC_DUTY_CORR" Formula="$Val/128"     Digits="2" />
+                <RxParam ByteOffset="83" ByteCount="1" Type="Unsigned" UID="IAC_AF_INT"    Formula="$Val/2.56"    Digits="1" Unit=" %" />
+                <RxParam ByteOffset="84" ByteCount="2" Type="Unsigned" UID="TPSX"          Formula="$Val*5/1023"  Digits="2" Unit=" V" />
+                <RxParam ByteOffset="86" ByteCount="1" Type="Unsigned" UID="IAT_AD"        Formula="$Val*5/255"   Digits="2" Unit=" V" />
+                <RxParam ByteOffset="87" ByteCount="1" Type="Unsigned" UID="TOIL_AD"       Formula="$Val*5/255"   Digits="2" Unit=" V" />
+                <RxParam ByteOffset="88" ByteCount="2" Type="Unsigned" UID="TPS_AD"        Formula="$Val*5/1023"  Digits="2" Unit=" V" />
+                <RxParam ByteOffset="90" ByteCount="1" Type="Unsigned" UID="TPS_PCT"       Formula="$Val/2.55"    Digits="1" Unit=" %" />
+                <RxParam ByteOffset="91" ByteCount="2" Type="Unsigned" UID="TPS_LEARN"     Formula="$Val*5/1023"  Digits="2" Unit=" V" />
+                <RxParam Type="Calculated" UID="ALTITUDE" Formula ="CalcAltitude($BARO, $IAT_IDX)" Unit=" m" >
+                    HUD ECU Hacker calculates the altitude above sea level from the atmospheric air pressure and the intake air temperature
+                </RxParam>
+            </Command>
+
+            <Command TxBytes="22 FF 01" RxPacketSize="Varying">
+                <RxParam ByteOffset="0" ByteCount="1" Type="Unsigned" UID="AFR" Formula="$Val/10" Digits="1" />
+                <RxParam ByteOffset="1" ByteCount="1" Type="BitFlags" UID="IGBT_STATUS">
+                    <Bit0 UID="B_IGBT1" />
+                    <Bit1 UID="B_IGBT2" />
+                </RxParam>
+                <!-- There are MC21 which send only 2 bytes. Other versions send 3 bytes -->
+                <RxParam ByteOffset="2" ByteCount="1" Type="Unsigned" UID="PRE_BARO_AD" Formula="$Val*5/255" Digits="2" Unit=" V" />
+            </Command>
+
+            <Command TxBytes="18 00 00 00" ByteOrder="HL" RxPacketSize="Varying" ScanInterval="1000" >
+                <RxParam Type="DtcCodes" UID="DTC_VENDOR">
+                    The vendor specific command for reading DTC codes.
+                </RxParam>
+            </Command>
+        </Vendor>
+        <OBD2 Disabled="true" />
+    </Main>
+    <!-- Do not edit this node manually. To change these values set the checkbox 'Edit Mode' in the tab 'Dashboard'. -->
+    <Dashboard>
+        <Group Title="Air" Left="275" Top="195" Witdh="Small">
+            <Param UID="IAT_IDX" />
+            <Param UID="IAT_AD" />
+            <Param UID="BARO" />
+            <Param UID="PRE_BARO_AD" />
+            <Param UID="ALTITUDE" />
+            <Param UID="MAP_CID_THRES" />
+            <Param UID="PASS_COUNT" />
+            <Param UID="FAIL_COUNT" Flags="16" AlarmAbove="0.000" />
+            <Param UID="IAC_COM_DUTY" />
+            <Param UID="IAC_AF_INT" />
+            <Param UID="IAC_DUTY_CORR" />
+            <Param UID="MOTOR_STEP" />
+            <Param UID="B_ENBL_COND_MET" Color="Blue" />
+        </Group>
+        <Group Title="Closed Loop" Left="545" Top="260" Witdh="Small">
+            <Param UID="O2_VOLT" Color="Magenta" Flags="7" MinValue="0.000" MaxValue="1200.000" />
+            <Param UID="B_O2_DIGITAL" Color="Blue" />
+            <Param UID="B_CLC_EN" Color="Blue" />
+            <Param UID="CLC" />
+        </Group>
+        <Group Title="Cylinder 1" Left="545" Top="5" Witdh="Small">
+            <Param UID="EXP_MAP1" />
+            <Param UID="EST_MAP_CORR1" />
+            <Param UID="FILT_MAP1" />
+            <Param UID="MAP_IDX1" />
+            <Param UID="MAP_ANGLE1" />
+            <Param UID="VE1" />
+            <Param UID="VE_SINGLE1" />
+            <Param UID="FINAL_VE1" />
+            <Param UID="AFLC_MULT1" />
+            <Param UID="COLD_VE_IDLE1" />
+            <Param UID="COLD_VE_RUN1" />
+            <Param UID="CMD_PW1" />
+            <Param UID="CALC_DWELL1" />
+            <Param UID="B_IGBT1" Color="Red" />
+        </Group>
+        <Group Title="Cylinder 2" Left="815" Top="5" Witdh="Small">
+            <Param UID="EXP_MAP2" />
+            <Param UID="EST_MAP_CORR2" />
+            <Param UID="FILT_MAP2" />
+            <Param UID="MAP_IDX2" />
+            <Param UID="MAP_ANGLE2" />
+            <Param UID="VE2" />
+            <Param UID="VE_SINGLE2" />
+            <Param UID="FINAL_VE2" />
+            <Param UID="AFLC_MULT2" />
+            <Param UID="COLD_VE_IDLE2" />
+            <Param UID="COLD_VE_RUN2" />
+            <Param UID="CMD_PW2" />
+            <Param UID="CALC_DWELL2" />
+            <Param UID="B_IGBT2" Color="Red" />
+        </Group>
+        <Group Title="ECU Info" Left="5" Top="380" Witdh="Small">
+            <Param UID="ECU_MODEL" />
+            <Param UID="HARD_VER" />
+            <Param UID="SOFT_VER" />
+            <Param UID="CAL_VER" />
+            <Param UID="CUST_ID" />
+            <Param UID="ECU_HEX" />
+        </Group>
+        <Group Title="Fuel" Left="275" Top="5" Witdh="Small">
+            <Param UID="AFR" />
+            <Param UID="AFR_TARG" />
+            <Param UID="AFR_NGK_FILT" />
+            <Param UID="B_PE_EN" Color="Blue" />
+            <Param UID="B_DFCO_EN" Color="Blue" />
+            <Param UID="B_OSFCO_EN" Color="Blue" />
+            <Param UID="B_CUT_SW" Color="Blue" />
+            <Param UID="INJ_ANGLE" />
+            <Param UID="BLM" />
+            <Param UID="BLM_CELL" />
+        </Group>
+        <Group Title="Main" Left="5" Top="5" Witdh="Small">
+            <Param UID="DTC_MUXER" />
+            <Param UID="B_MIL_ON" Color="Red" />
+            <Param UID="VBATT" Color="Yellow" Flags="31" MinValue="7.000" MaxValue="16.000" AlarmBelow="11.700" AlarmAbove="15.000" />
+            <Param UID="TOIL_AD" />
+            <Param UID="TOIL_PHYS" Color="Orange" Flags="23" MinValue="0.000" MaxValue="120.000" AlarmAbove="90.000" />
+            <Param UID="B_STATUS_STALL" Color="Blue" />
+            <Param UID="B_STATUS_CRANK" Color="Blue" />
+            <Param UID="B_STATUS_RUN" Color="Green" />
+            <Param UID="B_STATUS_IDLE" Color="Green" />
+            <Param UID="RPM" Color="Blue" Flags="5" MaxValue="15000.000" />
+            <Param UID="IDLE_DES_RPM" />
+            <Param UID="IDLE_RPM_ERR" />
+            <Param UID="B_IDLE_RPM_ADJ" Color="Blue" />
+            <Param UID="RUNTIME" />
+            <Param UID="B_NEUTRAL_SW" Color="Blue" />
+            <Param UID="B_DIAG_PIN" Color="Blue" />
+        </Group>
+        <Group Title="Spark" Left="275" Top="430" Witdh="Small">
+            <Param UID="S_A" />
+            <Param UID="B_SEQU_MODE" Color="Blue" />
+            <Param UID="B_SEQU_EN" Color="Blue" />
+            <Param UID="B_EVT_ID_EN" Color="Blue" />
+        </Group>
+        <Group Title="Throttle" Left="815" Top="260" Witdh="Small">
+            <Param UID="TPS_AD" />
+            <Param UID="TPS_LEARN" />
+            <Param UID="TPSX" />
+            <Param UID="TPS_PCT" Color="Blue" Flags="1" />
+        </Group>
+        <Group Title="Unknown" Left="1085" Top="5" Witdh="Small">
+            <Param UID="B_UNKNOWN_01" Color="Blue" />
+            <Param UID="B_UNKNOWN_02" Color="Blue" />
+            <Param UID="B_UNKNOWN_03" Color="Blue" />
+            <Param UID="B_UNKNOWN_04" Color="Blue" />
+            <Param UID="B_UNKNOWN_05" Color="Blue" />
+            <Param UID="B_UNKNOWN_06" Color="Blue" />
+            <Param UID="B_UNKNOWN_07" Color="Blue" />
+            <Param UID="B_UNKNOWN_08" Color="Blue" />
+            <Param UID="B_UNKNOWN_09" Color="Blue" />
+            <Param UID="B_UNKNOWN_10" Color="Blue" />
+            <Param UID="B_UNKNOWN_11" Color="Blue" />
+            <Param UID="B_UNKNOWN_12" Color="Blue" />
+            <Param UID="B_UNKNOWN_13" Color="Blue" />
+            <Param UID="B_UNKNOWN_14" Color="Blue" />
+            <Param UID="B_UNKNOWN_15" Color="Blue" />
+            <Param UID="B_UNKNOWN_16" Color="Blue" />
+            <Param UID="B_UNKNOWN_17" Color="Blue" />
+            <Param UID="B_UNKNOWN_18" Color="Blue" />
+            <Param UID="B_UNKNOWN_19" Color="Blue" />
+            <Param UID="B_UNKNOWN_20" Color="Blue" />
+            <Param UID="B_UNKNOWN_21" Color="Blue" />
+            <Param UID="B_UNKNOWN_22" Color="Blue" />
+            <Param UID="B_UNKNOWN_23" Color="Blue" />
+            <Param UID="B_UNKNOWN_24" Color="Blue" />
+            <Param UID="B_UNKNOWN_25" Color="Blue" />
+            <Param UID="B_UNKNOWN_26" Color="Blue" />
+            <Param UID="B_UNKNOWN_27" Color="Blue" />
+            <Param UID="B_UNKNOWN_28" Color="Blue" />
+        </Group>
+        <Unused Left="545" Top="380" />
+    </Dashboard>
+    <!-- Do not edit this node manually. To change these values click the button 'Configure' in the tab 'Graph'. -->
+    <Graph>
+        <Preset Name="Main Parameters" Selected="TOIL_PHYS,TPS_PCT,RPM,O2_VOLT" />
+    </Graph>
+</Xml>

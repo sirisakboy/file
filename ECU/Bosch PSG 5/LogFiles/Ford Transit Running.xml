@@ -1,0 +1,893 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Xml Version="4" Date="2.Oct.2023" Time="14:02:33" Start="50553218" ECU="Bosch PSG 5 (Injection Pump)">
+<Info>
+Date: 2.Oct.2023
+HUD ECU Hacker version: 5.1
+.NET Framework version: 4.8.4042.0
+Operating System: Windows 7 Professional, Build 7601, 32 bit
+Current Language: English (United Kingdom)
+CPU: Intel(R) Core(TM) i5-2520M CPU @ 2.50GHz, 4 Cores, 2494 MHz, RAM: 3.2 GB
+ECU Model: Bosch PSG 5 (Injection Pump)
+Parameter File: ...\ECU\Bosch PSG 5\Parameters\Bosch PSG 5.xml
+K-Line Adapter, Port: COM26, KW 1281, 9600 baud, BusInit: FiveBaud (F1)
+Adapter: FTDI - USB &lt;-&gt; Serial
+Tx Inter-Command delay (P3): 0 ms, Tx Inter-Byte delay (P4): 0 ms
+</Info>
+<Sample Offset="237">
+	<Cmd ID="00">WUMxUTlBNTQzRUUgMjQ2OTk0NzAyM0MwNjNfMi5WNjFDMDYyXzAuUDY0MDI4MTAxMDg4OP///////w==</Cmd>
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="010100AE">/gA=</Cmd>
+	<Cmd ID="01040402">/rL/8w0=</Cmd>
+	<Cmd ID="010C0440">/jM3MjQ2NTE4NDE4NA==</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="1234">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="2186">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC1</Cmd>
+	<Cmd ID="0803">+wDE</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="3082">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="3996">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="4903">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="5804">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCw</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="6708">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="7615">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="8508">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="9406">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="10315">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="11215">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="12113">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="13014">
+	<Cmd ID="0800">+wIv</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCu</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="13918">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wC9</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="14845">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="15761">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="16756">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="17724">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="18685">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="19674">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="20622">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wC8</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="21519">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCx</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="22413">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCw</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="23311">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="24203">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wC8</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="25106">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wC8</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="26006">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wC9</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="26914">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC1</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="27808">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="28721">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="29619">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="30523">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="31420">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wC7</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="32328">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="33420">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wC9</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="34342">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="35326">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCw</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="36336">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="37368">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="38359">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wAE</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="39315">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="40215">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="41112">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="42002">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="42906">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="43805">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="44698">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCw</Cmd>
+	<Cmd ID="0803">+wFB</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="45592">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="46494">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="47391">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="48295">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="49208">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="50106">
+	<Cmd ID="0800">+wIw</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC1</Cmd>
+	<Cmd ID="0803">+wAE</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="51363">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wC9</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="52296">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="53249">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="54231">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="55235">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="56180">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="57173">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wAE</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="58106">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="59009">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="59919">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="60819">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="61718">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCW</Cmd>
+	<Cmd ID="0803">+wC+</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="62619">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="63518">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDJ</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="64412">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wAE</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="65310">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="66211">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="67115">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="68023">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="68918">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="69868">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="71428">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="72564">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="73509">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCv</Cmd>
+	<Cmd ID="0803">+wC+</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="74464">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wAD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="75447">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGi</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="76498">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC1</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="77547">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCu</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="78503">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCt</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="79408">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="80310">
+	<Cmd ID="0800">+wIy</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="81206">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="82117">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="83035">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="83953">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCa</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="84862">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="85763">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wC9</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="86673">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v8=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="87591">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wCW</Cmd>
+	<Cmd ID="0803">+wDT</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="88495">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wCz</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/vs=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="89408">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCb</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDD</Cmd>
+	<Cmd ID="0804">+wAF</Cmd>
+	<Cmd ID="01011FD7">/v0=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+<Sample Offset="90340">
+	<Cmd ID="0800">+wIx</Cmd>
+	<Cmd ID="0801">+wCa</Cmd>
+	<Cmd ID="0802">+wC0</Cmd>
+	<Cmd ID="0803">+wDC</Cmd>
+	<Cmd ID="0804">+wGj</Cmd>
+	<Cmd ID="01011FD7">/vk=</Cmd>
+	<Cmd ID="01010486">/hI=</Cmd>
+</Sample>
+</Xml>
